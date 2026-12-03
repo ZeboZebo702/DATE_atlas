@@ -33,10 +33,10 @@
 - {n: 20, year: 2017, dates: "March 27-31, 2017", place: "Lausanne, Switzerland", web: "https://dblp.org/db/conf/date/date2017.html", program: "", checked: true}
 - {n: 21, year: 2018, dates: "March 19-23, 2018", place: "Dresden, Germany", web: "https://dblp.org/db/conf/date/date2018.html", program: "", checked: true}
 - {n: 22, year: 2019, dates: "March 25-29, 2019", place: "Florence, Italy", web: "https://dblp.org/db/conf/date/date2019.html", program: "", checked: true}
-- {n: 23, year: 2020, dates: "March 9-13, 2020", place: "Grenoble, France", web: "https://dblp.org/db/conf/date/date2020.html", program: "", checked: true}
-- {n: 24, year: 2021, dates: "February 1-5, 2021", place: "Grenoble, France", web: "https://dblp.org/db/conf/date/date2021.html", program: "", checked: true}
-- {n: 25, year: 2022, dates: "March 14-23, 2022", place: "Antwerp, Belgium", web: "https://dblp.org/db/conf/date/date2022.html", program: "", checked: true}
-- {n: 26, year: 2023, dates: "April 17-19, 2023", place: "Antwerp, Belgium", web: "https://dblp.org/db/conf/date/date2023.html", program: "", checked: true}
+- {n: 23, year: 2020, dates: "March 9-13, 2020", place: "Grenoble, France", web: "https://dblp.org/db/conf/date/date2020.html", program: date2020.txt, checked: true}
+- {n: 24, year: 2021, dates: "February 1-5, 2021", place: "Grenoble, France", web: "https://dblp.org/db/conf/date/date2021.html", program: date2021.txt, checked: true}
+- {n: 25, year: 2022, dates: "March 14-23, 2022", place: "Antwerp, Belgium", web: "https://dblp.org/db/conf/date/date2022.html", program: date2022.txt, checked: true}
+- {n: 26, year: 2023, dates: "April 17-19, 2023", place: "Antwerp, Belgium", web: "https://dblp.org/db/conf/date/date2023.html", program: date2023.txt, checked: true}
 - {n: 27, year: 2024, dates: "March 25-27, 2024", place: "Valencia, Spain", web: "https://dblp.org/db/conf/date/date2024.html", program: date2024.txt, checked: true}
 - {n: 28, year: 2025, dates: "March 31 - April 2, 2025", place: "Lyon, France", web: "https://dblp.org/db/conf/date/date2025.html", program: date2025.txt, checked: true}
 - {n: 29, year: 2026, dates: "April 20-22, 2026", place: "Verona, Italy", web: "https://dblp.org/db/conf/date/date2026.html", program: date2026.txt, checked: true}

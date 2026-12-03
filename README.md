@@ -17,10 +17,10 @@ Type a name or a word of a title in the search box.
 
 | | |
 |---|---|
-| Conferences in the atlas | 3 of 29 (DATE 2024, 2025, 2026) |
-| Papers | 1249 |
-| Authors | 4855 |
-| Co-author links | 22802 |
+| Conferences in the atlas | 7 of 29 (DATE 2020 to 2026) |
+| Papers | 2536 |
+| Authors | 8333 |
+| Co-author links | 42522 |
 
 The exact numbers of the current build are in [`data/stats.json`](data/stats.json).
 Earlier years are being added.
@@ -42,7 +42,7 @@ If dblp is wrong (one person split in two, or two people joined), the fix is a l
 
 ## Not in yet
 
-- DATE 1998-2023.
+- DATE 1998-2019.
 - Keynotes, panels, special sessions and session chairs (dblp lists the papers only).
 - Affiliations.
 
