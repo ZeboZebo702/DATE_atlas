@@ -27,7 +27,7 @@ import pathlib
 import re
 import sys
 
-from atlas_lib import DATA, PROGRAMS, name_key
+from atlas_lib import DATA, PROGRAMS, name_key, title_key
 
 MARK = "# dblp ids, written by tools/import_dblp.py (do not edit by hand below this line)"
 SUFFIX = re.compile(r"\s+\d{4}$")          # dblp homonym number: "Gang Li 0015"
@@ -96,10 +96,17 @@ def main():
                  f"# source: https://dblp.org/db/conf/date/date{year}.html (dblp search API, fetched 2026-12-03)",
                  "# All papers of the proceedings as dblp lists them, in the order of their IEEE article numbers.",
                  "# GAP: no sessions, session chairs, keynotes or panels yet (dblp lists the papers only)."]
+        seen, body = set(), []
         for art, key, title, people, doi in sorted(rows[year]):
-            lines.append(f"{title} | {'; '.join(people)}")
+            tk = title_key(title)
+            if tk in seen:     # dblp lists a few papers twice (two records, one paper)
+                lines.append(f"# dblp lists this paper twice, kept once: {title}")
+                continue
+            seen.add(tk)
+            body.append(f"{title} | {'; '.join(people)}")
+        lines += body
         (PROGRAMS / f"date{year}.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
-        print(f"date{year}.txt: {len(rows[year])} papers")
+        print(f"date{year}.txt: {len(body)} papers")
     # dblp ids of every person in every programme file (old years too)
     path = DATA / "people.yaml"
     text = path.read_text(encoding="utf-8") if path.exists() else ""
