@@ -1,8 +1,9 @@
 # Programme files
 
 One text file per conference, `date<year>.txt`. DATE has hundreds of papers a year, so these
-files are not copied by hand: `tools/import_dblp.py` writes them from the table of contents of
-the proceedings in dblp (https://dblp.org/db/conf/date/). The file is named in
+files are not copied by hand: `tools/import_dblp.py` writes DATE 2020-2026 from the table of contents
+of the proceedings in dblp (https://dblp.org/db/conf/date/), and `tools/import_openalex.py` writes
+DATE 1998-2019 from OpenAlex (https://openalex.org). The file is named in
 `data/workshops.yaml` (field `program`).
 
 ## Format

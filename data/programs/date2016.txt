@@ -1,0 +1,314 @@
+# DATE 2016
+# source: https://api.openalex.org/works?filter=primary_location.source.id:S4306418181,publication_year:2016 (OpenAlex, fetched 2026-12-03)
+# The papers of the proceedings as OpenAlex lists them, sorted by title.
+# GAP: no sessions, session chairs, keynotes or panels (OpenAlex lists the papers only).
+# Left out: 1 records that are not papers (front matter, indexes, committees) or have no authors.
+# 1 papers are listed twice by OpenAlex (two publishers) and kept once.
+3T-TFET bitcell based TFET-CMOS Hybrid SRAM design for Ultra-Low Power Applications | Navneet Gupta; Adam Makosiej; Andrei Vladimirescu {Andrei Vladimirescu Dblpijxbiij}; Amara Amara; Costin Anghel
+A Cross-Layer Analysis of Soft Error, Aging and Process Variation in Near Threshold Computing | Anteneh Gebregiorgis {Anteneh Gebregiorgis Dblpbgaxbgfh}; Saman Kiamehr; Fabian Oboril; Rajendra Bishnoi {Rajendra Bishnoi Dblpbecxaced}; Mehdi Baradaran Tahoori {Mehdi B. Tahoori Dblpffxdfij}
+A Data Layout Transformation (DLT) Accelerator: Architectural Support for Data Movement Optimization in Accelerated-centric Heterogeneous Systems | Tung Thanh-Hoang; Amirali Shambayati; Andrew A. Chien
+A Design Method for Remote Integrity Checking of Complex PCBs | Aydın Aysu; Shravya Gaddam; Harsha Mandadi; Carol Suman Pinto; Luke Wegryn; Patrick R. Schaumont {Patrick Schaumont Dblpdjxbcgj}
+A Detailed Methodology to Compute Soft Error Rates in Advanced Technologies | Marc Riera; Ramón Canal {Ramon Canal Dblpcbxeigg}; Jaume Abella {Jaume Abella Dblpjhxffee}; Antonio M. González {Antonio González Dblpgxantoniogonzalezb}
+A Digital Processor Architecture for Combined EEG/EMG Falling Risk Prediction | Valerio F. Annese; Marco Crepaldi; Danilo Demarchi; Daniela De Venuto {Daniela De Venuto Dblpgexfbc}
+A Discrete Thermal Controller for Chip-Multiprocessors | Yingnan Cui; Wei Zhang; Bingsheng He
+A Dynamically Reconfigurable ECC Decoder Architecture | Awais Hussain Sani; Philippe Coussy {Philippe Coussy Dblpeixccjd}; Cyrille Chavet
+A Fast Manufacturability Aware Optical Proximity Correction (OPC) Algorithm with Adaptive Wafer Image Estimation | Ahmed Awad; Atsushi Takahashi; Chikaaki Kodama
+A Fine-grained Performance Model for GPU Architectures | Nicola Bombieri {Nicola Bombieri Dblpfixbajd}; Federico Busato; Franco Fummi {Franco Fummi Dblpfaxcaij}
+A Flexible Inexact TMR Technique for SRAM-based FPGAs | Shyamsundar Venkataraman; Rui Santos; Akash S. Kumar {Akash Kumar Dblpcjxebe}
+A Four-Mode Model for Efficient Fault-Tolerant Mixed-Criticality Systems | Zaid Mohammed Al-Bayati; Jonah Caplan; Brett H. Meyer {Brett H. Meyer Dblpbgxfagj}; Haibo Zeng
+A Fully-Digital EM Pulse Detector | David El-Baze; Jean-Baptiste Rigaud {Jean-Baptiste Rigaud Dblpaexcchc}; Philippe Maurine
+A General Approach for Highly Defect Tolerant Parallel Prefix Adder Design | Soumya Banerjee; Wenjing Rao {Wenjing Rao Dblpfbxcjgi}
+A Holistic Tri-region MLC STT-RAM Design with Combined Performance, Energy, and Reliability Optimizations | Wujie Wen; Mengjie Mao; Hai Helen Li {Hai Helen Li Dblpdaxfddayb}; Yiran Chen {Yiran Chen Dblpiaxbgeb}; Yukui Pei; Ning Ge
+A Lifetime-Aware Runtime Mapping Approach for Many-core Systems in the Dark Silicon Era | Mohammad-Hashem Haghbayan {M. Hashem Haghbayan Dblpcexjafg}; Antonio Miele {Antonio Miele Dblpegxeaaj}; Amir M. Rahmani {Amir M. Rahmani Dblpebxjcd}; Pasi Liljeberg {Pasi Liljeberg Dblpccxgga}; Hannu Tenhunen {Hannu Tenhunen Dblpgixffff}
+A Low Overhead Error Confinement Method based on Application Statistical Characteristics | Zheng Wang {Zheng Wang Dblpwxzhengwangch}; Georgios Karakonstantis {Georgios Karakonstantis Dblpdexccib}; Anupam Chattopadhyay {Anupam Chattopadhyay Dblpjjxefdf}
+A Machine Learning Approach for Medication Adherence Monitoring Using Body-Worn Sensors | Niloofar Hezarjaribi; Ramin Fallahzadeh; Hassan G Ghasemzadeh
+A New Parallel SystemC Kernel Leveraging Manycore Architectures | Nicolas Ventroux; Tanguy Sassolas
+A novel Background Subtraction Scheme for in-Camera Acceleration in Thermal Imagery | Antonis Nikitakis; Ioannis Papaefstathiou {Ioannis Papaefstathiou Dblpbjxeeij}; Konstantinos Makantasis; Anastasios D. Doulamis
+A Novel Cache-Utilization Based Dynamic Voltage Frequency Scaling (DVFS) Mechanism for Reliability Enhancements | Yen-Hao Chen; Yi-Lun Tang; Yi-Yu Liu {Yi-Yu Liu Dblpaixcjcf}; Allen C.-H. Wu; TingTing Hwang {TingTing Hwang Dblpfgxeajc}
+A Power-Efficient 3-D On-Chip Interconnect for Multi-Core Accelerators with Stacked L2 Cache | Kyungsu Kang; Sang‐Ho Park; Jong-Bae Lee; L. Benini {Luca Benini Dblpbxlucabenini}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+A Procedure for Improving the Distribution of Congestion in Global Routing | Daohang Shi; Azadeh Davoodi {Azadeh Davoodi Dblpghxcedd}; Jeff Linderoth
+A Reconfigurable Heterogeneous Multicore with a Homogeneous ISA | Jeckson Dellagostin Souza {Jeckson Dellagostin Souza Dblpbhbxgcgc}; Luigi Carro {Luigi Carro Dblpcfxfcbe}; Mateus Beck Rutzig {Mateus Beck Rutzig Dblpbdxdhjb}; Antonio Carlos Schneider Beck {Antonio Carlos Schneider Beck Dblpacxhacb}
+A Scalable Lane Detection Algorithm on COTSs with OpenCL | Kai Huang {Kai Huang Dblpigxeijyb}; Biao Hu; Jan Botsch; Nikhil Madduri; Alois Knoll
+A Self-Adaptive Approach to Efficiently Manage Energy and Performance in Tomorrow’s Heterogeneous Computing Systems | Ettore M. G. Trainiti; Gianluca Carlo Durelli; Antonio Miele {Antonio Miele Dblpegxeaaj}; Cristiana Bolchini {Cristiana Bolchini Dblpbxcristianabolchini}; Marco Domenico Santambrogio {Marco D. Santambrogio Dblpjexfeig}
+A Spatio-Temporal Fractal Model for a CPS Approach to Brain-Machine-Body Interfaces | Yuankun Xue; Saúl Hernández Rodríguez; Paul Bogdan
+A Synthesis-Agnostic Behavioral Fault Model for High Gate-Level Fault Coverage | Anton Karputkin; Jaan Raik {Jaan Raik Dblpffxgcid}
+A Synthesis-Parameter Tuning System for Autonomous Design-Space Exploration | Matthew M. Ziegler; Hung‐Yi Liu; George D. Gristede; Bruce Owens; Ricardo Nigaglioni; Luca P. Carloni {Luca P. Carloni Dblpgixcgee}
+A Systematic Approach to Automated Construction of Power Emulation Models | Benjamin Andreassen Bjørnseth; Asbjørn Djupdal; Lasse Natvig
+Accelerated Artificial Neural Networks on FPGA for Fault Detection in Automotive Systems | Shanker Shreejith {Shanker Shreejith Dblpbcgxiccb}; Bezborah Anshuman {Anshuman Dblpcbcxjjgc}; Suhaib A. Fahmy {Suhaib A. Fahmy Dblpidxcgga}
+Accelerating Source-Level Timing Simulation | Simon Schulz; Oliver Bringmann {Oliver Bringmann Dblpagxgied}
+Accurate CEGAR-based ATPG in Presence of Unknown Values for Large Industrial Designs | Karsten Scheibler {Karsten Scheibler Dblpgexbacfh}; Dominik Erb; Bernd Becker {Bernd Becker Dblpbxberndbecker}
+Accurate Synthesis of Integrated RF Passive Components Using Surrogate Models | Fábio Passos; R. González-Echevarría; E. Roca; Rafael Castro-Lopez; F.V. Fernández
+Accurate Verification of RC Power Grids | Mohammad Fawaz; Farid N. Najm
+Achieving 100% Cell-Aware Coverage by Design | Zeye Liu; Ben Niewenhuis; Soumya Mittal; Ronald DeShawn Blanton {R. D. Shawn Blanton Dblpbxrdshawnblanton}
+Activation of Logic Encrypted Chips: Pre-Test or Post-Test? | Muhammad Yasin {Muhammad Yasin Dblpfaxhgjd}; Samah Mohamed Saeed; Jeyavijayan Rajendran {Jeyavijayan Rajendran Dblphjxjaag}; Ozgur Sinanoglu {Ozgur Sinanoglu Dblpbdxdead}
+Adaptive Delay Monitoring for Wide Voltage-Range Operation | Jong-Ho Kim; Gunhee Lee; Ki‐Young Choi; Yong-Hwan Kim; Wook Kim; Kyung-Tae Do; Jungyun Choi
+Adaptive Multi-Voltage Scaling in Wireless NoC for High Performance Low Power Applications | Hemanta Kumar Mondal; Sri Harsha Gade; Raghav Kishore; Sujay Deb
+Adaptive Threshold Non-Pareto Elimination: Re-thinking Machine Learning for System Level Design Space Exploration on FPGAs | Pingfan Meng; Alric Althoff; Q Gautier; Ryan Kastner
+ADVOCAT: Automated Deadlock Verification for On-chip Cache Coherence and Interconnects | Freek Verbeek; Pooria M. Yaghini; Ashkan Eghbal; Nader Bagherzadeh
+Aging-Aware Voltage Scaling | Victor M. van Santen; Hussam Amrouch {Hussam Amrouch Dblpjexbaggd}; Narendra Parihar; Souvik Mahapatra; Jörg Henkel {Jörg Henkel Dblphxjorghenkel}
+All-digital Hybrid-control Buck Converter for Integrated Voltage Regulator Applications | Ta-Tung Yen; Bin Yu; Visvesh Sathe
+An Operating System Level Data Migration Scheme in Hybrid DRAM-NVM Memory Architecture | Reza Salkhordeh; Hossein Asadi {Hossein Asadi Dblpaxgasadi}
+An Optimized Task-Based Runtime System for Resource-Constrained Parallel Accelerators | Daniele Cesarini; Andrea Marongiu {Andrea Marongiu Dblpfixfgbb}; L. Benini {Luca Benini Dblpbxlucabenini}
+Analog Circuit Topological Feature Extraction with Unsupervised Learning of New Sub-Structures | Hao Li; Fanshu Jiao; Alex Doboli
+Analysis of NBTI Effects on High Frequency Digital Circuits | Ahmet Unutulmaz; Domenik Helms; Reef Eilers; Malte Metzdorf; B. Kaczer; Wolfgang H. Nebel
+Analytical Design Optimization of Sub-ranging ADC Based on Stochastic Comparator | Md. Maruf Hossain; Tetsuya Iizuka; Toru Nakura {Toru Nakura Dblpidxfdhe}; Kunihiro Asada
+Analyzing the Impact of Injected Sensor Data on an Advanced Driver Assistance System using the OP2TIMUS Prototyping Platform | Alexander Stühring; Günter Ehmen; Sibylle Fröschle
+Approximation through Logic Isolation for the Design of Quality Configurable Circuits | Shubham Jain {Shubham Jain Dblpbdcxghfjye}; Swagath Venkataramani {Swagath Venkataramani Dblpeixbbegi}; Anand Raghunathan {Anand Raghunathan Dblphexdheh}
+Aq-gram Birthmarking Approach to Predicting Reusable Hardware | Kevin Zeng; Peter M. Athanas
+Architecture Synthesis for Cost-Constrained Fault-Tolerant Flow-based Biochips | Morten Chabert Eskesen; Paul Pop {Paul Pop Dblpdcxcbaf}; Seetal Potluri {Seetal Potluri Dblpjdxjjhi}
+ATHENIS_3D: Automotive Tested High-voltage and Embedded Non-volatile Integrated SoC Platform with 3D Technology | Ewald Wachmann; Sergio Saponara; Cristian Zambelli {Cristian Zambelli Dblpbeexeicg}; Pierre Tisserand; Jean Charbonnier {Jean Charbonnier Dblpacxhjgc}; Tobias Erlbacher; Saeideh Gruenler; C. Hartler; J. Siegert; Pierre Chassard; Dieu-My Ton; L. Ferrari; Luca Fanucci
+Automated Test Generation for Debugging Arithmetic Circuits | Farimah Farahmandi {Farimah Farahmandi Dblpbdhxjbfj}; Prabhat Mishra {Prabhat Mishra Dblpmxprabhatmishra}
+Automatic Generation of Power State Machines through Dynamic Mining of Temporal Assertions | Alessandro Danese; Graziano Pravadelli {Graziano Pravadelli Dblpiexcaeh}; Ivan Zandonà
+Automotive V2X on Phones: Enabling Next-generation Mobile ITS Apps | Jason H. Gao; Li-Shiuan Peh {Li-Shiuan Peh Dblpigxcbga}
+AUTOSAR-based Communication Coprocessor for Automotive ECUs | Ahmed Hamed; Mona Safar; Mohamed Watheq El-Kharashi; Ashraf Salem
+AutoTuning and Adaptivity appRoach for Energy Efficient eXascale HPC Systems: The ANTAREX Approach | Cristina Silvano {Cristina Silvano Dblpigxjad}; Giovanni Agosta {Giovanni Agosta Dblpaxgiovanniagosta}; Andrea Bartolini {Andrea Bartolini Dblpefxbbjd}; Andrea R. Beccari; L. Benini {Luca Benini Dblpbxlucabenini}; João Bispo; Radim Cmar {Radim Cmar Dblpihxcjjc}; João M. P. Cardoso; Carlo Cavazzoni; Jan Martinovič {Jan Martinovic Dblpjhxfafc}; Gianluca Palermo {Gianluca Palermo Dblpihxfgf}; Martin Palkovič; Pedro Pinto; Erven Rohou; Nico Sanna; Kateřina Slaninová {Katerina Slaninová Dblpbbxdddb}
+Availability and Interpretability of Optimal Control for Criticality Estimation in Vehicle Active Safety | Stephan Herrmann; Wolfgang Utschick
+Behavioral Modeling of Timing Slack Variation in Digital Circuits Due to Power Supply Noise | Taesik Na; Saibal Mukhopadhyay {Saibal Mukhopadhyay Dblpggxbcba}
+Buffered Compares: Excavating the Hidden Parallelism Inside DRAM Architectures with Lightweight Logic | Jinho Lee; Jung Ho Ahn; Ki‐Young Choi
+Built-in Test of Millimeter-Wave Circuits Based on Non-Intrusive Sensors | Athanasios Dimakos; Haralampos‐G. Stratigopoulos {Haralampos-G. Stratigopoulos Dblpbbxeab}; Alexandre Siligaris; Salvador Mir; Emeric de Foucauld
+Can Beyond-CMOS Devices Illuminate Dark Silicon? | Robert Perricone; Xiaobo Sharon Hu {Xiaobo Sharon Hu Dblphxxiaobosharonhu}; Joseph J. Nahas; Michael Thaddeus Niemier {Michael T. Niemier Dblpgcxdhhi}
+Captopril: Reducing the Pressure of Bit Flips on Hot Locations in Non-Volatile Main Memories | Majid Jalili; Hamid Sarbazi‐Azad {Hamid Sarbazi-Azad Dblpdgxbdj}
+Challenges of Using On-Chip Performance Monitors for Process and Environmental Variation Compensation | Mahroo Zandrahimi; Zaid Al-Ars; Philippe Debaudand; Armand Castillejo
+Collective Knowledge: Towards R&D Sustainability | Grigori Fursin; Anton Lokhmotov; Ed Plowman
+Combinational Trace Signal Selection with Improved State Restoration for Post-Silicon Debug | Siamack Beigmohammadi; Bijan Alizadeh
+Combining Graph-based Guidance with Error Effect Simulation for Efficient Safety Analysis | Jo Laufenberg; Sebastian Reiter; Alexander Viehl {Alexander Viehl Dblphgxecia}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}; Thomas Kröpf; Wolfgang Rosenstiel
+Composable, Parameterizable Templates for High-Level Synthesis | Janarbek Matai; Dajung Lee; Alric Althoff; Ryan Kastner
+Computation and Communication Challenges to Deploy Robots in Assisted Living Environments | Christos Antonopoulos; Nikolaos S. Voros {Nikolaos S. Voros Dblpecxbiaa}; Fynn Schwiegelshohn; Philipp Wehner; Jens Rettkowski; Diana Göhringer; Michael Hübner {Michael Hübner Dblpfgxcjaa}; Stasinos Konstantopoulos; Theodore Giannakopoulos; Vangelis Karkaletsis; Vaggelis Mariatos
+Conditional Deep Learning for Energy-Efficient and Enhanced Pattern Recognition | Priyadarshini Panda {Priyadarshini Panda Dblpbgixieeg}; Abhronil Sengupta; Kaushik Roy {Kaushik Roy Dblprxkaushikroy}
+Configuration Prefetching and Reuse for Preemptive Hardware Multitasking on Partially Reconfigurable FPGAs | Aurelio Morales-Villanueva; Rohit Kumar; Ross Gordon
+Conservative Modeling of Shared Resource Contention for Dependent Tasks in Partitioned Multi-Core Systems | Junchul Choi; Donghyun Kang; Soonhoi Ha {Soonhoi Ha Dblphxsoonhoiha}
+Correct Runtime Operation for NoCs through Adaptive-Region Protection | Rawan Abdel-Khalek; Valeria Bertacco {Valeria Bertacco Dblpfbxeifj}
+Critical Points Based Register-Concurrency Autotuning for GPUs | Ang Li {Ang Li Dblpddxciafyg}; Shuaiwen Leon Song; Akash S. Kumar {Akash Kumar Dblpcjxebe}; Eddy Zheng Zhang; Daniel Chavarría-Miranda; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}
+Cross-layer Floorplan Optimization For Silicon Photonic NoCs In Many-core Systems | Ayse Kivilcim Coskun {Ayse K. Coskun Dblphjxdjef}; Anjun Gu; Warren Jin; Ajay Joshi {Ajay Joshi Dblpcdxdcja}; Andrew B. Kahng {Andrew B. Kahng Dblpkxandrewbkahng}; Jonathan Klamkin; Yenai Ma {Yenai Ma Dblpbghxhjge}; John Recchio; Vaishnav Srinivas; Tiansheng Zhang
+CrossOver: Clock Domain Crossing under Virtual-Channel Flow Control | Michalis Paschou; Chrysostomos A. Nicopoulos {Chrysostomos Nicopoulos Dblpdjxehcc}; Giorgos Dimitrakopoulos {Giorgos Dimitrakopoulos Dblpfgxdibh}
+Current based PUF Exploiting Random Variations in SRAM Cells | Fengchao Zhang; Shuo Yang; Jim Plusquellic; Swarup Bhunia {Swarup Bhunia Dblphfxegcj}
+Decision Tree Generation for Decoding Irregular Instructions | Katsumi Okuda; Haruhiko Takeyama
+Design and Evaluation of Reliability-oriented Task Re-Mapping in MPSoCs using Time-Series Analysis of Intermittent Faults | Siva Satyendra Sahoo {Siva Satyendra Sahoo Dblpbhjxcjfc}; Akash S. Kumar {Akash Kumar Dblpcjxebe}; Bharadwaj Veeravalli
+Design Automation Tasks Scheduling for Enhanced Parallel Execution of a State-of-the-Art Layout-Aware Sizing Approach | David Neves; Ricardo Miguel Ferreira Martins; Nuno Calado Correia Lourenço; Nuno Cavaco Gomes Horta
+Design of an Efficient Ready Queue for Earliest-Deadline-First (EDF) Scheduler | Risat Mahmud Pathan
+Design of Latches and Flip-Flops using Emerging Tunneling Devices | Xunzhao Yin {Xunzhao Yin Dblpbhjxcjjd}; Behnam Sedighi; Michael Thaddeus Niemier {Michael T. Niemier Dblpgcxdhhi}; Xiaobo Sharon Hu {Xiaobo Sharon Hu Dblphxxiaobosharonhu}
+Design-Synthesis Co-Optimisation Using Skewed and Tapered Gates | Ayan Datta; J. Warnock; Ankur Shukla; Saurabh Gupta; Yiu. H. Chan; Karthik Mohan; Charudhattan Nagarajan
+Distributed Fair Scheduling for Many-Cores | Anuj Pathania {Anuj Pathania Dblpbecxdbjg}; Vanchinathan Venkataramani {Vanchinathan Venkataramani Dblpbdaxbdgd}; Muhammad Shafique {Muhammad Shafique Dblpsxmuhammadshafique}; Tulika Mitra {Tulika Mitra Dblpccxfjif}; Jörg Henkel {Jörg Henkel Dblphxjorghenkel}
+Distributed-neuron-network based Machine Learning on Smart-gateway Network Towards Real-time Indoor Data Analytics | Hantao Huang {Hantao Huang Dblpicxbbbfi}; Yuehua Cai; Hao Yu
+Dynamic Energy Burst Scaling for Transiently Powered Systems | Andres Gomez {Andres Gomez Dblpbexhchf}; Lukas Sigrist; Michele Magno {Michele Magno Dblpjdxfjcd}; L. Benini {Luca Benini Dblpbxlucabenini}; Lothar Thiele {Lothar Thiele Dblptxlotharthiele}
+Dynamic Partitioning Strategy to Enhance Symbolic Execution | Brendan Adrian Marcellino; Michael S. Hsiao
+EAST: Efficient Assertion Simulation Techniques | Debjyoti Bhattacharjee {Debjyoti Bhattacharjee Dblpbgaxhjbi}; Soumi Chattopadhyay; Ansuman Banerjee
+ECOSCALE: Reconfigurable Computing and Runtime System for Future Exascale Systems | Iakovos Mavroidis {Iakovos Mavroidis Dblpghxehea}; Ioannis Papaefstathiou {Ioannis Papaefstathiou Dblpbjxeeij}; Luciano Lavagno {Luciano Lavagno Dblpdgxbbde}; Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}; Dirk Koch; John Goodacre; Ioannis Sourdis {Ioannis Sourdis Dblpbixbfa}; Vassilis Papaefstathiou; Marcello Coppola; Manuel Palomino
+Effect of LFSR Seeding, Scrambling and Feedback Polynomial on Stochastic Computing Accuracy | Jason Helge Anderson {Jason Helge Anderson Dblpegxehfd}; Yuko Hara–Azumi; Shigeru Yamashita {Shigeru Yamashita Dblpiexihi}
+Efficient FPGA Acceleration of Convolutional Neural Networks Using Logical-3D Compute Array | Atul Rahman; Jongeun Lee {Jongeun Lee Dblpgexfdhf}; Ki‐Young Choi
+Efficient Global Optimization of MEMS Based on Surrogate Model Assisted Evolutionary Algorithm | Bo Liua; A. S. Nikolaeva
+Efficient Kernel Management on GPUs | Xiuhong Li {Xiuhong Li Dblpbegxcdda}; Yun Eric Liang {Yun (Eric) Liang Dblpidxccgf}
+Efficient Monitoring of Loose-Ordering Properties for SystemC/TLM | Yuliia Romenska; Florence Maraninchi
+Efficient Multiple Starting Point Optimization for Automated Analog Circuit Optimization via Recycling Simulation Data | Bo Peng; Fan Yang; Changhao Yan {Changhao Yan Dblphjxgajj}; Xuan Zeng {Xuan Zeng Dblpfixfebiyb}; Dian Zhou {Dian Zhou Dblphdxgiab}
+Efficient Program Tracing and Monitoring Through Power Consumption — With a Little Help from the Compiler | Carlos Moreno {Carlos Moreno Dblpdaxjjhdyc}; Sean Kauffman; Sebastian Fischmeister {Sebastian Fischmeister Dblpfjxeibb}
+Efficient Spatial Variation Modeling via Robust Dictionary Learning | Changhai Liao; Jun Tao {Jun Tao Dblpdfxfbha}; Xuan Zeng {Xuan Zeng Dblpfixfebiyb}; Yangfeng Su; Dian Zhou {Dian Zhou Dblphdxgiab}; Xin Li
+Electrothermal Simulation of Bonding Wire Degradation under Uncertain Geometries | Thorben Casper; Herbert De Gersem; Renaud Gillon; Tomáš Götthans; Tomáš Kratochvíl; Peter Meuris; Sebastian Schöps
+Embedded Tutorial: Analog-/Mixed-Signal Verification Methods for AMS Coverage Analysis | Erich Barke; Andreas Fürtig; Georg Gläser; Christoph Grimm {Christoph Grimm Dblphjxgajcyb}; Lars Hedrich {Lars Hedrich Dblpfaxdjc}; Stefan J. Heinen {Stefan Heinen Dblpdbxbfff}; Eckhard Hennig; Hyun-Sek Lukas Lee; Wolfgang H. Nebel; Gregor Nitsche {Gregor Nitsche Dblpbbgxbheg}; Markus Olbrich {Markus Olbrich Dblpcaxbhhc}; Carna Radojicic; Fabian Speicher {Fabian Speicher Dblpbhjxcjia}
+Emulation-Based Hierarchical Fault-Injection Framework for Coarse-to-Fine Vulnerability Analysis of Hardware-Accelerated Approximate Algorithms | Ioannis Chadjiminas; Ioannis Savva; Christos Kyrkou {Christos Kyrkou Dblpjfxjggd}; Maria K. Michael {Maria K. Michael Dblpbaxcgdd}; Theocharis Theocharides {Theocharis Theocharides Dblpfjxdjdd}
+Enabling HPC for QoS-sensitive Applications: The MANGO Approach | José Flich {José Flich Dblpihxbbfi}; Giovanni Agosta {Giovanni Agosta Dblpaxgiovanniagosta}; Philipp Ampletzerz; David Atienza Alonso; Carlo Brandolese; Alessandro Cilardo {Alessandro Cilardo Dblpbixcjfb}; William Fornaciari {William Fornaciari Dblpbgxejej}; Ynse Hoornenborg; Mario Kovač; Bruno Maitre; Giuseppe Massari; Hrvoje Mlinarić; Ermis Papastefanakis; Fabrice Roudet; Rafael Tornero {Rafael Tornero Dblpgjxghib}; Davide Zoni {Davide Zoni Dblpfdxbajch}
+Enabling Simultaneously Bi-Directional TSV Signaling for Energy and Area Efficient 3D-ICs | Sunghyun Park; Alice Wang; Uming Ko; Li-Shiuan Peh {Li-Shiuan Peh Dblpigxcbga}; Anantha P. Chandrakasan
+Enabling the Heterogeneous Accelerator Model on Ultra-Low Power Microcontroller Platforms | Francesco Conti {Francesco Conti Dblpfaxijdcyb}; Daniele Palossi {Daniele Palossi Dblpbebxbcie}; Andrea Marongiu {Andrea Marongiu Dblpfixfgbb}; Davide Rossi {Davide Rossi Dblpedxcibfyb}; L. Benini {Luca Benini Dblpbxlucabenini}
+Energy Efficiency in Cloud-Based MapReduce Applications through Better Performance Estimation | Seyed Morteza Nabavinejad; Maziar Goudarzi
+Energy-Efficient Cache Memories using a Dual-Vt 4T SRAM Cell with Read-Assist Techniques | Alireza Shafaei; Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}
+Energy Efficient Transceiver in Wireless Network on Chip Architectures | Vincenzo Catania {Vincenzo Catania Dblpbcxfcj}; Andrea Mineo; Salvatore Monteleone {Salvatore Monteleone Dblpbbjxjffg}; Maurizio Palesi {Maurizio Palesi Dblpefxbacf}; Davide Patti {Davide Patti Dblpjhxfij}
+Energy Efficient Video Fusion with Heterogeneous CPU-FPGA Devices | Peng Sun; Alin Achim; Ian Hasler; Paul Hill; Jose Luis Nunez-Yanez {José L. Núñez-Yáñez Dblpjjxdcfi}
+Energy Minimization at All Layers of the Data Center: The ParaDIME Project | Oscar Palomar; Santhosh Kumar Rethinagiri; Gülay Yalçın; Rubén Titos-Gil; Pablo Prieto; Emma Torrella; Osman Ünsal {Osman S. Unsal Dblphjxbiaj}; Adrián Cristal {Adrián Cristal Kestelman Dblpebxbbci}; Pascal A. Felber {Pascal Felber Dblpfxpascalfelber}; Anita Sobe; Yaroslav Hayduk; Mascha Kurpicz-Briki; Christof W. Fetzer {Christof Fetzer Dblpfxchristoffetzer}; Thomas Knauth; Malte Schneegaß; Jens Struckmeier; Dragomir Milojevic {Dragomir Milojevic Dblpidxddei}
+Energy vs. Reliability Trade-offs Exploration in Biomedical Ultra-Low Power Devices | Loris Duch; Pablo Valle; Shrikanth Ganapathy; Andreas Peter Burg {Andreas Burg Dblpgjxjfeh}; David Atienza {David Atienza Dblpaxdavidatienza}
+Error Resilience and Energy Efficiency: An LDPC Decoder Design Study | Philipp Schläfer; Chu-Hsiang Huang; Clayton Schoeny; Christian Weis {Christian Weis Dblpfbxbaafc}; Yao Li; Norbert Wehn {Norbert Wehn Dblpeixgjia}; Lara Dolecek
+Estimating Delay Differences of Arbiter PUFs Using Silicon Data | Sandeep Avvaru; Chen Zhou; Saroj Satapathy; Yingjie Lao; Chris H. Kim; Keshab K. Parhi
+EUROSERVER: Share-Anything Scale-Out Micro-Server Design | Manolis Marazakis; John Goodacre; Didier Fuin; Paul Carpenter {Paul Carpenter Dblpijxghci}; John Thomson; Emil Matúš {Emil Matús Dblpefxdfii}; Antimo Bruno; Per Stenström; Jerome Martin; Yves Durand; Isabelle Dor
+Exploiting CPU-Load and Data Correlations in Multi-Objective VM Placement for Geo-Distributed Data Centers | Ali Pahlevan; Pablo Valle; David Atienza {David Atienza Dblpaxdavidatienza}
+Exploiting Inherent Characteristics of Reversible Circuits for Faster Combinational Equivalence Checking | Luca Amarù {Luca G. Amarù Dblpbcjxhhbj}; Pierre‐Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}; Robert Wille {Robert Wille Dblpjixbhee}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+Exploiting More Parallelism from Write Operations on PCM | Zheng Li; Fang Wang {Fang Wang Dblpdfxfgcfyb}; Yu Hua {Yu Hua Dblpfcxdbbfyb}; Wei Tong {Wei Tong Dblpbbxeheayb}; Jingning Liu {Jingning Liu Dblpjhxghdh}; Yu Chen {Yu Chen Dblpihxbcfeye}; Dan Feng {Dan Feng Dblpeixfjdjyb}
+Exploiting Process Variation for Retention Induced Refresh Minimization on Flash Memory | Yejia Di; Liang Shi {Liang Shi Dblpajxgaebyb}; Kaijie Wu; Chun Jason Xue {Chun Jason Xue Dblpxxchunjasonxue}
+Exploiting Resource-constrained Parallelism in Hard Real-Time Streaming Applications | Jelena Spasic; Di Liu {Di Liu Dblpbfxbhhhyc}; Todor P. Stefanov {Todor P. Stefanov Dblpfixfhdj}
+Exploiting Transaction Level Models for Observability-aware Post-silicon Test Generation | Farimah Farahmandi {Farimah Farahmandi Dblpbdhxjbfj}; Prabhat Mishra {Prabhat Mishra Dblpmxprabhatmishra}; Sandip Ray {Sandip Ray Dblpgbxbe}
+Exploring Specialized Near-Memory Processing for Data Intensive Operations | Salessawi Ferede Yitbarek; Tao Yang; Reetuparna Das; Todd M. Austin {Todd M. Austin Dblpaxtoddmaustin}
+Fading Memory Effects in a Memristor for Cellular Nanoscale Network Applications | Alon Ascoli; Ronald Tetzlaff; Leon Ong Chua; John Paul Strachan; Richard Stanley Williams
+Fast Logic Synthesis for RRAM-based In-Memory Computing using Majority-Inverter Graphs | Saeideh Shirinzadeh; Mathias Soeken {Mathias Soeken Dblpcaxdegg}; Pierre‐Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Fast Prototyping Platform for Navigation Systems with Sensors Fusion | Charly Bechara; Karim Ben Chehida; Mickael Guibert {Mickaël Guibert Dblpbhjxdbhb}; Renaud Schmit; Maria Lepecq; Laurent Soulier; Thomas Dombek; Yann Leclerc
+Fast Time-Domain Simulation for Reliable Fault Detection | Bratislav Tasić; Jos J. Dohmen; Rick Janssen; E. Jan W. ter Maten; Roland Pulch; Theo G. J. Beelen
+Fast-yet-accurate Variation-Aware Current and Voltage Modelling of Radiation-Induced Transient Fault | Hsuan‐Ming Huang {Hsuan-Ming Huang Dblpddxbaigi}; Yu‐Wen Lin; Charles H.‐P. Wen {Charles H.-P. Wen Dblpdhxidi}
+Fault-Tolerant 3-D Network-on-Chip Design using Dynamic Link Sharing | Seyyed Hossein Seyyedaghaei Rezaei; Mehdi Modarressi; Reza Yazdani Aminabadi; Masoud Daneshtalab {Masoud Daneshtalab Dblpfdxhhb}
+Fault Tolerant Non-Volatile Spintronic Flip-Flop | Rajendra Bishnoi {Rajendra Bishnoi Dblpbecxaced}; Fabian Oboril; Mehdi Baradaran Tahoori {Mehdi B. Tahoori Dblpffxdfij}
+FLIC: Fast, Lightweight Checkpointing for Mobile Virtualization using NVRAM | Kan Zhong; Duo Liu {Duo Liu Dblpjbxgcayc}; Liang Liang; Linbo Long {Linbo Long Dblpbebxagah}; Yi Lin {Yi-Ting Lin Dblpcegxgcjh}; Zili Shao {Zili Shao Dblpaixgief}
+Formal Analysis Based Evaluation of Software Defined Networking for Time-Sensitive Ethernet | Daniel Thiele; Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+Formal Probabilistic Analysis of Distributed Resource Management Schemes in On-Chip Systems | Shafaq Iqtedar; Osman Hasan {Osman Hasan Dblpcfxcicg}; Muhammad Shafique {Muhammad Shafique Dblpsxmuhammadshafique}; Jörg Henkel {Jörg Henkel Dblphxjorghenkel}
+Formal Verification of Clock Domain Crossing using Gate-level Models of Metastable Flip-Flops | Ghaith Tarawneh; Andrey Mokhov; Alex Yakovlev {Alex Yakovlev Dblpidxeidh}
+Formal Verification of Integer Multipliers by Combining Gröbner Basis with Logic Reduction | Amr A. R. Sayed-Ahmed; Daniel J. Grosse {Daniel Große Dblpgixhfi}; Ulrich Kühne; Mathias Soeken {Mathias Soeken Dblpcaxdegg}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Formal Worst-Case Timing Analysis of Ethernet TSN’s Burst-Limiting Shaper | Daniel Thiele; Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+Frequency Scheduling For Resilient Chip Multi-Processors Operating at Near Threshold Voltage | Ying Wang {Ying Wang Dblpjexdbaeyb}; Huawei Li {Huawei Li Dblphaxfhgyb}; Xiaowei Li {Xiaowei Li Dblpdhxfdhcyb}
+GLAsT: Learning Formal Grammars to Translate Natural Language Specifications into Hardware Assertions | Christopher B. Harris; Ian G. Harris
+GRATER: An Approximation Workflow for Exploiting Data-Level Parallelism in FPGA Acceleration | Atieh Lotfi; Abbas Rahimi {Abbas Rahimi Dblpeixjdfa}; Amir Yazdanbakhsh; Hadi Esmaeilzadeh; Rajesh K. Gupta
+Grid-based Self-Aligned Quadruple Patterning Aware Two Dimensional Routing Pattern | Takeshi Ihara; Atsushi Takahashi; Chikaaki Kodama
+Guarantees for Runnable Entities with Heterogeneous Real-Time Requirements | Leonie Ahrendts; Zain A. H. Hammadeh {Zain Alabedin Haj Hammadeh Dblpbgaxhegd}; Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+Handling Complex Dependencies in System Design | Mischa Möstl; Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+Handling complex dependencies in system design mischa | Mischa Möstl; Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+Hardware Accelerator for Analytics of Sparse Data | Eriko Nurvitadhi; Asit K Mishra; Yu Wang; Ganesh Venkatesh; Debbie Marr
+Hardware Security Thorough Supply Chain Assurance / NIST | Yaw S. Obeng; David A. Brown {David Brown Dblpbexhadh}; Colm Nolan
+Hardware Security Through Chain Assurance | Yaw S. Obeng; Colm Nolan; David Brown {David Brown Dblpbexhadh}
+Hardware Trojans in Incompletely Specified On-chip Bus Systems | Nicole Fern; İsmail San; Çetin Kaya Koç; Kwang-Ting Tim Cheng {Kwang-Ting (Tim) Cheng Dblpcxkwangtingcheng}
+High-Efficiency Logarithmic Number Unit Design based on an Improved Cotransformation Scheme | Youri Popoff; Florian Scheidegger; Michael Schaffner; Michael Gautschi; Frank K. Gürkaynak {Frank K. Gürkaynak Dblpcixgchc}; L. Benini {Luca Benini Dblpbxlucabenini}
+High Performance Time-of-Flight and Color Sensor Fusion with Image-Guided Depth Super Resolution | Hannes Plank; Gerald Holweg; Thomas Herndl; Norbert Druml
+Highly Efficient Reconfigurable Parallel Graph Cuts for Embedded Vision | Antonis Nikitakis; Ioannis Papaefstathiou {Ioannis Papaefstathiou Dblpbjxeeij}
+Holistic Coupled Field and Circuit Simulation | Wim Schoenmaker; Peter Meuris; Christian Strohm; Caren Tischendorf
+HPAZ: a High-throughput Pipeline Architecture of ZUC in Hardware | Zongbin Liu; Qinglong Zhang; Cunqing Ma; Changting Li; Jiwu Jing
+Implementation and Quality Testing for Compact Models Implemented in Verilog-A | A. Mukherjee; Andreas Pawlak; M. Schröter; D. Céli; Zoltan Huszka
+Improved Performance of 3DIC Implementations Through Inherent Awareness of Mix-and-Match Die Stacking | Kwangsoo Han; Andrew B. Kahng {Andrew B. Kahng Dblpkxandrewbkahng}; Jiajia Li
+Improving Performance by Monitoring While Maintaining Worst-Case Guarantees | Jakaria Abdullah; Kai Lampka; Wang Yi {Wang Yi Dblpyxwangyi}
+Improving Performance Guarantees in Wormhole Mesh NoC Designs | Miloš Panić; Carles Hernández {Carles Hernández Dblphhxhede}; Jaume Abella {Jaume Abella Dblpjhxffee}; Antoni Roca; Eduardo Quiñonesy; Francisco Javier Cazorla {Francisco J. Cazorla Dblpfcxbgcj}
+Improving Scalability of CMPs with Dense ACCs Coverage | Nasibeh Teimouri; Hamed Tabkhi {Hamed Tabkhi Dblpehxdcfi}; Gunar Schirner {Gunar Schirner Dblpiixecdb}
+Improving SRAM Test Quality by Leveraging Self-timed Circuits | Josef Kinseher; Leonardo B. Zordan; Ilia Polian {Ilia Polian Dblpjexeffc}; Andreas Leininger
+Inexact Designs for Approximate Low Power Addition by Cell Replacement | Haider A. F. Almurib; T. Nandha Kumar; Fabrizio Lombardi
+Instruction Set Extensions for Secure Applications | Francesco Regazzoni {Francesco Regazzoni Dblpdbxbeijyb}; Paolo Ienne
+Integrated and Real-Time Quantitative Analysis Using Cyberphysical Digital-Microfluidic Biochips | Mohamed Ibrahim {Mohamed Ibrahim Dblpiaxgcggyc}; Krishnendu Chakrabarty {Krishnendu Chakrabarty Dblpcxkrishnenduchakrabarty}; Kristin Scott
+Integrating Symbolic and Statistical Methods for Testing Intelligent Systems Applications to Machine Learning and Computer Vision | Arvind Ramanathan; Laura Pullum; Faraz Hussain; Dwaipayan Chakrabarty; Sumit Kumar Jha {Sumit Kumar Jha Dblpafxfaegyb}
+Integration of Mixed-signal Components into Virtual Platforms for Holistic Simulation of Smart Systems | Enrico Fraccaroli {Enrico Fraccaroli Dblpbhaxachf}; Michele Lora {Michele Lora Dblphcxbaaab}; Sara Vinco {Sara Vinco Dblpcfxhdff}; Davide Quaglia {Davide Quaglia Dblpiaxegic}; Franco Fummi {Franco Fummi Dblpfaxcaij}
+Integration of ROP/JOP Monitoring IPs in an ARM-based SoC | Yongje Lee; Jin‐Yong Lee; Ingoo Heo; Dongil Hwang {Dongil Hwang Dblpbgdxigeb}; Yunheung Paek {Yunheung Paek Dblpgfxdhfb}
+Inverters’ Self-Checking Monitors for Reliable Photovoltaic Systems | M. Omaña; Alessandro Fiore; Cecilia Metra
+Keep It Slow and in Time: Online DVFS with Hard Real-Time Workloads | Kai Lampka; Björn Forsberg {Björn Forsberg Dblpbhjxcjhd}
+Large Vector Extensions Inside the HMC | Marco A. Z. Alves; Matthias Diener; Paulo C. Santos {Paulo C. Santos Dblpbcfxcfha}; Luigi Carro {Luigi Carro Dblpcfxfcbe}
+Lazy Pipelines: Enhancing Quality in Approximate Computing | Georgios Tziantzioulis; Ali Murat Gok; Sutan Faisal; Nikos Hardavellas; Seda Ogrenci-Memik; Srinivasan Parthsarathy
+Leader: Accelerating ReRAM-based Main Memory by Leveraging Access Latency Discrepancy in Crossbar Arrays | Hang Zhang; Nong Xiao {Nong Xiao Dblpecxcfcfyb}; Fang Liu; Zhiguang Chen {Zhiguang Chen Dblphfxheejyb}
+Learning-Based Dynamic Reliability Management For Dark Silicon Processor Considering EM Effects | Taeyoung Kim; Xin Huang {Xin Huang Dblpjixfhggyb}; Hai‐Bao Chen {Hai-Bao Chen Dblpgixbadge}; Valeriy Sukharev; Sheldon X.-D. Tan {Sheldon X.-D. Tan Dblptxsxdtan}
+Lessons Learned from the EU Project T-CREST | Martin Schoeberl
+Leverage Emerging Technologies For DPA-Resilient Block Cipher Design | Yu Bi; Kaveh Shamsi {Kaveh Shamsi Dblpbhdxhbee}; Jiann Shiun Yuan; Francois-Xavier Standaer; Yier Jin {Yier Jin Dblpdexhfg}
+Leveraging Power Spectral Density for Scalable System-Level Accuracy Evaluation | Benjamin Barrois; Karthick Parashar; Olivier Sentieys {Olivier Sentieys Dblpcixeabe}
+Lifetime-aware Load Distribution Policies in Multi-core Systems: An In-depth Analysis | Cristiana Bolchini {Cristiana Bolchini Dblpbxcristianabolchini}; Luca Cassano {Luca Cassano Dblpedxbadbd}; Antonio Miele {Antonio Miele Dblpegxeaaj}
+Lossless Compression Algorithm Based on Dictionary Coding for Multiple E-Beam Direct Write System | Pei‐Chun Lin; Yu-Hsuan Pai; Yu-Hsiang Chiu; Shao-Yuan Fang; Charlie Chung‐Ping Chen {Charlie Chung-Ping Chen Dblpcxcharliechungpingchen}
+Low Normalized Energy Derivation Asynchronous Circuit Synthesis Flow through Fork-Join Slack Matching for Cryptographic Applications | Nan Liu; Kwen‐Siong Chong; Weng‐Geng Ho; Bah‐Hwee Gwee; Joseph Sylvester Chang
+Low-Overhead Adaptive Constrast Enhancement and Power Reduction for OLEDs | Daniele Jahier Pagliari {Daniele Jahier Pagliari Dblpbhdxhbdd}; Massimo Poncino {Massimo Poncino Dblpcaxgjb}; Enrico Macii {Enrico Macii Dblpjhxggei}
+Low-power Multichannel Spectro-temporal Feature Extraction Circuit for Audio Pattern Wake-up | Dinko Oletić; Vedran Bilas; Michele Magno {Michele Magno Dblpjdxfjcd}; N. Felber; L. Benini {Luca Benini Dblpbxlucabenini}
+Machine Learned Machines: Adaptive Co-optimization of Caches, Cores, and On-chip Network | Rahul Jain; Preeti Ranjan Panda {Preeti Ranjan Panda Dblpegxbjcj}; Sreenivas Subramoney {Sreenivas Subramoney Dblpdgxbdia}
+Mantissa-Masking for Energy-Efficient Floating-Point LTE Uplink MIMO Baseband Processing | Daniel Guenther; Tomas Henriksson; Rainer Leupers {Rainer Leupers Dblpbexgdag}; Gerd Ascheid
+MASC: Ultra-Low Energy Multiple-Access Single-Charge TCAM for Approximate Computing | Mohsen Imani {Mohsen Imani Dblpbdjxijge}; Shruti R. Patil; Tajana Rosing {Tajana Rosing Dblpsxtajanasimunic}
+Matlab to C Compilation Targeting Application Specific Instruction Set Processors | Ioannis Latifis; Karthick Parashar; Grigoris Dimitroulakos; Hans Cappelle; Christakis Lezos; Francky Catthoor {Francky Catthoor Dblpgbxddac}
+MCAPI-compliant Hardware Buffer Manager Mechanism to Support Communication in Multi-Core Architectures | Thiago Raupp da Rosa; Thomas Mesquida {Thomas Mesquida Dblpbhjxdbed}; Romain Lemaire {Romain Lemaire Dblpfexghb}; Fabien Clermidy
+MCXplore: An Automated Framework for Validating Memory Controller Designs | Mohamed Hassan; Hiren Patel {Hiren D. Patel Dblpgfxfgjj}
+Memory-Access Aware DVFS for Network-on-Chip in CMPs | Yuan Yao {Yuan Yao Dblpcfxebcayj}; Zhonghai Lu {Zhonghai Lu Dblpfhxfbdf}
+minFlash: A Minimalistic Clustered Flash Array | Ming Liu; Sang-Woo Jun {Sang-Woo Jun Dblpbcexhcab}; Sungjin Lee; Jamey Hicks; Arvind Arvind
+Minimizing Peak Temperature for Pipelined Hard Real-time Systems | Long Cheng; Kai Huang {Kai Huang Dblpigxeijyb}; Gang Chen {Gang Chen Dblpghxgdidycd}; Biao Hu; Alois Knoll
+MNSIM: Simulation Platform for Memristor-based Neuromorphic Computing System | Lixue Xia; Boxun Li; Tianqi Tang; Peng Gu; Xiling Yin; Wenqin Huangfu; Pai-Yu Chen; Shimeng Yu {Shimeng Yu Dblpgaxbbdfi}; Yu Kevin Cao {Yu Cao Dblpgixgfgdyb}; Yu Wang; Yuan Xie {Yuan Xie Dblpxxyuanxie}; Huazhong Yang {Huazhong Yang Dblpjexbbci}
+Model Order Reduction for Nanoelectronics Coupled Problems with Many Inputs | Nicodemus Banagaaya; L. Feng {Lang Feng Dblpcbbxaahbyb}; Wim Schoenmaker; Peter Meuris; Aarnout Wieers; Renaud Gillon; Peter Benner
+Modeling Fabrication Non-Uniformity in Chip-Scale Silicon Photonic Interconnects | Mahdi Nikdast {Mahdi Nikdast Dblpahxidbe}; Gabriela Nicolescu; Jelena Trajković; Odile Liboiron-Ladouceur
+Modular Code Generation for Emulating the Electrical Conduction System of the Human Heart | Nathan T. Allen; Sidharta Andalam; Partha S. Roop {Partha S. Roop Dblprxparthasroop}; Avinash Malik; Mark L. Trew; Nitish D. Patel
+Monitoring of MTL Specifications With IBM’s Spiking-Neuron Model | Konstantin Selyunin; Thang Nguyen; Ezio Bartocci; Dejan Ničković; Radu Grosu {Radu Grosu Dblpjexfecb}
+Multi-Harmonic Nonlinear Modeling of Low-power PWM DC-DC Converters Operating in CCM and DCM | Ya Wang {Ya Wang Dblpddxbiec}; Di Gao; Dani A. Tannir; Peng Li {Peng Li Dblpidxgdfdyb}
+MULTI-POS: Marie Curie Network in Multi-technology Positioning | Jari Nurmi {Jari Nurmi Dblpdgxgfcj}; Elena Simona Lohan
+Multi-Story Power Distribution Networks for GPUs | Qixiang Zhang; Liangzhen Lai; Mark Gottscho; Puneet Gupta {Puneet Gupta Dblpagxbdidyb}
+Multiplier-less Artificial Neurons Exploiting Error Resiliency for Energy-Efficient Neural Computing | Syed Shakib Sarwar; Swagath Venkataramani {Swagath Venkataramani Dblpeixbbegi}; Anand Raghunathan {Anand Raghunathan Dblphexdheh}; Kaushik Roy {Kaushik Roy Dblprxkaushikroy}
+Network Delay-Aware Energy Management for Mobile Systems | Minho Ju; Hyeonggyu Kim; Soontae Kim {Soontae Kim Dblpkxsoontaekim}
+OLITS: An Ohm’s Law-like Traffic Splitting Model Based on Congestion Prediction | Gaoming Du; Yanghao Ou; Xiang‐Yang Li; Ping Song; Zhonghai Lu {Zhonghai Lu Dblpfhxfbdf}; Minglun Gao
+On-chip Fingerprinting of IC Topology for Integrity Verification | Maxime Lecomte; Jacques Fournier; Philippe Maurine
+On the Development of a New Countermeasure Based on a Laser Attack RTL Fault Model | Charalampos Ananiadis; Athanasios Papadimitriou {Athanasios Papadimitriou Dblpbeexegcf}; David Hély {David Hély Dblpebxgbbc}; Vincent Beroulle {Vincent Beroulle Dblpfbxfhhc}; Paolo Maistri {Paolo Maistri Dblpacxgeac}; R. Leveugle
+On the Use of Forward Body Biasing to Decrease the Repeatability of Laser-Induced Faults | Marc Lacruche; Noémie Béringuier-Boher; Jean-Max Dutertre {Jean-Max Dutertre Dblpjbxhjhd}; Jean-Baptiste Rigaud {Jean-Baptiste Rigaud Dblpaexcchc}; Edith Kussener
+Online Heuristic for the Multi-objective Generalized Traveling Salesman Problem | Joost van Pinxten; Marc C. W. Geilen {Marc Geilen Dblpigxcecb}; Twan Basten {Twan Basten Dblpbxtwanbasten}; Umar Waqas; Lou Somers
+Optimization for Multiple Patterning Lithography with Cutting Process and Beyond | Jian Kuang; Evangeline F. Y. Young {Evangeline F. Y. Young Dblpyxefyyoung}
+Optimizing Majority-Inverter Graphs With Functional Hashing | Mathias Soeken {Mathias Soeken Dblpcaxdegg}; Luca Amarù {Luca G. Amarù Dblpbcjxhhbj}; Pierre‐Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+Oracle-Guided Incremental SAT Solving to Reverse Engineer Camouflaged Logic Circuits | Duo Liu {Duo Liu Dblpjbxgcayc}; Cunxi Yu {Cunxi Yu Dblpbgdxdgfe}; Xiangyu Zhang {Xiangyu Zhang Dblpjfxdhgayc}; Daniel E. Holcomb {Daniel E. Holcomb Dblpghxhfid}
+Orthogonal Signal Modeling and Operational Computation of AMS Circuits for Fast and Accurate System Simulation | Leandro Gil; Martin Radetzki
+OTEM: Optimized Thermal and Energy Management for Hybrid Electrical Energy Storage in Electric Vehicles | Korosh Vatanparvar; Mohammad Abdullah Al Faruque {Mohammad Abdullah Al Faruque Dblpagxbfcb}
+Ouessant: Flexible Integration of Dedicated Coprocessors in Systems On Chip | Pierre-Henri Horrein; Philip-Dylan Gleonec; Erwan Libessart; André Lalevée; Matthieu Arzel
+Packet Security with Path Sensitization for NoCs | Travis Boraten; Avinash Karanth {Avinash Karanth Dblpfjxgdie}
+PAIS: Parallelization Aware Instruction Scheduling for Improving Soft-error Reliability of GPU-based Systems | Haeseung Lee; Hsinchung Chen; Mohammad Abdullah Al Faruque {Mohammad Abdullah Al Faruque Dblpagxbfcb}
+@panel Panel: Looking Backwards and Forwards | Marco Casale-Rossi; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}; Antun Domic; Enrico Macii {Enrico Macii Dblpjhxggei}; Domenico Rossi; Joe Sawicki
+Pareto Front Analog Layout Placement using Satisfiability Modulo Theories | Sherif M. Saif; Mohamed Amin Dessouky; Mohamed Watheq El-Kharashi; Hazem M. Abbas; Salwa M. Nassar
+Path Selection and Sensor Insertion Flow for Age Monitoring in FPGAs | Mohammad Ebrahimi; Zana Ghaderi; Eli Bozorgzadeh {Eli Bozorgzadeh Dblpbxelahehbozorgzadeh}; Zain Navabi
+Performance-Centric Scheduling with Task Migration for a Heterogeneous Compute Node in the Data Center | Achim Lösch; Tobias Beisel; Tobias Kenter; Christian Plessl; Marco Platzner {Marco Platzner Dblpgixdhci}
+PhoNoCMap: an Application Mapping Tool for Photonic Networks-on-Chip | Edoardo Fusella; Alessandro Cilardo {Alessandro Cilardo Dblpbixcjfb}
+PolyGP: Improving GP-Based Analog Optimization through Accurate High-Order Monomials and Semidefinite Relaxation | Ye Wang {Ye Wang Dblpeexgcjc}; Constantine Caramanis; Michael E. Orshansky {Michael Orshansky Dblpdixdjjj}
+Power-Efficient Load-Balancing on Heterogeneous Computing Platforms | Muhammad Usman Karim Khan; Muhammad Shafique {Muhammad Shafique Dblpsxmuhammadshafique}; Apratim Gupta; Thomas Schumann; Jörg Henkel {Jörg Henkel Dblphxjorghenkel}
+Practical Evaluation of Code Injection in Encrypted Firmware Updates | Oscar M. Guillen; Dawin Schmidt; Georg Sigl {Georg Sigl Dblpijxegcb}
+Practical ILP-based Routing of Standard Cells | Hsueh-Ju Lu; En-Jang Jang; Ang Lu; Yu Zhang {Yu Zhang Dblpfaxghbybab}; Yu-He Chang; Chi‐Hung Lin; Rung‐Bin Lin
+Practical Way Halting by Speculatively Accessing Halt Tags | Daniel Moreau; Alen Bardizbanyan; Magnus Själander {Magnus Själander Dblpfdxbhch}; David B. Whalley; Per Larsson-Edefors
+PRADA: Combating Voltage Noise in the NoC Power Supply Through Flow-Control and Routing Algorithms | Prabal Basu; Rajesh Jayashankara Shridevi; Koushik Chakraborty; Sanghamitra Roy
+Pre-Bond Testing of the Silicon Interposer in 2.5D ICs | Ran Wang; Zipeng Li; Sukeshwar Kannan; Krishnendu Chakrabarty {Krishnendu Chakrabarty Dblpcxkrishnenduchakrabarty}
+Precision Timed Industrial Automation Systems | Matthew M. Y. Kuo; Sidharta Andalam; Partha S. Roop {Partha S. Roop Dblprxparthasroop}
+Probabilistic Error Models for Machine Learning Kernels Implemented on Stochastic Nanoscale Fabrics | Sai Zhang {Sai Qian Zhang Dblpbgexhjef}; Naresh R. Shanbhag {Naresh R. Shanbhag Dblphcxgdba}
+Probabilistic WCET Estimation in Presence of Hardware for Mitigating the Impact of Permanent Faults | Damien Hardy; Isabelle Puaut {Isabelle Puaut Dblpefxcjf}; Yiannakis Sazeides {Yiannakis Sazeides Dblpdixbbda}
+Program Transformations in the POLCA Project | Jan Kuper; Lutz Schubert; Kilian Kempf; Colin W. Glass; Daniel Rubio Bonilla; Manuel Carro
+Proposal for Fast Directional Energy Interchange Used in MCMC-Based Autonomous Decentralized Mechanism toward Resilient Microgrid | Yusuke Sakumoto; Ittetsu Taniguchi {Ittetsu Taniguchi Dblpjaxjgb}
+Providing Formal Latency Guarantees for ARQ-based Protocols in Networks-on-Chip | Eberle A. Rambo; Selma Saidi {Selma Saidi Dblpjfxbaied}; Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+Quantifying Hardware Security Using Joint Information Flow Analysis | Ryan Kastner; Wei Hu {Wei Hu Dblpfcxbhdyi}; Alric Althoff
+Quantifying the Benefits of Compressed Sensing on a WBSN-based Real-Time Biosignal Monitor | Daniele Bortolotti; Bojan Milosevic; Andrea Bartolini {Andrea Bartolini Dblpefxbbjd}; Elisabetta Farellaand Luca Benini
+Quantitative Timing Analysis of UML Activity Diagrams Using Statistical Model Checking | Fan Gu; Xinqian Zhang; Mingsong Chen {Mingsong Chen Dblpjfxfhdyb}; Daniel J. Grosse {Daniel Große Dblpgixhfi}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Rack-scale Disaggregated Cloud Data Centers: The dReDBox Project Vision | Kostas Katrinis; Dimitris Syrivelis; Dionisios N. Pnevmatikatos {Dionisios N. Pnevmatikatos Dblpaexdgjg}; Georgios Zervas; Dimitris Theodoropoulos {Dimitris Theodoropoulos Dblpdfxfaddyb}; Iordanis Koutsopoulos; Kobi Hasharoni; Daniel Raho {Daniel Raho Dblpbfexafcd}; Christian Pinto {Christian Pinto Dblphjxidga}; F. Espina; Sergio López-Buedo; Qianqiao Chen; Mario Nemirovsky; Damián Roca; Hans-Peter Klös; T. Berends
+Radiation-Hardened DSP Configurations for Implementing Arithmetic Functions on FPGA | M. Sánchez-Élez; Inmaculada Pardines; Felipe Serrano; Hortensia Mecha
+Real-Time Analysis of Engine Control Applications with Speed Estimation | Alessandro Biondi {Alessandro Biondi Dblpbfdxabac}; Giorgio Buttazzo
+Real-Time System-Level Implementation of a Telepresence Robot Using an Embedded GPU Platform | Muhammad Teguh Satria; Swathi Gurumani; Wang Zheng; Keng Peng Tee; Augustine Koh; Yu Rong Pan; Kyle Rupnow; Deming Chen {Deming Chen Dblpdhxbcde}
+Reconfigurable Nanowire Transistors with Multiple Independent Gates for Efficient and Programmable Combinational Circuits | Jens Trommer {Jens Trommer Dblpbeexeggi}; André Heinzig; Tim Baldauf; Thomas Mikolajick {Thomas Mikolajick Dblpbeexeeff}; Walter Michael Weber {Walter M. Weber Dblpbeexeibd}; Michael Raitza {Michael Raitza Dblpbcbxbgfc}; Marcus Völp
+RECORD: Reducing Register Traffic for Checkpointing in Embedded Processors | Tuo Li {Tuo Li Dblpebxeiahyb}; Jude Angelo Ambrose; Sri Parameswaran {Sri Parameswaran Dblpdixgcc}
+Recursive Hierarchical DFT Methodology with Multi-level Clock Control and Scan Pattern Retargeting | Dan Trock; Rick Fisette
+Redundant Via Insertion in Directed Self-Assembly Lithography | Woohyun Chung; Seongbo Shim; Youngsoo Shin {Youngsoo Shin Dblpibxhfa}
+Reliability and Performance Trade-offs for 3D NoC-Enabled Multicore Chips | Sourav Das {Sourav Das Dblpdbxgiai}; Janardhan Rao Doppa {Janardhan Rao Doppa Dblpddxidff}; Partha Pratim Pande {Partha Pratim Pande Dblpbhxhaba}; Krishnendu Chakrabarty {Krishnendu Chakrabarty Dblpcxkrishnenduchakrabarty}
+Requirements-Centric Closed-Loop Validation of Implantable Cardiac Devices | Weiwei Ai; Nitish D. Patel; Partha S. Roop {Partha S. Roop Dblprxparthasroop}
+Resistive Bloom Filters: From Approximate Membership to Approximate Computing with Bounded Errors | Vahideh Akhlaghi; Abbas Rahimi {Abbas Rahimi Dblpeixjdfa}; Rajesh K. Gupta
+Resistive Configurable Associative Memory for Approximate Computing | Mohsen Imani {Mohsen Imani Dblpbdjxijge}; Abbas Rahimi {Abbas Rahimi Dblpeixjdfa}; Tajana Rosing {Tajana Rosing Dblpsxtajanasimunic}
+Resource-Aware Functional ECO Patch Generation | An-Che Cheng; Iris Hui-Ru Jiang {Iris Hui-Ru Jiang Dblpjgxbjed}; Jing-Yang Jou {Jing-Yang Jou Dblpcgxfbbh}
+Resource Utilization and Quality-of-Control Trade-off for a Composable Platform | Juan Valencia; Eelco P. van Horssen; Dip Goswami {Dip Goswami Dblphaxbdia}; W.P.M.H. Heemels; Kees G. W. Goossens {Kees Goossens Dblpgxkeesgoossens}
+Response-Time Analysis of DAG Tasks under Fixed Priority Scheduling with Limited Preemptions | María A. Serrano; Alessandra Melani; Marko Bertogna; Eduardo Quiñones {Eduardo Quiñones Dblpcbxfjf}
+Root-Cause Analysis for Memory-Locked Errors | John Adler; Djordje Maksimovic; Andreas G. Veneris
+RT Level Timing Modeling for Aging Prediction | Nils Koppaetzky; Malte Metzdorf; Reef Eilers; Domenik Helms; Wolfgang H. Nebel
+Run Time Interpretation for Creating Custom Accelerators | Sen Ma; Zeyad T. Aklah; David Andrews
+Run-time Phase Prediction for a Reconfigurable VLIW Processor | Qi Guo; Anderson L. Sartor; Anthony Brandon; Antonio Carlos Schneider Beck {Antonio Carlos Schneider Beck Dblpacxhacb}; Xuehai Zhou {Xuehai Zhou Dblpfdxcjgjyb}; Stephan Wong {Stephan Wong Dblpbcxebec}
+Runtime Interval Optimization and Dependable Performance for Application-Level Checkpointing | Apostolos Kokolis; Alexandros Mavrogiannis; Dimitrios C. Rodopoulos; Christos Strydis {Christos Strydis Dblpcdxbbbb}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
+Sampling-based Buffer Insertion for Post-Silicon Yield Improvement under Process Variability | Grace Li Zhang {Grace Li Zhang Dblpbhjxdagi}; Bing Li; Ulf Schlichtmann {Ulf Schlichtmann Dblpahxgieb}
+Saturated Min-Sum Decoding: An “Afterburner” for LDPC Decoder Hardware | Stefan Scholl; Philipp Schläfer; Norbert Wehn {Norbert Wehn Dblpeixgjia}
+Securing the Cloud with Reconfigurable Computing: An FPGA Accelerator for Homomorphic Encryption | Alessandro Cilardo {Alessandro Cilardo Dblpbixcjfb}; Domenico Argenziano
+Security-Aware Development of Cyber-Physical Systems Illustrated with Automotive Case Study | Viacheslav Izosimov; Alexandros Asvestopoulos; Oscar Blomkvist; Martin Törngren
+Security In Industrie 4.0 — Challenges and Solutions for the Fourth Industrial Revolution | Michael Waidner; Michael E. Kasper {Michael Kasper Dblpagxj}
+SEERAD: A High Speed yet Energy-Efficient Rounding-based Approximate Divider | Reza Zendegani; Mehdi Kamal {Mehdi Kamal Dblpagxdade}; Arash Fayyazi {Arash Fayyazi Dblpbhjxcjdj}; Ali Afzali‐Kusha {Ali Afzali-Kusha Dblpahxbeaj}; Saeed Safari; Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}
+Self-Suspension Real-Time Tasks under Fixed-Relative-Deadline Fixed-Priority Scheduling | Wen-Hung Huang; Jian-Jia Chen {Jian-Jia Chen Dblphaxbjgb}
+Self-Triggered Controllers and Hard Real-Time Guarantees | Amir Aminifar; Paulo Tabuada; Petru Eles {Petru Eles Dblpexpetrueles}; Zebo Peng {Zebo Peng Dblppxzebopeng}
+Sequential Analysis Driven Reset Optimization to Improve Power, Area and Routability | Srihari Yechangunja; Raj Shekhar; Mohit Kumar {M. M. Selva Kumar Dblpeagxbgbh}; Nikhil Tripathi; Abhishek Mittal; Abhishek Ranjan; Jianfeng Liu; Minyoung Mo; Kyung-Tae Do; Jung Yun Choi; Sungho Park
+Shape Optimization of a Power MOS Device Under Uncertainties | Piotr Adam Putek; Peter Meuris; Roland Pulch; E. Jan W. ter Maten; Michael Günther; Wim Schoenmaker; Frederik Deleu; Aarnout Wieers
+Sieve-valve-aware Synthesis of Flow-based Microfluidic Biochips Considering Specific Biological Execution Limitations | Mengchu Li {Mengchu Li Dblpbhjxcjgf}; Tsun‐Ming Tseng {Tsun-Ming Tseng Dblpgfxidfi}; Bing Li; Tsung-Yi Ho {Tsung-Yi Ho Dblpgdxebib}; Ulf Schlichtmann {Ulf Schlichtmann Dblpahxgieb}
+Significance Driven Hybrid 8T-6T SRAM for Energy-Efficient Synaptic Storage in Artificial Neural Networks | Gopalakrishnan Srinivasan {Gopalakrishnan Srinivasan Dblpafxejbd}; Parami Wijesinghe; Syed Shakib Sarwar; Akhilesh Jaiswal; Kaushik Roy {Kaushik Roy Dblprxkaushikroy}
+Simulation of falling rain for robustness testing of video-based surround sensing systems | Dennis Hospach; Stefan Mueller; Wolfgang Rosenstiel; Oliver Bringmann {Oliver Bringmann Dblpagxgied}
+Simultaneous Slack Matching, Gate Sizing and Repeater Insertion for Asynchronous Circuits | Gang Wu; Chris Chong-Nuen Chu
+Slack-Based Resource Arbitration for Real-Time Networks-On-Chip | Adam Kostrzewa; Selma Saidi {Selma Saidi Dblpjfxbaied}; Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+Sliding Basket: An Adaptive ECC Scheme for Runtime Write Failure Suppression of STT-RAM Cache* | Xue Wang; Mengjie Mao; Enes Eken; Wujie Wen; Hai Helen Li {Hai Helen Li Dblpdaxfddayb}; Yiran Chen {Yiran Chen Dblpiaxbgeb}
+SOFIA: Software and Control Flow Integrity Architecture | Ruan de Clercq; Ronald De Keulenaer; Bart Coppens; Bohan Yang; Pieter Maene; Koen De Bosschere; Bart Preneel; Bjorn De Sutter; Ingrid M.R. Verbauwhede {Ingrid Verbauwhede Dblpjcxbg}
+Software Security: Vulnerabilities and Countermeasures for Two Attacker Models | Frank Piessens; Ingrid M.R. Verbauwhede {Ingrid Verbauwhede Dblpjcxbg}
+Sparsity-Oriented Sparse Solver Design for Circuit Simulation | Xiaoming Chen {Xiaoming Chen Dblphcxcghgyd}; Lixue Xia; Yu Wang; Huazhong Yang {Huazhong Yang Dblpjexbbci}
+Speed Optimization for Tasks with Two Resources | Alessandra Melani; Renato Mancuso; Daniel Cullina; Marco Caccamo {Marco Caccamo Dblpigxefa}; Lothar Thiele {Lothar Thiele Dblptxlotharthiele}
+Study of Workload Impact on BTI HCI Induced Aging of Digital Circuits | Ajith Sivadasan; F. Cacho; A. Benhassain; V. Huard; Lorena Anghel {Lorena Anghel Dblpbcxbadei}
+Supertask: Maximizing Runnable-level Parallelism in AUTOSAR Applications | Sebastian Kehr; Miloš Panić; Eduardo Quiñones {Eduardo Quiñones Dblpcbxfjf}; Bert Böddeker {Bert Böddeker Dblpcgxigdh}; Jorge Becerril Sandoval; Jaume Abella {Jaume Abella Dblpjhxffee}; Francisco Javier Cazorla {Francisco J. Cazorla Dblpfcxbgcj}; Günter Schäfer
+Swallow: Building an Energy-Transparent Many-Core Embedded Real-Time System | Simon J. Hollis; Steve Kerrison
+Synthesis of Approximate Coders for On-chip Interconnects Using Reversible Logic | Robert Wille {Robert Wille Dblpjixbhee}; Oliver Keszöcze {Oliver Keszöcze Dblpfixbaafc}; Stefan Hillmich {Stefan Hillmich Dblpbhjxcjdi}; Marcel Walter {Marcel Walter Dblpbfxbaiae}; Alberto García-Ortiz {Alberto García Ortiz Dblpiaxddie}
+System Level Synthesis for Virtual Memory Enabled Hardware Threads | Nicolas Estibals; Gaël Deest; Ali Hassan El Moussawi; Steven Derrien {Steven Derrien Dblpcixdihf}
+SystemC-Link: Parallel SystemC Simulation using Time-Decoupled Segments | Jan Henrik Weinstock {Jan Henrik Weinstock Dblpjixcafi}; Rainer Leupers {Rainer Leupers Dblpbexgdag}; Gerd Ascheid; Dietmar Petras; Andreas Hoffmann {Andreas Hoffmann Dblpcbxejciyc}
+Technology Transfer in Computing Systems: The TETRACOM Approach | Rainer Leupers {Rainer Leupers Dblpbexgdag}
+Testable Design of Repeaterless Low Swing On-Chip Interconnect | K. Naveen; Dinesh Kumar Sharma
+The Neuro Vector Engine: Flexibility to Improve Convolutional Net Efficiency for Wearable Vision | Maurice Peemen; Runbin Shi; Sohan Lal {Sohan Lal Dblpbddxjjce}; Ben H. H. Juurlink {Ben H. H. Juurlink Dblpicxccic}; Bart Mesman; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}
+The Programmable Logic-in-Memory(PLiM) Computer | Pierre‐Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}; Luca Amarù {Luca G. Amarù Dblpbcjxhhbj}; Anne Siemon; Eike Linn; Rainer M. Waser {Rainer Waser Dblpdbxdihe}; Anupam Chattopadhyay {Anupam Chattopadhyay Dblpjjxefdf}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+The Slowdown or Race-to-idle Question: Workload-Aware Energy Optimization of SMT Multicore Platforms under Process Variation | Anup Kumar Das {Anup Das Dblpjfxjgdj}; Geoff V. Merrett {Geoff V. Merrett Dblphjxcihe}; Bashir M. Al‐Hashimi {Bashir M. Al-Hashimi Dblpeixfbdj}
+Thermal-aware Dynamic Page Allocation Policy by Future Access Patterns for Hybrid Memory Cube (HMC) | Wei-Hen Lo; Kai-zen Liang; TingTing Hwang {TingTing Hwang Dblpfgxeajc}
+Thermal Aware Scheduling and Mapping of Multiphase Applications onto Chip Multiprocessor | Aryabartta Sahu
+Thermal-aware TSV Repair for Electromigration in 3D ICs | Shengcheng Wang; Mehdi Baradaran Tahoori {Mehdi B. Tahoori Dblpffxdfij}; Krishnendu Chakrabarty {Krishnendu Chakrabarty Dblpcxkrishnenduchakrabarty}
+Thermal Optimization using Adaptive Approximate Computing for Video Coding | Daniel Palomino; Muhammad Shafique {Muhammad Shafique Dblpsxmuhammadshafique}; Altamiro Susin; Jörg Henkel {Jörg Henkel Dblphxjorghenkel}
+Throughput Oriented FPGA Overlays Using DSP Blocks | Abhishek Kumar Jain; Douglas Leslie Maskell; Suhaib A. Fahmy {Suhaib A. Fahmy Dblpidxcgga}
+Topaz: Mining High-Level Safety Properties from Logic Simulation Traces | Ahmed Nassar; Fadi J Kurdahi {Fadi J. Kurdahi Dblpbjxfbbf}; Salam R. Zantout
+TOTAL: TRNG On-the-fly Testing for Attack Detection using Lightweight Hardware | Bohan Yang; Vladimir Rožić; Nele Mentens {Nele Mentens Dblpcdxdiha}; Wim Dehaene; Ingrid M.R. Verbauwhede {Ingrid Verbauwhede Dblpjcxbg}
+Touch-Based System for Beat-to-Beat Impedance Cardiogram Acquisition and Hemodynamic Parameters Estimation | Dionisije Sopic; Srinivasan Murali; Francisco Rincon; David Atienza {David Atienza Dblpaxdavidatienza}
+Towards a Highly Reliable SRAM-based PUFs | Elena Ioana Vatajelu {Elena-Ioana Vatajelu Dblpjdxiddh}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Paola Prinetto
+Towards Automatic Diagnosis of Minority Carriers Propagation Problems in HV/HT Automotive Smart Power ICs | Yasser Moursy; Hao Zou; Ramy Iskander; Pierre Tisserand; Dieu-My Ton; G. Pasetti; E. Seebacher; Alexander Steinmair; Thomas Gneiting; Heidrun Alius
+Towards Formal Verification of Real-World SystemC TLM Peripheral Models — A Case Study | Hoang M. Le; Vladimir Herdt {Vladimir Herdt Dblpbdaxbdhf}; Daniel J. Grosse {Daniel Große Dblpgixhfi}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Towards General Purpose Computations on Low-End Mobile GPUs | Matina Maria Trompouki {Matina Maria Trompouki Dblpbhjxdaij}; Leonidas Kosmidis {Leonidas Kosmidis Dblpbbixaibi}
+Towards Low Overhead Control Flow Checking Using Regular Structured Control | Zhiqi Zhu; Joseph Callenes-Sloan
+Towards Near-Threshold Server Processors | Ali Pahlevan; Javier Picorel; Arash Pourhabibi; Davide Rossi {Davide Rossi Dblpedxcibfyb}; Marina Zapater {Marina Zapater Dblpahxjjjb}; Andrea Bartolini {Andrea Bartolini Dblpefxbbjd}; Pablo Valle; David Atienza {David Atienza Dblpaxdavidatienza}; L. Benini {Luca Benini Dblpbxlucabenini}; Babak Falsafi
+Towards Performance and Reliability-Efficient Computing in the Dark Silicon Era | Jörg Henkel {Jörg Henkel Dblphxjorghenkel}; Santiago Pagani; Heba Khdr {Heba Khdr Dblpbcjxcaei}; Florian Kriebel; Semeen Rehman {Semeen Rehman Dblpdjxbadaa}; Muhammad Shafique {Muhammad Shafique Dblpsxmuhammadshafique}
+Trace-based Analysis Methodology of Program Flash Contention in Embedded Multicore Systems | Lin Li {Lin Li Dblphdxccfcyc}; Albrecht Mayer {Albrecht Mayer Dblpchxi}
+Transaction Parameterized Dataflow: A Model for Context-Dependent Streaming Applications | Xuan Khanh Do; Stéphane Louise; Albert Cohen
+Trust, But Verify: Why and How to Establish Trust in Embedded Devices | Aurélien Francillon
+Unbounded Safety Verification for Hardware Using Software Analyzers | Rajdeep Mukherjee; Peter Schrammel; Daniel Kroening {Daniel Kroening Dblpkxdanielkroening}; Tom Melham {Tom Melham Dblpfcxfaci}
+Unified DRAM and NVM Hybrid Buffer Cache Architecture for Reducing Journaling Overhead | Zhiyong Zhang {Zhiyong Zhang Dblpadxfche}; Lei Ju {Lei Ju Dblpjhxdhjbyb}; Zhiping Jia {Zhiping Jia Dblpjjxggfe}
+Unsupervised Power Modeling of Co-Allocated Workloads for Energy Efficiency in Data Centers | Juan Carlos Salinas-Hilburg; Marina Zapater {Marina Zapater Dblpahxjjjb}; José L. Risco‐Martín; José M. Moya; José L. Ayala
+Using Emerging Technologies for Hardware Security Beyond PUFs | An Chen; Xiaobo Sharon Hu {Xiaobo Sharon Hu Dblphxxiaobosharonhu}; Yier Jin {Yier Jin Dblpdexhfg}; Michael Thaddeus Niemier {Michael T. Niemier Dblpgcxdhhi}; Xunzhao Yin {Xunzhao Yin Dblpbhjxcjjd}
+Utilizing Macromodels in Floating Random Walk Based Capacitance Extraction | Wenjian Yu {Wenjian Yu Dblpadxgbhe}; Bolong Zhang; Chao Zhang; Haiquan Wang; Luca Daniel
+Validating Scheduling Transformation for Behavioral Synthesis | Zhenkun Yang {Zhenkun Yang Dblpgfxjjg}; Kecheng Hao; Kai Cong; Li Lei; Sandip Ray {Sandip Ray Dblpgbxbe}; Fei Xie
+Variability and Statistical Analysis Flow for Dynamic Linear Systems with Large Number of Inputs | A. Lucas Martins; Jorge Fernández Villena; Luis Miguel Silveira
+Variation-Aware Near Threshold Circuit Synthesis | Mohammad Saber Golanbari; Saman Kiamehr; Mojtaba Ebrahimi; Mehdi Baradaran Tahoori {Mehdi B. Tahoori Dblpffxdfij}
+Verifying Information Flow Properties of Firmware using Symbolic Execution | Pramod Subramanyan; Sharad Malik {Sharad Malik Dblphjxgjde}; Hareesh Khattri; Abhranil Maiti; Jason M. Fung
+Verilog2SMV: A Tool for Word-level Verification | Ahmed Irfan; Alessandro Cimatti; Alberto Griggio; Marco Roveri; Roberto Sebastiani
+Workload-aware Power Optimization Strategy for Asymmetric Multiprocessors | Emanuele Del Sozzo; Gianluca Carlo Durelli; Ettore M. G. Trainiti; Antonio Miele {Antonio Miele Dblpegxeaaj}; Marco Domenico Santambrogio {Marco D. Santambrogio Dblpjexfeig}; Cristiana Bolchini {Cristiana Bolchini Dblpbxcristianabolchini}
