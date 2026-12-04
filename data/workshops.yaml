@@ -4,7 +4,7 @@
 # year     year it took place
 # dates    dates as dblp gives them for the proceedings
 # place    city and country
-# web      the dblp table of contents of the proceedings (papers of 1998-2019 come from OpenAlex, see the programme files)
+# web      the dblp table of contents of the proceedings
 # program  the file in data/programs/ with its papers ("" = not added yet)
 # checked  true when dates and place were read on the proceedings' record
 #

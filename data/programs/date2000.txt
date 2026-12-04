@@ -1,154 +1,149 @@
 # DATE 2000
-# source: https://api.openalex.org/works?filter=primary_location.source.id:S4306418181,publication_year:2000 (OpenAlex, fetched 2026-12-03)
-# The papers of the proceedings as OpenAlex lists them, sorted by title.
-# GAP: no sessions, session chairs, keynotes or panels (OpenAlex lists the papers only).
-# Left out: 1 records that are not papers (front matter, indexes, committees) or have no authors.
-# 1 papers are listed twice by OpenAlex (two publishers) and kept once.
-A 50 Mbit/s iterative turbo-decoder | F. Viglione; Guido Masera {Guido Masera Dblpfexbdhh}; Gianluca Piccinini; Massimo Ruo Roch; Maurizio Zamboni
-A BDD-based satisfiability infrastructure using the unate recursive paradigm | Priyank Kalla; Zhihong Zeng; Maciej J. Ciesielski {Maciej J. Ciesielski Dblpcxmjciesielski}; Chi-Lai Huang
-A BIST scheme for on-chip ADC and DAC testing | Jiun-Lang Huang; Chee-Kian Ong; Kwang-Ting Tim Cheng {Kwang-Ting (Tim) Cheng Dblpcxkwangtingcheng}
-A bus delay reduction technique considering crosstalk | Kei Hirose; Hiroto Yasuura
-A Design Automation Roadmap for EUROPE | J. Borel; Jean-Jacques Bronner; Frank Ghenassia; Wolfgang Rosenstiel; I. Rugen-Herzig; Anton Sauer
-A design automation roadmap for EUROPE (panel discussion) | Jean-Jacques Bronner; Frank Ghenassia; Wolfgang Rosenstiel; I. Rugen-Herzig; Anton Sauer; J. Borel
-A discrete-time battery model for high-level power estimation | L. Benini {Luca Benini Dblpbxlucabenini}; G. Castelli; Alberto Macii; Enrico Macii {Enrico Macii Dblpjhxggei}; Massimo Poncino {Massimo Poncino Dblpcaxgjb}; Riccardo Scarsi
-A fault simulation methodology for MEMS | Richard Rosing; A. Richardson; A.P. Dorey
-A generic architecture for on-chip packet-switched interconnections | Pierre Guerrier; Alain Greiner
-A hardware platform for VLIW based emulation of digital design (poster paper) | Gunter Haug; U. Kebschull; Wolfgang Rosenstiel
-A hierarchical approach for the symbolic analysis of large analog circuits | O. Guierra; E. Roca; F.V. Fernández; Angel Rodriguez-Vazquez
-A memory archtitecture with 4-address configurations for video signal processing (poster paper) | Sunho Chang; Jong‐Sun Kim; Lee‐Sup Kim
-A new approach for computation of timing jitter in phase locked loops | Mark M. Gourary; Sergey G. Rusakov; Sergey L. Ulyanov; Michael M. Zharov; Kiran K. Gullapalli; Brian J. Mulvaney
-A new effective and efficient multi-level partitioning algorithm | Youssef Saab
-A new IEEE 1149.1 boundary scan design for the detection of delay defects | Sungju Park; Tae-Hyung Kim
-A new partitioning method for parallel simulation of VLSI circuits on transistor level | Norbert Fröhlich; Volker Glöckel; Josef Fleischmann
-A power reduction technique with object code merging for application specific embedded processors | Tohru Ishihara {Tohru Ishihara Dblpcjxegci}; Hiroto Yasuura
-A single phase latch for high speed GaAs domino circuits (poster paper) | Saeid Nooshabadi; Juan Antonio Montiel-Nelson {Juan A. Montiel-Nelson Dblpiaxfidh}; Antonio Núñez; Roberto Sarmiento; Javier Sosa
-A system-level synthesis algorithm with guaranteed solution quality | U. Nagaraj Shenoy; Prith Banerjee; Alok Choudhary
-A versatile built-in self test scheme for delay fault testing (poster paper) | Yiorgos E. Tsiatouhas {Yiorgos Tsiatouhas Dblptxyiorgostsiatouhas}; Themistoklis Haniotakis; Dimitrios Nikolos; A. Arapoyanni
-A VHDL-based methodology for the design and verification of pipeline A/D converters | E. Peralías; Antonio J. Acosta; Adoracion Rueda; Jose Luis Huertas
-A VHDL error simulator for functional test generation | Alessandro Fin; Franco Fummi {Franco Fummi Dblpfaxcaij}
-A Web-based system for assessing and searching for designs (poster paper) | Hilary J. Kahn; Andy Carpenter; Nigel Whitaker
-All digital built-in delay and crosstalk measurement for on-chip buses | Chauchin Su; Yue-Tsang Chen; Mu-Jeng Huang; Gen-Nan Chen; Chung-Len Lee
-Alternative test methods using IEEE 1149.4 | Uroš Kač; Franc Novak; Srečko Maček; Marina Santo Zarnik
-An efficient heuristic approach to solve the unate covering problem | Roberto Cordone; Fabrizio Ferrandi {Fabrizio Ferrandi Dblpjdxghad}; Donatella Sciuto {Donatella Sciuto Dblpdbxbjbd}; Roberto Wolfler Calvo
-An Incremental Specification Flow for Real Time Embedded Systems | A.M.M. Niemegeers; Gjalt G. de Jong
-An incremental specification flow for real time embedded systems (poster paper) | A.M.M. Niemegeers; Gjalt de Jong
-An integrated design environment for early stage conceptual design (poster paper) | Jingyan Zuo; Stephen W. Director
-An integrated temporal partioning and partial reconfiguration technique for design latency improvement | S. Ganesan; Ranga R. Vemuri
-An object oriented design method for reconfigurable computing systems | Martyn D. Edwards; Peter R. Green
-An on chip ADC test structure | Yun-Che Wen; Kuen-Jong Lee
-Analysis and minimization of test time in a combined BIST and external test approach | Makoto Sugihara; Hiroshi Date; H. Yasuura
-Analysis of high-level address code transformations for programmable processors | Sumit Kumar Gupta; Miguel Miranda; Francky Catthoor {Francky Catthoor Dblpgbxddac}; Rajesh K. Gupta
-Analyzing real-time systems | Jürgen Ruf; Thomas Kröpf
-Architectural power optimization by bus splitting | Cheng-Ta Hsieh; Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}
-Architecture exploration of parameterizable EPIC SOS architectures (poster paper) | Ashok Halambi; Radu Cornea; Peter Grun; Nikil D. Dutt {Nikil D. Dutt Dblpdxnikilddutt}; Alex Nicolau
-Area optimization of analog circuits considering matching constraints (poster papar) | Christian Paulus; Ulrich Kleine; R. Thewes
-Assessing the cost effectiveness of integrated passives | M. Scheffler; Gerhard Tröster
-Automatic abstraciton for worst-case analysis of discrete systems | Felice Balarin
-Automatic equivalence check of circuit descriptions at clocked algorithmic and register transfer level | Jens Schönherr; Bernd Straube
-Automatic equivalence check of circuit descriptions at clocked algorithmic and register transfer level (poster paper) | Jens Schönberr; Bernd Straube
-Automatic lighthouse generation for directed state space search | Praveen Yalagandula; Vigyan Singhal; Adnan Aziz
-Automatic test bench generation for validation of RT-level descriptions: an industrial experience | Fulvio Corno; Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}; Giovanni Squillero {Giovanni Squillero Dblpiaxchg}; Alberto Manzone; A. Pincetti
-Automating RT-level operand isolation to minimize power consumption in datapaths | M. Munch; B. Wurth; Ronitt Mehra; Jim Sproch; Norbert Wehn {Norbert Wehn Dblpeixgjia}
-Built-in generation of weighted test sequences for synchronous sequential circuits | Irith Pomeranz; Sudhakar M. Reddy
-Bus access optimization for distributed embedded systems based on schedulability analysis | Paul Pop {Paul Pop Dblpdcxcbaf}; Petru Eles {Petru Eles Dblpexpetrueles}; Zebo Peng {Zebo Peng Dblppxzebopeng}
-CAS-BUS: a scalable and reconfigurable test access mechanism for systems on a chip | Mounir Benabdenbi; Walid Maroufi; Meryem Marzouki
-Case Study:Testing of IP-based Mixed-Signal Fax/Modem System-on-Chip | Lee‐Sup Kim; S. H. Chang {Shih-Han Chang Dblpdahxjjji}; SH Hwang
-Clocktree RLC extraction with efficient inductance modeling | Norman H. Chang; Shen Lin; Lei He; O.S. Nakagawa; Weize Xie
-Code selection for media processors with SIMD instructions | Rainer Leupers {Rainer Leupers Dblpbexgdag}
-Compact modeling of nonlinear distortion in analog communication circuits | Piet Wambacq; P. Dobrovolny; S. Donnay; Marc Engels; Ivo Bolsens
-Composite signal flow: a computational model combining events, sampled streams, and vectors | Axel Jantsch {Axel Jantsch Dblpdixfhee}; Per Bjuréus
-Connected, smart devices — computing beyond the desktop | Ivo Bolsens; Jerry Fiddler; Wim Roelandts
-Constraint-driven system partitioning | Marisa López‐Vallejo; Jesús Grajal; Juan Carlos López
-Constructive library-aware synthesis using symmetries | V.N. Kravet; Karem A. Sakallah
-Cost and benefit models for logic and memory BIST | Juin‐Ming Lu {Juin-Ming Lu Dblpfixhje}; Cheng‐Wen Wu {Cheng-Wen Wu Dblphexbaaa}
-Cost reduction and evaluation of temporary faults detecting technique | Lorena Anghel {Lorena Anghel Dblpbcxbadei}; M. Nicolaidis
-Cycle-based simulation algorithms for digital systems using high-level decision diagrams (poster paper) | Adam Morawiec; Raimund Ubar; Jaan Raik {Jaan Raik Dblpffxgcid}
-Delay-insensitive interface specification and synthesis | Mark B. Josephs; Dennis P. Furey
-Delay minimization and technology mapping of two-level structures and implementation using clock-delayed domino logic | Jovanka Ciric; Gin Yee; Carl Sechen {Carl Sechen Dblpghxbajh}
-Design and test space exploration of transport-triggered architectures | Vladimir D. Živković; R.J.W.T. Tangelder; Hans G. Kerkhoff
-Design practices for better reliability and yield (tutorial) | Y. Zorian; M. Nicolaidis; Peter Muhmenthaler; David Y. Lepejian; Chris Strolenberg; Kees Veelenturf
-Designing closer to the edge (tutorial) | Sani Nassif {Sani R. Nassif Dblpehxciej}
-Detecting undetectable controller faults using power analysis | Joan E. Carletta; C. Papachristou; Mehrdad Nourani
-Detection of Defective Sensor Elements Using Sigma-Delta-Modulation and a Matched Filter | Dirk Weiler; O. Machul; Dirk Hammerschmidt; B.J. Hosticka
-Detection of defective sensor elements using /spl Sigma//spl Delta/-modulation and a matched filter | Dirk Weiler; O. Machul; Dirk Hammerschmidt; B.J. Hosticka
-Diagnostic testing of embedded memories using BIST | T. Bergfeld; Dirk Niggemeyer; Elizabeth M. Rudnick
-Dynamic power management of laptop hard disk (poster paper) | Tajana Simunic; L. Benini {Luca Benini Dblpbxlucabenini}; Peter W. Glynn; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
-Effective low power BIST for datapaths (poster paper) | Dimitris Gizopoulos {Dimitris Gizopoulos Dblphjxbgjb}; N. Kranitis; Antonis Paschalis; Mihalis Psarakis {Mihalis Psarakis Dblpiaxbdic}; Y. Zorian
-Efficient power co-estimation techniques for system-on-chip design | Marcello Lajolo; Anand Raghunathan {Anand Raghunathan Dblphexdheh}; S. Dey; Luciano Lavagno {Luciano Lavagno Dblpdgxbbde}
-Efficient resource arbitration in reconfigurable computing environments | Iyad Ouaiss; Ranga R. Vemuri
-Evaluating system dependability in a co-design framework | Marcello Lajolo; Maurizio Rebaudengo; Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}; Massimo Violante {Massimo Violante Dblpefxdijb}; Luciano Lavagno {Luciano Lavagno Dblpdgxbbde}
-Evaluation of interconnects with TDR (poster paper) | Ulf Pillkahn
-Exploiting hierarchy for multiple error correction in combinational circuits (poster paper) | Dirk W. Hoffman; Thomas Kröpf
-Fast cache and bus power estimation for parameterized system-on-a-chip design | Tony Givargis {Tony Givargis Dblpgxtonygivargis}; Frank Vahid; Jörg Henkel {Jörg Henkel Dblphxjorghenkel}
-Fast evaluation of sequence pair in block placement by longest common subsequence computation | Xiaoping Tang; Ruiqi Tian; Martin D. F. Wong {Martin D. F. Wong Dblpwxmartindfwong}
-Fast hardware-software coverification by optimistic execution of real processor | Sungjoo Yoo; Jongeun Lee {Jongeun Lee Dblpgexfdhf}; Jinyong Jung; Kyungseok Rha; Young-Chul Cho; Ki‐Young Choi
-Faster optimal single-row placement with fixed ordering | Ulrich Brenner; Jens Vygen
-Formalized three-layer system-level reuse model and methodology for embedded data-dominated applications | F. Vermeulen; Francky Catthor; Diederik Verkest; H.J. DeMan
-Free MDD-based software optimization techniques for embedded systems | Changhee Kim; Luciano Lavagno {Luciano Lavagno Dblpdgxbbde}; Alberto Luigi Sangiovanni-Vincentelli
-From high-level specifications down to software implementations of parallel embedded real-time systems | Carsten Rust; Friedhelm Stappert; P. Altenbernd; Jürgen Tacken
-Functional test generation for full scan circuits | Irith Pomeranz; Sudhakar M. Reddy
-Gate sizing using a statistical delay model | E.T.A.F. Jacobs; M.R.C.M. Berkelaar
-How to solve the current memory access and data transfer bottlenecks: at the processor architecture or at the compiler level | Francky Catthoor {Francky Catthoor Dblpgbxddac}; Nikil D. Dutt {Nikil D. Dutt Dblpdxnikilddutt}; Christos Kozyrakis
-HW/SW codesign of an engine management system | Massimo Baleani; A. Ferrari; Alberto Luigi Sangiovanni-Vincentelli; Claudio Turchetti
-Improving the error detection ability of concurrent checkers by observation point insertion in the circuit under check (poster paper) | Valery A. Vardanian; L.B. Mirzoyan
-Improving the schedule quality of static-list time-constrained scheduling (poster paper) | Sriram Govindarajan; Ranga R. Vemuri
-Incorporation of hard-fault-coverage in model-based testing of mixed-signal ICs | Carsten Wegener; Michael Peter Kennedy
-Incorporation of hard-fault-coverage in model-based testing of mixed-signal ICs (poster paper) | Carsten Wegener; Michael Peter Kennedy
-Influence of manufacturing variations in I DDQ measurements: a new test criterion | Juan M. Díez; Juan Carlos López
-Iterative abstraction-based CTL model checking | Jae-Young Jang; In-Ho Moon; Gary D. Hachtel
-Layout compaction for yield optimization via critical area minimization | Youcef Bourai; C.‐J. Richard Shi
-Layout-oriented synthesis of high performance analog circuits | Mohamed Amin Dessouky; Marie‐Minerve Louërat {Marie-Minerve Louërat Dblpagxdgae}; Jacky Porte
-Logic simulation using networks of state machines | Peter M. Maurer
-Lower bounds on the power consumption in scheduled data flow graphs with resource constraints (poster paper) | Lars H. Kruse; Eike Schmidt; Gerd Jochens; Ansgar Stammermann; Wolfgang H. Nebel
-MASCOT: a specification and cosimulation method integrating data and control flow | Per Bjuréus; Axel Jantsch {Axel Jantsch Dblpdixfhee}
-Meeting delay constraints in DSM by minimal repeater insertion | I-Min Liu; Adnan Aziz; Martin D. F. Wong {Martin D. F. Wong Dblpwxmartindfwong}
-Memory arbitration and cache management in stream-based systems | F. Harmsze; Adwin H. Timmer; Jef van Meerbergen
-Mixed-signal BIST using correlation and reconfigurable hardware (poster paper) | José Machado da Silva; João Duarte; J.S. Matos
-Multi-node static logic implications for redundancy identification | K. Gulrajani; Michael S. Hsiao
-Non-linear components for mixed circuits analog front-end | Luigi Carro {Luigi Carro Dblpcfxfcbe}; A.A. de Souza; Marcelo Negreiros; Gabriel Parmegiani Jahn; Denis Teixeira Franco
-On applying incremental satisfiability to delay fault testing | Joonyoung Kim; Jesse Whittemore; João P. Marques-Silva {João Marques-Silva Dblpdeaxggieyb}; Karem A. Sakallah
-On-line testing and diagnosis of bus lines with respect to intermediate voltage values (poster paper) | Cecilia Metra; Michele Favalli; B. Riccò
-On the generation of multiplexer circuits for pass transistor logic | Christoph Scholl {Christoph Scholl Dblpsxchristophscholl}; Bernd Becker {Bernd Becker Dblpbxberndbecker}
-On using satisfiability-based pruning techniques in covering algorithms | Vasco M. Manquinho; João P. Marques-Silva {João Marques-Silva Dblpdeaxggieyb}
-Optimal hardware pattern generation for functional BIST | Santa Di Cataldo {Santa Di Cataldo Dblpcdxgefc}; Silvia Chiusano; P. Prinetto; H.-J. Wunderlich {Hans-Joachim Wunderlich Dblpacxbcjh}
-Parallel and distributed VHDL simulation | Dragos Lungeanu; C.‐J. Richard Shi
-Parametric fault simulation and test vector generation | K. Saab; Naim Ben‐Hamida {Naim Ben-Hamida Dblpjexcdee}; Bożena Kamińska
-Power and delay reduction via simultaneous logic and placement optimization in FPGAs | Balakrishna Kumthekar; Fabio Somenzi
-Predicting coupled noise in RC circuits | Bernard N. Sheehan
-Protocol stack-based telecom emulator | Takahiro Murooka; Toshiaki Miyazaki
-Quantitative comparison of power management algorithms | Yung-Hsiang Lu; Eui-Young Chung; Tajana Simunic; L. Benini {Luca Benini Dblpbxlucabenini}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
-Reducing the complexity of defect level modeling using the clustering effect | José T. de Sousa; Vishwani D. Agrawal
-Resolution of dynamic memory allocation and pointers for the behavioral synthesis form C | Luc Séméria; Koichi Sato; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
-Retargeting of compiled simulators for digital signal processors using a machine description language | Stefan Pees; Andreas Hoffmann {Andreas Hoffmann Dblpcbxejciyc}; H. Meyr
-Reuse of existing resources for analog BIST of a switch capacitor filter | Érika Cota; Luigi Carro {Luigi Carro Dblpcfxfcbe}; M. Renovell; Marcelo Soares Lubaszewski; Florence Azais {Florence Azaïs Dblpejxchef}; Yves Bertrand
-Scan latch partitioning into multiple scan chains for power minimization in full scan sequential circuits | Nicola Nicolici; Bashir M. Al‐Hashimi {Bashir M. Al-Hashimi Dblpeixfbdj}
-Shared memory implementations of synchronous dataflow specifications | Praveen K. Murthy; Shuvra S. Bhattacharyya
-Single step current driven routing of multiterminal signal nets for analog applications | Thorsten Adler; Erich Barke
-Smart antenna receiver based on a single chip solution for GSM/DCS basehand processing | U. Girola; A. Picciriello; D. Vincenzoni
-Standards for system-level design: practical reality or solution in search of a question? | Christopher K. Lennard; Patrick R. Schaumont {Patrick Schaumont Dblpdjxbcgj}; G. de Jong; Anssi Haverinen; Pete Hardee
-Static timing analysis of embedded software on advanced processor architectures | André Hergenhan; Wolfgang Rosenstiel
-Static timing analysis taking crosstalk into account | M. Ringe; T. Lindenkreuz; Erich Barke
-Stay away from minimum design-rule values | Chris Strolenberg
-Stochastic modeling and performance evaluation for digital clock and data recovery circuits | Alper Demir; P. Feldmann
-Structural testing on real boards (poster paper) | Peter Bach; Michael Bösch
-Synthesis for mixed CMOS/PTL logic (poster paper) | Congguang Yang; Maciej J. Ciesielski {Maciej J. Ciesielski Dblpcxmjciesielski}
-System design based on single language and single-chip Java ASIP microcontroller | S.A. Ito; Luigi Carro {Luigi Carro Dblpcfxfcbe}; Ricardo Pezzuol Jacobi
-System level design using C++ | Diederik Verkest; Joachim Kunkel; Frank Schirrmeister
-System level online power management algorithms | Dinesh Ramanathan; Rajesh K. Gupta
-System synthesis for multiprocessor embedded applications | Luigi Carro {Luigi Carro Dblpcfxfcbe}; Márcio Kreutz; Flávio Rech Wagner; Márcio Seiji Oyamada
-Target architecture oriented high-level synthesis for multi-FPGA based emulation | Oliver Bringmann {Oliver Bringmann Dblpagxgied}; Carsten Menn; Wolfgang Rosenstiel
-Techniques for reducing read latency of core bus wrappers | Roman Lysecky {Roman Lysecky Dblpeexbeci}; Frank Vahid; Tony Givargis {Tony Givargis Dblpgxtonygivargis}
-Technology mapping and retargeting for field-programmable analog arrays | Sree Ganesan; Ranga R. Vemuri
-Test quality and fault risk in digital filter datagraph BIST | L. Goodby; Alex Orailoğlu {Alex Orailoglu Dblpoxalexorailoglu}
-Test synthesis for mixed-signal SOC paths | Sule Ozev {Sule Ozev Dblpafxif}; I. Bayraktaroglu; Alex Orailoğlu {Alex Orailoglu Dblpoxalexorailoglu}
-Testing arithmetic coprocessor in system environment | Janusz S. Sosnowski; T. Bech
-The future of flexible HW platform architectures | Rolf Ernst {Rolf Ernst Dblpexrolfernst}; G. Martin; Oz Levia; Pierre G. Paulin; Stamatis Vassiliadis; Kees Vissers
-The generalized boundary curve — a common method for automatic nominal design centering of analog circuits | Robert Schwencker; Frank Schenkel; Helmut Graeb {Helmut Graeb Dblpeexgai}; Kurt J. Antreich
-The road to better reliability and yield embedded DFM tools | Kees Veelenturf
-TOP: an algorithm for three-level optimization of PLDs | Elena Dubrova {Elena Dubrova Dblpiexfifg}; Peeter Ellervee; D. Michael Miller; Jon C. Muzio
-Transformational placement and synthesis | Wilm E. Donath; Prabhakar N. Kudva; Leon Stok; Lakshmi Reddy; Andrew Sullivan; Kanad Chakraborty; Paul G. Villarrubia
-Virtual fault simulation of distributed IP-based designs | Marcello Dalpasso; Alessandro Bogliolo; L. Benini {Luca Benini Dblpbxlucabenini}; Michele Favalli
-Wave steered FSMs | L. Macchiarulo; Shiqi Shu; Malgorzata Marek-Sadowska
-Wire-sizing for delay minimization and ringing control using transmission line model | Youxin Gao; Martin D. F. Wong {Martin D. F. Wong Dblpwxmartindfwong}
-XFridge: a SPICE-based, portable, user-Friendly cell-level sizing tool | F.M. Perez-Montes; F. Medeiro; Rafael Domínguez-Castro; F.V. Fernández; Angel Rodriguez-Vazquez
-Yield improvement and repair trade-off for large embedded memories | Y. Zorian
+# source: https://dblp.org/db/conf/date/date2000.html (dblp XML dump https://dblp.org/xml/, release of 2026-12-03)
+# All papers of the proceedings as dblp lists them, in the order of their IEEE article numbers.
+# GAP: no sessions, session chairs, keynotes or panels yet (dblp lists the papers only).
+Tutorial Statement | Yervant Zorian {Yervant Zorian Dblpaixdjhc}; Michael Nicolaidis {Michael Nicolaidis Dblphaxfiff}; Peter Muhmenthaler {Peter Muhmenthaler Dblpidxgcgj}; David Y. Lepejian {David Y. Lepejian Dblpgixbjhi}; Chris W. H. Strolenberg {Chris W. H. Strolenberg Dblpabxbeeh}; Kees Veelenturf {Kees Veelenturf Dblpiixbeci}
+Code Selection for Media Processors with SIMD Instructions | Rainer Leupers {Rainer Leupers Dblpbexgdag}
+Analysis of High-Level Address Code Transformations for Programmable Processors | Sumit Gupta {Sumit Gupta Dblpfdxdgb}; Rajesh K. Gupta {Rajesh K. Gupta Dblpcbdxjbdiyb}; Miguel Miranda {Miguel Miranda Dblpjjxhgeg}; Francky Catthoor {Francky Catthoor Dblpgbxddac}
+Free MDD-Based Software Optimization Techniques for Embedded Systems | Chunghee Kim {Chunghee Kim Dblpghxbeji}; Luciano Lavagno {Luciano Lavagno Dblpdgxbbde}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
+Quantitative Comparison of Power Management Algorithms | Yung-Hsiang Lu {Yung-Hsiang Lu Dblpbcxfbdi}; Eui-Young Chung {Eui-Young Chung Dblpdgxdafa}; Tajana Simunic {Tajana Rosing Dblpsxtajanasimunic}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}; Luca Benini {Luca Benini Dblpbxlucabenini}
+Efficient Power Co-Estimation Techniques for System-on-Chip Design | Marcello Lajolo {Marcello Lajolo Dblpadxdgbi}; Anand Raghunathan {Anand Raghunathan Dblphexdheh}; Sujit Dey {Sujit Dey Dblpdxsujitdey}; Luciano Lavagno {Luciano Lavagno Dblpdgxbbde}
+A Discrete-Time Battery Model for High-Level Power Estimation | Luca Benini {Luca Benini Dblpbxlucabenini}; Giuliano Castelli {Giuliano Castelli Dblpcaxffee}; Alberto Macii {Alberto Macii Dblpjgxiig}; Enrico Macii {Enrico Macii Dblpjhxggei}; Massimo Poncino {Massimo Poncino Dblpcaxgjb}; Riccardo Scarsi {Riccardo Scarsi Dblpchxebhd}
+The Generalized Boundary Curve-A Common Method for Automatic Nominal Design and Design Centering of Analog Circuits | Robert Schwencker {Robert Schwencker Dblpbbxcjda}; Frank Schenkel {Frank Schenkel Dblphgxcfed}; Helmut E. Graeb {Helmut E. Graeb Dblpeexgai}; Kurt Antreich {Kurt Antreich Dblpaxkurtantreich}
+A Hierarchical Approach for the Symbolic Analysis of Large Analog Integrated Circuits | Oscar Guerra {Oscar Guerra Dblpccxehhe}; Elisenda Roca {Elisenda Roca Dblpgfxbaa}; Francisco V. Fernández {Francisco V. Fernández Dblpfxfvffernandez}; Ángel Rodríguez-Vázquez {Ángel Rodríguez-Vázquez Dblpecxdjii}
+Layout-Oriented Synthesis of High Performance Analog Circuits | Mohamed Dessouky {Mohamed Dessouky Dblpedxjee}; Marie-Minerve Louërat {Marie-Minerve Louërat Dblpagxdgae}; Jacky Porte {Jacky Porte Dblpfjxhah}
+Technology Mapping and Retargeting for Field-Programmable Analog Arrays | Sree Ganesan {Sree Ganesan Dblpaixbgbb}; Ranga Vemuri {Ranga Vemuri Dblpibxcjea}
+The Road to Better Reliability and Yield Embedded DfM Tools | Kees Veelenturf {Kees Veelenturf Dblpiixbeci}
+Yield Improvement and Repair Trade-Off for Large Embedded Memories | Yervant Zorian {Yervant Zorian Dblpaixdjhc}
+Stay Away from Minimum Design-Rule Values | Chris W. H. Strolenberg {Chris W. H. Strolenberg Dblpabxbeeh}
+System Level Design Using C++ | Diederik Verkest {Diederik Verkest Dblpjdxhgd}; Joachim Kunkel {Joachim Kunkel Dblpjcxdgi}; Frank Schirrmeister {Frank Schirrmeister Dblpefxeefj}
+Techniques for Reducing Read Latency of Core Bus Wrappers | Roman L. Lysecky {Roman L. Lysecky Dblpeexbeci}; Frank Vahid {Frank Vahid Dblpvxfrankvahid}; Tony Givargis {Tony Givargis Dblpgxtonygivargis}
+Formalized Three-Layer System-Level Reuse Model and Methodology for Embedded Data-Dominated Applications | Frederik Vermeulen {Frederik Vermeulen Dblpacxejia}; Francky Catthoor {Francky Catthoor Dblpgbxddac}; Hugo De Man {Hugo De Man Dblpaexcdhh}; Diederik Verkest {Diederik Verkest Dblpjdxhgd}
+Virtual Fault Simulation of Distributed IP-Based Designs | Marcello Dalpasso {Marcello Dalpasso Dblpiixfchg}; Alessandro Bogliolo {Alessandro Bogliolo Dblpeaxbdhh}; Luca Benini {Luca Benini Dblpbxlucabenini}; Michele Favalli {Michele Favalli Dblphexdfh}
+Fast Evaluation of Sequence Pair in Block Placement by Longest Common Subsequence Computation | Xiaoping Tang {Xiaoping Tang Dblphcxgcie}; D. F. Wong {D. F. Wong Dblpwxmartindfwong}; Ruiqi Tian {Ruiqi Tian Dblpdexdbai}
+A New Effective And Efficient Multi-Level Partitioning Algorithm | Youssef Saab {Youssef Saab Dblpsxyoussefsaab}
+Faster Optimal Single-Row Placement with Fixed Ordering | Ulrich Brenner {Ulrich Brenner Dblpadxghjb}; Jens Vygen {Jens Vygen Dblpdixcfih}
+Layout Compaction for Yield Optimization via Critical Area Minimization | Youcef Bourai {Youcef Bourai Dblpcfxibf}; Chuanjin Richard Shi {Chuanjin Richard Shi Dblpcafxeaii}
+Test Synthesis for Mixed-Signal SOC Paths | Sule Ozev {Sule Ozev Dblpafxif}; Ismet Bayraktaroglu {Ismet Bayraktaroglu Dblpbcxfibb}; Alex Orailoglu {Alex Orailoglu Dblpoxalexorailoglu}
+Analysis and Minimization of Test Time in a Combined BIST and External Test Approach | Makoto Sugihara {Makoto Sugihara Dblpbaxfffg}; Hiroto Yasuura {Hiroto Yasuura Dblpedxebej}; Hiroshi Date {Hiroshi Date Dblpdaxeibf}
+CAS-BUS: A Scalable and Reconfigurable Test Access Mechanism for Systems on a Chip | Mounir Benabdenbi {Mounir Benabdenbi Dblpdixgdjh}; Walid Maroufi {Walid Maroufi Dblpghxciii}; Meryem Marzouki {Meryem Marzouki Dblpcexhhc}
+Design and Test Space Exploration of Transport-Triggered Architectures | V. A. Zivkovic {V. A. Zivkovic Dblpgbxiib}; Ronald J. W. T. Tangelder {Ronald J. W. T. Tangelder Dblpbixbhje}; Hans G. Kerkhoff {Hans G. Kerkhoff Dblpbjxgfbf}
+Composite Signal Flow: A Computational Model Combining Events, Sampled Streams, and Vectors | Axel Jantsch {Axel Jantsch Dblpdixfhee}; Per Bjuréus {Per Bjuréus Dblpedxbeai}
+MASCOT: A Specification and Cosimulation Method Integrating Data and Control Flow | Per Bjuréus {Per Bjuréus Dblpedxbeai}; Axel Jantsch {Axel Jantsch Dblpdixfhee}
+Delay-Insensitive Interface Specification and Synthesis | Mark B. Josephs {Mark B. Josephs Dblpfgxfeih}; Dennis P. Furey {Dennis P. Furey Dblpghxffg}
+A 50 Mbit/s Iterative Turbo-Decoder | Fabrizio Viglione {Fabrizio Viglione Dblpcejxhegf}; Guido Masera {Guido Masera Dblpfexbdhh}; Gianluca Piccinini {Gianluca Piccinini Dblpjjxggje}; Massimo Ruo Roch {Massimo Ruo Roch Dblpcfxgcbb}; Maurizio Zamboni {Maurizio Zamboni Dblphexbhdf}
+Smart Antenna Receiver Based on a Single Chip Solution for GSM/DCS Baseband Processing | Uberto Girola {Uberto Girola Dblpbeaxijda}; Agostino Picciriello {Agostino Picciriello Dblpbeaxjbbe}; David Vincenzoni {David Vincenzoni Dblpbeaxjdag}
+Protocol Stack-Based Telecom-Emulator | Takahiro Murooka {Takahiro Murooka Dblpjgxbdbc}; Toshiaki Miyazaki {Toshiaki Miyazaki Dblpeixdgg}
+Transformational Placement and Synthesis | Wilm E. Donath {Wilm E. Donath Dblpeixfijc}; Prabhakar Kudva {Prabhakar Kudva Dblpgexfhb}; Leon Stok {Leon Stok Dblpaixefhb}; Paul Villarrubia {Paul Villarrubia Dblpvxpaulgvillarrubia}; Lakshmi N. Reddy {Lakshmi N. Reddy Dblpaexchib}; Andrew Sullivan {Andrew Sullivan Dblpecxcedb}; Kanad Chakraborty {Kanad Chakraborty Dblpjgxdfjb}
+Power and Delay Reduction via Simultaneous Logic and Placement Optimization in FPGAs | Balakrishna Kumthekar {Balakrishna Kumthekar Dblpijxbibj}; Fabio Somenzi {Fabio Somenzi Dblpgcxfdaa}
+Constructive Library-Aware Synthesis Using Symmetries | Victor N. Kravets {Victor N. Kravets Dblpffxcicb}; Karem A. Sakallah {Karem A. Sakallah Dblpdexfdhe}
+A BIST Scheme for On-Chip ADC and DAC Testing | Jiun-Lang Huang {Jiun-Lang Huang Dblpehxdfcc}; Chee-Kian Ong {Chee-Kian Ong Dblpgfxdebg}; Kwang-Ting Cheng {Kwang-Ting Cheng Dblpcxkwangtingcheng}
+An on Chip ADC Test Structure | Yun-Che Wen {Yun-Che Wen Dblpijxcje}; Kuen-Jong Lee {Kuen-Jong Lee Dblpgjxbcfa}
+Reuse of Existing Resources for Analog BIST of a Switch Capacitor Filte | Érika F. Cota {Érika F. Cota Dblpcxerikafcota}; Michel Renovell {Michel Renovell Dblpaixgjae}; Florence Azaïs {Florence Azaïs Dblpejxchef}; Yves Bertrand {Yves Bertrand Dblpccxefca}; Luigi Carro {Luigi Carro Dblpcfxfcbe}; Marcelo Lubaszewski {Marcelo Lubaszewski Dblpccxgia}
+A BDD-Based Satisfiability Infrastructure Using the Unate Recursive Paradigm | Priyank Kalla {Priyank Kalla Dblpcaxehfj}; Zhihong Zeng {Zhihong Zeng Dblpehxfefb}; Maciej J. Ciesielski {Maciej J. Ciesielski Dblpcxmjciesielski}; ChiLai Huang {ChiLai Huang Dblpbgxecje}
+Automatic Lighthouse Generation for Directed State Space Search | Praveen Yalagandula {Praveen Yalagandula Dblpggxdaee}; Adnan Aziz {Adnan Aziz Dblpfdxfdgi}; Vigyan Singhal {Vigyan Singhal Dblpjbxgjdj}
+Analyzing Real-Time Systems | Jürgen Ruf {Jürgen Ruf Dblpbcxgjch}; Thomas Kropf {Thomas Kropf Dblpijxggde}
+A Generic Architecture for On-Chip Packet-Switched Interconnections | Pierre Guerrier {Pierre Guerrier Dblpicxfaib}; Alain Greiner {Alain Greiner Dblpggxedej}
+Memory Arbitration and Cache Management in Stream-Based Systems | Françoise Harmsze {Françoise Harmsze Dblpibxcbeg}; Adwin H. Timmer {Adwin H. Timmer Dblpbixbbj}; Jef L. van Meerbergen {Jef L. van Meerbergen Dblpbjxeeeg}
+HW/SW Codesign of an Engine Management System | Massimo Baleani {Massimo Baleani Dblpejxghjc}; Alberto Ferrari {Alberto Ferrari Dblpgaxfcda}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}; Claudio Turchetti {Claudio Turchetti Dblpijxfajf}
+Wave Steered FSMs | Luca Macchiarulo {Luca Macchiarulo Dblpafxfiac}; Shih-Ming Shu {Shih-Ming Shu Dblpgbxdcd}; Malgorzata Marek-Sadowska {Malgorzata Marek-Sadowska Dblpafxbbaa}
+Delay Minimization and Technology Mapping of Two-Level Structures and Implementation Using Clock-Delayed Domino Logic | Jovanka Ciric {Jovanka Ciric Dblpdixdiea}; Gin Yee {Gin Yee Dblpidxfhfe}; Carl Sechen {Carl Sechen Dblpghxbajh}
+Gate Sizing Using a Statistical Delay Model | E. T. A. F. Jacobs {E. T. A. F. Jacobs Dblpidxgedd}; Michel R. C. M. Berkelaar {Michel R. C. M. Berkelaar Dblpbgxcbda}
+Optimal Hardware Pattern Generation for Functional BIST | Silvia Cataldo {Silvia Cataldo Dblpfdxbcfe}; Silvia Chiusano {Silvia Chiusano Dblpaaxcggj}; Paolo Prinetto {Paolo Prinetto Dblpgaxdbba}; Hans-Joachim Wunderlich {Hans-Joachim Wunderlich Dblpacxbcjh}
+Built-In Generation of Weighted Test Sequences for Synchronous Sequential Circuits | Irith Pomeranz {Irith Pomeranz Dblppxirithpomeranz}; Sudhakar M. Reddy {Sudhakar M. Reddy Dblprxsudhakarmreddy}
+Diagnostic Testing of Embedded Memories Using BIST | Timothy J. Bergfeld {Timothy J. Bergfeld Dblpjcxijj}; Dirk Niggemeyer {Dirk Niggemeyer Dblpnxdirkniggemeyer}; Elizabeth M. Rudnick {Elizabeth M. Rudnick Dblpbdxgjid}
+Resolution of Dynamic Memory Allocation and Pointers for the Behavioral Synthesis from C | Luc Séméria {Luc Séméria Dblpfcxejej}; Koichi Sato {Koichi Sato Dblpcfxdddf}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+An Integrated Temporal Partitioning and Partial Reconfiguration Technique for Design Latency Improvement | Satish Ganesan {Satish Ganesan Dblpehxgbaa}; Ranga Vemuri {Ranga Vemuri Dblpibxcjea}
+Target Architecture Oriented High-Level Synthesis for Multi-FPGA Based Emulation | Oliver Bringmann {Oliver Bringmann Dblpagxgied}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}; Carsten Menn {Carsten Menn Dblpcixdjdd}
+Fast Cache and Bus Power Estimation for Parameterized System-on-a-Chip Design | Jörg Henkel {Jörg Henkel Dblphxjorghenkel}; Tony Givargis {Tony Givargis Dblpgxtonygivargis}; Frank Vahid {Frank Vahid Dblpvxfrankvahid}
+Stochastic Modeling and Performance Evaluation for Digital Clock and Data Recovery Circuits | Alper Demir {Alper Demir Dblpdcxbdab}; Peter Feldmann {Peter Feldmann Dblphhxbffd}
+A New Approach for Computation of Timing Jitter in Phase Locked Loops | Mark M. Gourary {Mark M. Gourary Dblpihxdhbf}; Sergey G. Rusakov {Sergey G. Rusakov Dblpfaxbhih}; Sergey L. Ulyanov {Sergey L. Ulyanov Dblpagxbggf}; Michael M. Zharov {Michael M. Zharov Dblpddxbfig}; Kiran K. Gullapalli {Kiran K. Gullapalli Dblphgxchhj}; Brian J. Mulvaney {Brian J. Mulvaney Dblpdbxfdac}
+Compact Modeling of Nonlinear Distortion in Analog Communication Circuits | Piet Wambacq {Piet Wambacq Dblphaxccdj}; Petr Dobrovolný {Petr Dobrovolný Dblpgexcceg}; Stéphane Donnay {Stéphane Donnay Dblpicxcbcg}; Marc Engels {Marc Engels Dblpihxfba}; Ivo Bolsens {Ivo Bolsens Dblpdcxiia}
+On Using Satisfiability-Based Pruning Techniques in Covering Algorithms | Vasco M. Manquinho {Vasco M. Manquinho Dblpfhxbahe}; João Marques-Silva {João Marques-Silva Dblpdeaxggieyb}
+An Efficient Heuristic Approach to Solve the Unate Covering Problem | Roberto Cordone {Roberto Cordone Dblpbexgifi}; Fabrizio Ferrandi {Fabrizio Ferrandi Dblpjdxghad}; Donatella Sciuto {Donatella Sciuto Dblpdbxbjbd}; Roberto Wolfler Calvo {Roberto Wolfler Calvo Dblpddxbddd}
+On the Generation of Multiplexer Circuits for Pass Transistor Logic | Christoph Scholl {Christoph Scholl Dblpsxchristophscholl}; Bernd Becker {Bernd Becker Dblpbxberndbecker}
+On Applying Incremental Satisfiability to Delay Fault Testing | Joonyoung Kim {Joonyoung Kim Dblphcxbiejyg}; Jesse Whittemore {Jesse Whittemore Dblpbfxhaeb}; Karem A. Sakallah {Karem A. Sakallah Dblpdexfdhe}; João P. Marques Silva {João Marques-Silva Dblpdeaxggieyb}
+Automatic Test Bench Generation for Validation of RT-Level Descriptions: An Industrial Experience | Fulvio Corno {Fulvio Corno Dblpfjxchhh}; Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}; Giovanni Squillero {Giovanni Squillero Dblpiaxchg}; Alberto Manzone {Alberto Manzone Dblpfbxfiic}; Alessandro Pincetti {Alessandro Pincetti Dblpgjxgbdi}
+A VHDL Error Simulator for Functional Test Generation | Alessandro Fin {Alessandro Fin Dblpbexebdf}; Franco Fummi {Franco Fummi Dblpfaxcaij}
+Functional Test Generation for Full Scan Circuits | Irith Pomeranz {Irith Pomeranz Dblppxirithpomeranz}; Sudhakar M. Reddy {Sudhakar M. Reddy Dblprxsudhakarmreddy}
+Shared Memory Implementations of Synchronous Dataflow Specifications | Praveen K. Murthy {Praveen K. Murthy Dblpijxdjig}; Shuvra S. Bhattacharyya {Shuvra S. Bhattacharyya Dblpbxshuvrasbhattacharyya}
+Constraint-Driven System Partitioning | Marisa Luisa López-Vallejo {Marisa Luisa López-Vallejo Dblplxmarisalopezvallejo}; Jesús Grajal {Jesús Grajal Dblpdbxcdae}; Juan Carlos López {Juan Carlos López Dblplxjuancarloslopez}
+A System-Level Synthesis Algorithm with Guaranteed Solution Quality | U. Nagaraj Shenoy {U. Nagaraj Shenoy Dblpchxcagf}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}; Alok N. Choudhary {Alok N. Choudhary Dblpcxaloknchoudhary}
+How to Solve the Current Memory Access and Data Transfer Bottlenecks: At the Processor Architecture or at the Compiler Level? | Francky Catthoor {Francky Catthoor Dblpgbxddac}; Nikil D. Dutt {Nikil D. Dutt Dblpdxnikilddutt}; Christoforos E. Kozyrakis {Christos Kozyrakis Dblpkxchristoforosekozyrakis}
+Meeting Delay Constraints in DSM by Minimal Repeater Insertion | I-Min Liu {I-Min Liu Dblpffxdcfh}; Adnan Aziz {Adnan Aziz Dblpfdxfdgi}; D. F. Wong {D. F. Wong Dblpwxmartindfwong}
+A Bus Delay Reduction Technique Considering Crosstalk | Kei Hirose {Kei Hirose Dblpjfxbiid}; Hiroto Yasuura {Hiroto Yasuura Dblpedxebej}
+Single Step Current Driven Routing of Multiterminal Signal Nets for Analog Applications | Thorsten Adler {Thorsten Adler Dblpahxdhhd}; Erich Barke {Erich Barke Dblpadxegce}
+Static Timing Analysis Taking Crosstalk into Account | Matthias Ringe {Matthias Ringe Dblpbcxfehe}; Thomas Lindenkreuz {Thomas Lindenkreuz Dblpcjxggg}; Erich Barke {Erich Barke Dblpadxegce}
+A New IEEE 1149.1 Boundary Scan Design for the Detection of Delay Defects | Sungju Park {Sungju Park Dblpigxdeba}; Taehyung Kim {Taehyung Kim Dblpcaxgada}
+Alternative Test Methods Using IEEE 1149.4 | Uros Kac {Uros Kac Dblpcfxbhab}; Franc Novak {Franc Novak Dblpcaxbbje}; Srecko Macek {Srecko Macek Dblpegxei}; Marina Santo Zarnik {Marina Santo Zarnik Dblphcxgfae}
+Test Quality and Fault Risk in Digital Filter Datapath BIST | Laurence Goodby {Laurence Goodby Dblpejxieh}; Alex Orailoglu {Alex Orailoglu Dblpoxalexorailoglu}
+A Fault Simulation Methodology for MEMS | Richard Rosing {Richard Rosing Dblpjexbbge}
+Abstraction from Counters: An Application on Real-Time Systems | George Logothetis {George Logothetis Dblpcfxfdja}; Klaus Schneider {Klaus Schneider Dblpbiaxdcddyb}
+Automatic Abstraction for Worst-Case Analysis of Discrete Systems | Felice Balarin {Felice Balarin Dblpbexcggd}
+Iterative Abstraction-Based CTL Model Checking | Jae-Young Jang {Jae-Young Jang Dblpjgxgdac}; In-Ho Moon {In-Ho Moon Dblphbxfcdf}; Gary D. Hachtel {Gary D. Hachtel Dblpcaxghe}
+A Design Automation Roadmap for Europe Panel discussion | Joseph Borel {Joseph Borel Dblpiaxfbba}; Frank Ghenassia {Frank Ghenassia Dblphixbgbg}; Jean-Jacques Bronner {Jean-Jacques Bronner Dblpggxdgbc}; Irmtraud Rugen-Herzig {Irmtraud Rugen-Herzig Dblpcbxfhi}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}; Anton Sauer {Anton Sauer Dblpdaxfabe}
+Wire-Sizing for Delay Minimization and Ringing Control Using Transmission Line Model | Youxin Gao {Youxin Gao Dblpfcxbfjh}; D. F. Wong {D. F. Wong Dblpwxmartindfwong}
+Predicting Coupled Noise in RC Circuits | Bernard N. Sheehan {Bernard N. Sheehan Dblpcixfbeg}
+Clocktree RLC Extraction with Efficient Inductance Modeling | Norman Chang {Norman Chang Dblpdixddfa}; Shen Lin {Shen Lin Dblphcxfjbb}; O. Sam Nakagawa {O. Sam Nakagawa Dblpcgxcbig}; Weize Xie {Weize Xie Dblpfgxgjce}; Lei He {Lei He Dblphfxfghdyb}
+All Digital Built-in Delay and Crosstalk Measurement for On-Chip Buses | Chauchin Su {Chauchin Su Dblpehxejgb}; Yue-Tsang Chen {Yue-Tsang Chen Dblpidxifd}; Mu-Jeng Huang {Mu-Jeng Huang Dblphaxecdi}; Gen-Nan Chen {Gen-Nan Chen Dblpafxbjib}; Chung-Len Lee {Chung-Len Lee Dblpacxcgjfyb}
+A Vhdl-Based Methodology for Design and Verification of Pipeline A/D Converters | Eduardo J. Peralías {Eduardo J. Peralías Dblpghxcded}; Antonio J. Acosta {Antonio J. Acosta Dblpecxdjgf}; Adoración Rueda {Adoración Rueda Dblpicxffhe}; José L. Huertas {José L. Huertas Dblphxjoseluishuertas}
+Assessing the Cost Effectiveness of Integrated Passives | Michael Scheffler {Michael Scheffler Dblpfcxchi}; Gerhard Tröster {Gerhard Tröster Dblpfaxbagf}
+Non-Linear Components for Mixed Circuits Analog Front-End | Luigi Carro {Luigi Carro Dblpcfxfcbe}; Adão Antônio de Souza Jr. {Adão Antônio de Souza Jr. Dblpeexdggh}; Marcelo Negreiros {Marcelo Negreiros Dblpecxcia}; Gabriel Parmegiani Jahn {Gabriel Parmegiani Jahn Dblpidxcaie}; Denis Teixeira Franco {Denis Teixeira Franco Dblpbixeaga}
+Static Timing Analysis of Embedded Software on Advanced Processor Architectures | André Hergenhan {André Hergenhan Dblpdhxjg}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}
+Efficient Resource Arbitration in Reconfigurable Computing Environments | Iyad Ouaiss {Iyad Ouaiss Dblpbixbiee}; Ranga Vemuri {Ranga Vemuri Dblpibxcjea}
+Bus Access Optimization for Distributed Embedded Systems Based on Schedulability Analysis | Paul Pop {Paul Pop Dblpdcxcbaf}; Petru Eles {Petru Eles Dblpexpetrueles}; Zebo Peng {Zebo Peng Dblppxzebopeng}
+Standards for System-Level Design: Practical Reality or Solution in Search of a Question? | Christopher K. Lennard {Christopher K. Lennard Dblpfexdcc}; Patrick Schaumont {Patrick Schaumont Dblpdjxbcgj}; Gjalt G. de Jong {Gjalt G. de Jong Dblpgbxfbe}; Anssi Haverinen {Anssi Haverinen Dblpfixdfde}; Pete Hardee {Pete Hardee Dblpcfxdgf}
+Evaluating System Dependability in a Co-Design Framework | Marcello Lajolo {Marcello Lajolo Dblpadxdgbi}; Maurizio Rebaudengo {Maurizio Rebaudengo Dblpdfxdcgc}; Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}; Massimo Violante {Massimo Violante Dblpefxdijb}; Luciano Lavagno {Luciano Lavagno Dblpdgxbbde}
+Cost Reduction and Evaluation of a Temporary Faults Detecting Technique | Lorena Anghel {Lorena Anghel Dblpbcxbadei}; Michael Nicolaidis {Michael Nicolaidis Dblphaxfiff}
+Detection of Defective Sensor Elements Using Sigma-Delta-Modulation and a Matched Filter | Dirk Weiler {Dirk Weiler Dblpbfxif}; Olaf Machul {Olaf Machul Dblpdhxbhbf}; Dirk Hammerschmidt {Dirk Hammerschmidt Dblpbchxdihe}; Bedrich J. Hosticka {Bedrich J. Hosticka Dblphexgeic}
+System Level Online Power Management Algorithms | Dinesh Ramanathan {Dinesh Ramanathan Dblphcxbbda}; Rajesh K. Gupta {Rajesh K. Gupta Dblpcbdxjbdiyb}
+Architectural Power Optimization by Bus Splitting | Cheng-Ta Hsieh {Cheng-Ta Hsieh Dblpjjxciac}; Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}
+A Power Reduction Technique with Object Code Merging for Application Specific Embedded Processors | Tohru Ishihara {Tohru Ishihara Dblpcjxegci}; Hiroto Yasuura {Hiroto Yasuura Dblpedxebej}
+Automating RT-Level Operand Isolation to Minimize Power Consumption in Datapaths | Michael Münch {Michael Münch Dblphdxhdj}; Norbert Wehn {Norbert Wehn Dblpeixgjia}; Bernd Wurth {Bernd Wurth Dblpdfxbifb}; Renu Mehra {Renu Mehra Dblpicxcigf}; Jim Sproch {Jim Sproch Dblpiexffeg}
+The Future of Flexible HW Platform Architectures Panel Discussion | Rolf Ernst {Rolf Ernst Dblpexrolfernst}; Grant Martin {Grant Martin Dblpedxchbb}; Oz Levia {Oz Levia Dblpjaxeabc}; Pierre G. Paulin {Pierre G. Paulin Dblpcfxgjdc}; Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}; Kees A. Vissers {Kees A. Vissers Dblpdbxfdh}
+Designing Closer to the Edge | Sani R. Nassif {Sani R. Nassif Dblpehxciej}
+Reducing the Complexity of Defect Level Modeling Using the Clustering Effect | José T. de Sousa {José T. de Sousa Dblpifxfjaa}; Vishwani D. Agrawal {Vishwani D. Agrawal Dblpfjxcief}
+Influence of Manufacturing Variations in IDDQ Measurements: A New Test Criterion | Juan M. Díez {Juan M. Díez Dblphaxbbcb}; Juan Carlos López {Juan Carlos López Dblplxjuancarloslopez}
+Parametric Fault Simulation and Test Vector Generation | Khaled Saab {Khaled Saab Dblpehxbbfj}; Naim Ben-Hamida {Naim Ben-Hamida Dblpjexcdee}; Bozena Kaminska {Bozena Kaminska Dblpiixgfhi}
+Parallel and Distributed VHDL Simulation | Dragos Lungeanu {Dragos Lungeanu Dblpdhxdaf}; Chuanjin Richard Shi {Chuanjin Richard Shi Dblpcafxeaii}
+Fast Hardware-Software Coverification by Optimistic Execution of Real Processor | Sungjoo Yoo {Sungjoo Yoo Dblpicxgcbi}; Jong-eun Lee {Jongeun Lee Dblpgexfdhf}; Jinyong Jung {Jinyong Jung Dblpfbxfdh}; Kyungseok Rha {Kyungseok Rha Dblpccxffbi}; Youngchul Cho {Youngchul Cho Dblpdexciha}; Kiyoung Choi {Kiyoung Choi Dblpfdxcefj}
+Retargeting of Compiled Simulators for Digital Signal Processors Using a Machine Description Language | Stefan Pees {Stefan Pees Dblpcixfjha}; Andreas Hoffmann {Andreas Hoffmann Dblpcbxejciyc}; Heinrich Meyr {Heinrich Meyr Dblphcxbjjj}
+Logic Simulation Using Networks of State Machines | Peter M. Maurer {Peter M. Maurer Dblpbhxgdaf}
+A New Partitioning Method for Parallel Simulation of VLSI Circuits on Transistor Level | Norbert Fröhlich {Norbert Fröhlich Dblpfixedd}; Volker Gloeckel {Volker Gloeckel Dblpfcxccgj}; Josef Fleischmann {Josef Fleischmann Dblpghxghab}
+From High-Level Specifications Down to Software Implementations of Parallel Embedded Real-Time Systems | Carsten Rust {Carsten Rust Dblpjdxgbaf}; Friedhelm Stappert {Friedhelm Stappert Dblpbaxfhai}; Peter Altenbernd {Peter Altenbernd Dblpidxffbd}; Jürgen Tacken {Jürgen Tacken Dblpigxbdde}
+An Object Oriented Design Method for Reconfigurable Computing Systems | Martyn Edwards {Martyn D. Edwards Dblpcjxifi}; Peter Green {Peter Green Dblpgcxfhbeyb}
+System Synthesis for Multiprocessor Embedded Applications | Luigi Carro {Luigi Carro Dblpcfxfcbe}; Márcio Eduardo Kreutz {Márcio Eduardo Kreutz Dblpjexcaaj}; Flávio Rech Wagner {Flávio Rech Wagner Dblprxflaviorechwagner}; Márcio Oyamada {Márcio Oyamada Dblpahxffj}
+System Design Based on Single Language and Single-Chip Java ASIP Microcontroller | Sérgio Akira Ito {Sérgio Akira Ito Dblpgcxcebj}; Luigi Carro {Luigi Carro Dblpcfxfcbe}; Ricardo Pezzuol Jacobi {Ricardo Pezzuol Jacobi Dblpagxfhhe}
+Cost and Benefit Models for Logic and Memory BIST | Juin-Ming Lu {Juin-Ming Lu Dblpfixhje}; Cheng-Wen Wu {Cheng-Wen Wu Dblphexbaaa}
+Scan Latch Partitioning into Multiple Scan Chains for Power Minimization in Full Scan Sequential Circuits | Nicola Nicolici {Nicola Nicolici Dblpcaxfjfa}; Bashir M. Al-Hashimi {Bashir M. Al-Hashimi Dblpeixfbdj}
+Detecting Undetectable Controller Faults Using Power Analysis | Joan Carletta {Joan Carletta Dblpcxjoancarletta}; Christos A. Papachristou {Christos A. Papachristou Dblpiaxefdc}; Mehrdad Nourani {Mehrdad Nourani Dblpnxmehrdadnourani}
+Multi-Node Static Logic Implications for Redundancy Identification | Kabir Gulrajani {Kabir Gulrajani Dblpbjxfbbe}; Michael S. Hsiao {Michael S. Hsiao Dblpfgxdcch}
+Dynamic Power Management of Laptop Hard Disk | Tajana Simunic {Tajana Rosing Dblpsxtajanasimunic}; Luca Benini {Luca Benini Dblpbxlucabenini}; Peter W. Glynn {Peter W. Glynn Dblpgxpeterwglynn}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+Lower Bounds on the Power Consumption in Scheduled Data Flow Graphs with Resource Constraints | Lars Kruse {Lars Kruse Dblpjjxjbj}; Eike Schmidt {Eike Schmidt Dblpjdxfbfb}; Gerd Jochens {Gerd Jochens Dblpvxgerdvoncolln}; Ansgar Stammermann {Ansgar Stammermann Dblpjbxdedf}; Wolfgang Nebel {Wolfgang Nebel Dblpnxwolfgangnebel}
+Area Optimization of Analog Circuits Considering Matching Constraints | Christian Paulus {Christian Paulus Dblphcxcgfh}; Ulrich Kleine {Ulrich Kleine Dblpagxeiea}; Roland Thewes {Roland Thewes Dblpfjxfgef}
+XFridge: A SPICE-Based, Portable, User-Friendly Cell-Level Sizing Tool | F. M. Pérez-Montes {F. M. Pérez-Montes Dblpfixcde}; Fernando Medeiro {Fernando Medeiro Dblpmxfmmedeiroh}; Rafael Domínguez-Castro {Rafael Domínguez-Castro Dblphhxecaa}; Francisco V. Fernández {Francisco V. Fernández Dblpfxfvffernandez}; Ángel Rodríguez-Vázquez {Ángel Rodríguez-Vázquez Dblpecxdjii}
+Evaluation of Interconnects with TDR | Ulf Pillkahn {Ulf Pillkahn Dblphaxcjgd}
+Structural Testing on Real Boards | Peter Bach {Peter Bach Dblpecxfjic}; Michael Bosch {Michael Bosch Dblpfaxedfi}
+Cycle-True Simulation of the ST10 Microcontroller | Lovic Gauthier {Lovic Gauthier Dblpiexciib}; Ahmed Amine Jerraya {Ahmed Amine Jerraya Dblpcgxdcd}
+Cycle-Based Simulation Algorithms for Digital Systems Using High-Level Decision Diagrams | Adam Morawiec {Adam Morawiec Dblpfexdab}; Raimund Ubar {Raimund Ubar Dblpddxfda}; Jaan Raik {Jaan Raik Dblpffxgcid}
+Mixed-Signal BIST Using Correlation and Reconfigurable Hardware | José Machado da Silva {José Machado da Silva Dblphexgdhj}; J. Soeiro Duarte {J. Soeiro Duarte Dblpdgxdida}; José Silva Matos {José Silva Matos Dblpcexddc}
+An Experimental Study of Satisfiability Search Heuristics | Karem A. Sakallah {Karem A. Sakallah Dblpdexfdhe}; Fadi A. Aloul {Fadi A. Aloul Dblpaxfaaloul}; João P. Marques Silva {João Marques-Silva Dblpdeaxggieyb}
+A Memory Architecture with 4-Address Configurations for Video Signal Processing | Sunho Chang {Sunho Chang Dblpgaxcfii}; Jong-Sun Kim {Jong-Sun Kim Dblphjxgjdg}; Lee-Sup Kim {Lee-Sup Kim Dblphfxde}
+A Hardware Platform for VLIW Based Emulation of Digital Designs | Gunter Haug {Gunter Haug Dblpadxdbbh}; Udo Kebschull {Udo Kebschull Dblpicxedj}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}
+Architecture Exploration of Parameterizable EPIC SOC Architectures | Ashok Halambi {Ashok Halambi Dblpjgxieh}; Radu Cornea {Radu Cornea Dblpdixdi}; Peter Grun {Peter Grun Dblpdaxehdj}; Nikil D. Dutt {Nikil D. Dutt Dblpdxnikilddutt}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}
+Improving the Schedule Quality of Static-List Time-Constrained Scheduling | Sriram Govindarajan {Sriram Govindarajan Dblpfaxccdc}; Ranga Vemuri {Ranga Vemuri Dblpibxcjea}
+Synthesis for Mixed CMOS/PTl Logic | Congguang Yang {Congguang Yang Dblpigxhaee}; Maciej J. Ciesielski {Maciej J. Ciesielski Dblpcxmjciesielski}
+TOP: An Algorithm for Three-Level Optimization of PLDs | Elena Dubrova {Elena Dubrova Dblpiexfifg}; Peeter Ellervee {Peeter Ellervee Dblpaexecfh}; D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}; Jon C. Muzio {Jon C. Muzio Dblpmxjoncmuzio}
+Testing Arithmetic Coprocessor in System Environment | Janusz Sosnowski {Janusz Sosnowski Dblpaixccea}; Tomasz Bech {Tomasz Bech Dblpdexfgae}
+A Flexible Specification Framework for Hardware-Software Codesign | José Manuel Moya {José Manuel Moya Dblpajxfiig}; Francisco Moya {Francisco Moya Dblpgjxbeaj}; Juan Carlos López {Juan Carlos López Dblplxjuancarloslopez}; Santiago Domínguez {Santiago Domínguez Dblpbcxgihg}
+An Integrated Design Environment for Early Stage Conceptual Design | Jingyan Zuo {Jingyan Zuo Dblphgxfdbb}; Stephen W. Director {Stephen W. Director Dblpjbxdbhd}
+A Web-Based System for Assessing and Searching for Designs | Hilary J. Kahn {Hilary J. Kahn Dblpgfxigh}; Andy Carpenter {Andy Carpenter Dblpgcxdaae}; Nigel A. Whitaker {Nigel A. Whitaker Dblpcgxcifa}
+A Versatile Built-In Self-Test Scheme for Delay Fault Testing | Y. Tsiatouhas {Yiorgos Tsiatouhas Dblptxyiorgostsiatouhas}; Th. Haniotakis {Th. Haniotakis Dblphxthhaniotakis}; Angela Arapoyanni {Angela Arapoyanni Dblpaxangelaarapoyanni}; Dimitris Nikolos {Dimitris Nikolos Dblpaexddcb}
+Effective Low Power BIST for Datapaths | Dimitris Gizopoulos {Dimitris Gizopoulos Dblphjxbgjb}; Nektarios Kranitis {Nektarios Kranitis Dblpgaxgbbi}; Mihalis Psarakis {Mihalis Psarakis Dblpiaxbdic}; Antonis M. Paschalis {Antonis M. Paschalis Dblpbgxgegg}; Yervant Zorian {Yervant Zorian Dblpaixdjhc}
+Exploiting Hierarchy for Multiple Error Correction in Combinational Circuits | Dirk W. Hoffmann {Dirk W. Hoffmann Dblphaxfhab}; Thomas Kropf {Thomas Kropf Dblpijxggde}
+Automatic Equivalence Check of Circuit Descriptions at Clocked Algorithmic and Register Transfer Level | Jens Schönherr {Jens Schönherr Dblphbxbbad}; Bernd Straube {Bernd Straube Dblpihxbdhg}
+A Single Phase Latch for High Speed GaAs Domino Circuits | Saeid Nooshabadi {Saeid Nooshabadi Dblphbxfib}; Juan A. Montiel-Nelson {Juan A. Montiel-Nelson Dblpiaxfidh}; Antonio Núñez {Antonio Núñez Dblpbdxdjga}; Roberto Sarmiento {Roberto Sarmiento Dblpgjxgfce}; Javier Sosa {Javier Sosa Dblpcfxjb}
+An Incremental Specification Flow for Real Time Embedded Systems | Alex Niemegeers {Alex Niemegeers Dblpihxghci}; Gjalt G. de Jong {Gjalt G. de Jong Dblpgbxfbe}
+Improving the Error Detection Ability of Concurrent Checkers by Observation Point Insertion in the Circuit Under Check | Valery A. Vardanian {Valery A. Vardanian Dblpdfxbggj}; Liana B. Mirzoyan {Liana B. Mirzoyan Dblpaixjai}
+On-Line Testing and Diagnosis of Bus Lines with respect to Intermediate Voltage Values | Cecilia Metra {Cecilia Metra Dblpihxgdbh}; Michele Favalli {Michele Favalli Dblphexdfh}; Bruno Riccò {Bruno Riccò Dblphfxbha}
+Incorporation of Hard-Fault-Coverage in Model-Based Testing of Mixed-Signal ICs | Carsten Wegener {Carsten Wegener Dblpidxdhc}; Michael Peter Kennedy {Michael Peter Kennedy Dblpgexbbig}
