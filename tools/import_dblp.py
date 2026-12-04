@@ -8,8 +8,9 @@ the name.
 
 Input: a text file with one line per dblp record, fields separated by a TAB:
     year, dblp key, dblp type, title, authors, pages, doi
-where authors are "Name#pid" joined by ";" (the form of the dblp search API,
-https://dblp.org/search/publ/api?q=toc:db/conf/date/date2024.bht:&format=json).
+where authors are "Name#pid" joined by ";". It is made from the dblp XML dump (https://dblp.org/xml/,
+free under CC0): the records with keys "conf/date/<year>" (and "conf/date/2006p", the Designers'
+Forum of DATE 2006), with the person ids taken from the dblp person records ("homepages/<pid>").
 
 Run:  python3 tools/import_dblp.py dblp-date.tsv 2024 2025 2026
 It writes data/programs/date<year>.txt for the years named, and the dblp ids of all people
@@ -89,11 +90,13 @@ def main():
             full = f"{main_name[pid]} {code(pid)}"
             people.append(f"{shown} {{{full}}}")
             pid_of[name_key(full)] = pid
+        if not people:      # no authors: front matter or an entry of the programme only
+            continue
         art = int(re.sub(r"\D", "", doi.rsplit(".", 1)[-1]) or 0) if doi else 0
         rows[year].append((art, key, clean_title(title), people, doi))
     for year in sorted(rows):
         lines = [f"# DATE {year}",
-                 f"# source: https://dblp.org/db/conf/date/date{year}.html (dblp search API, fetched 2026-12-03)",
+                 f"# source: https://dblp.org/db/conf/date/date{year}.html (dblp XML dump https://dblp.org/xml/, release of 2026-12-03)",
                  "# All papers of the proceedings as dblp lists them, in the order of their IEEE article numbers.",
                  "# GAP: no sessions, session chairs, keynotes or panels yet (dblp lists the papers only)."]
         seen, body = set(), []

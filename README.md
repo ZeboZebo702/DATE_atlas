@@ -18,36 +18,30 @@ Type a name or a word of a title in the search box.
 | | |
 |---|---|
 | Conferences in the atlas | 29 of 29 (DATE 1998 to 2026) |
-| Papers | 9377 |
-| Authors | 18608 |
-| Co-author links | 78828 |
+| Papers | 8818 |
+| Authors | 18655 |
+| Co-author links | 78700 |
 
 The exact numbers of the current build are in [`data/stats.json`](data/stats.json).
 
 ## Where the data come from
 
-- **DATE 2020-2026**: from **dblp**, the computer science bibliography (https://dblp.org/db/conf/date/):
-  the table of contents of the proceedings, with all papers and their authors.
-  `tools/import_dblp.py` turns it into one text file per year in [`data/programs/`](data/programs/).
-- **DATE 1998-2019**: from **OpenAlex** (https://openalex.org), an open catalogue of scientific papers,
-  source "Design, Automation, and Test in Europe". `tools/import_openalex.py` writes the files;
-  front matter, indexes and committee lists are left out, papers listed twice are kept once.
+From **dblp**, the computer science bibliography (https://dblp.org/db/conf/date/): the tables of
+contents of the proceedings of every DATE (and of the Designers' Forum of DATE 2006), with all papers
+and their authors, read from the dblp XML dump (https://dblp.org/xml/, free under CC0).
+`tools/import_dblp.py` turns it into one text file per year in [`data/programs/`](data/programs/).
 Dates and places of the conferences are in [`data/workshops.yaml`](data/workshops.yaml).
 
 ## How a person is found
 
 dblp gives every author an id of their own and keeps people with the same name apart
-("Gang Li 0001", "Gang Li 0015"). For 2020-2026 the atlas follows dblp exactly: one dblp person is
-one circle, and the circle links to the person's dblp page.
-For 1998-2019 (OpenAlex) a name that belongs to exactly one dblp person of 2020-2026 is joined to
-that person; other names are joined by spelling, with the same careful rules as in every
-conference atlas (short and long spellings only when there is exactly one way).
+("Gang Li 0001", "Gang Li 0015"). The atlas follows dblp exactly: one dblp person is one circle,
+and the circle links to the person's dblp page.
 If dblp is wrong (one person split in two, or two people joined), the fix is a line in
 [`data/people.yaml`](data/people.yaml). Even better, tell dblp, so that every user of dblp gets the fix.
 
 ## Not in yet
 
-- Some papers of 1998-2019 that OpenAlex does not list.
 - Keynotes, panels, special sessions and session chairs (dblp lists the papers only).
 - Affiliations.
 
@@ -78,8 +72,7 @@ across conferences.
 
 ```
 pip install -r requirements.txt
-python3 tools/import_dblp.py dblp-date.tsv 2020 2021 2022 2023 2024 2025 2026   # 2020-2026 from a dblp export
-python3 tools/import_openalex.py openalex-date.tsv dblp-date.tsv 1998 ... 2019    # 1998-2019 from OpenAlex
+python3 tools/import_dblp.py dblp-date.tsv 1998 1999 ... 2026   # programme files from a dblp export
 python3 tools/check_atlas.py           # are the data files correct?
 python3 tools/build_atlas.py           # build docs/atlas.js, docs/exchange.json, data/*.csv, data/stats.json
 python3 tools/build_atlas.py --layout  # the same, with new positions for everyone

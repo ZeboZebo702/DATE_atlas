@@ -11,15 +11,12 @@ intro: >-
   Europe), the large European conference on electronic design automation, held every year since 1998.
   A line joins two people who wrote a paper together; a thicker line means more joint papers.
   Circles that touch nothing are authors who wrote alone at DATE.
-  The papers of DATE 2020 to 2026 and their authors come from dblp, the computer science bibliography,
-  which gives every author an id of their own, so two people with the same name stay two circles.
-  The papers of DATE 1998 to 2019 come from OpenAlex, an open catalogue of scientific papers; there a
-  person is found by the name, and joined to the dblp person of the same name when there is exactly one.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
 # e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the lists of 1998 to 2019 may miss some papers (OpenAlex does not list them all), and keynotes, most panels and session chairs are not in yet.
+  Not complete yet: keynotes, panels and session chairs are not in yet (dblp lists the papers of the proceedings only).
 talks_note: >-
-  A few panels and keynotes of 1998-2019 are shown with a label and counted apart from the papers;
-  turn them off with the box “talks, panels and session chairs”. Session chairs will come later.
+  Only papers are shown for now; keynotes, panels and session chairs will come later.
