@@ -2,7 +2,9 @@
 
 One text file per conference, `date<year>.txt`. DATE has hundreds of papers a year, so these
 files are not copied by hand: `tools/import_dblp.py` writes them from the tables of contents
-of the proceedings in dblp (https://dblp.org/db/conf/date/). The file is named in
+of the proceedings in dblp (https://dblp.org/db/conf/date/) and from the DATE programmes
+(sessions, chairs, keynotes, panels: the DATE web sites for 2012-2026 and the DATE proceedings
+archive for 1998-2011). The file is named in
 `data/workshops.yaml` (field `program`).
 
 ## Format
@@ -46,3 +48,7 @@ In the DATE files every person is written `Name {Name Dblp<letters>}`, for examp
 dblp person id written in letters (digits 0-9 -> a-j, "/" -> x, "-" -> y). So two people
 with one name (dblp: "Gang Li 0015", "Gang Li 0001") stay two circles, and one person whose
 name is printed in two ways stays one circle.
+
+A chair or a speaker who has no paper at DATE gets the dblp id too, when exactly one dblp person
+has the printed name. Otherwise the name is written as printed (no braces). A name printed only
+with initials that fits no single DATE author is left out and listed in a `# GAP:` comment.

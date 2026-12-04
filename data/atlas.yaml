@@ -8,15 +8,18 @@ repo: https://github.com/ZeboZebo702/DATE_atlas
 site: https://zebozebo702.github.io/DATE_atlas/
 intro: >-
   Every circle is a person who wrote at least one paper at DATE (Design, Automation and Test in
-  Europe), the large European conference on electronic design automation, held every year since 1998.
+  Europe), the large European conference on electronic design automation, held every year since 1998,
+  or who gave a keynote, sat on a panel or chaired a session there.
   A line joins two people who wrote a paper together; a thicker line means more joint papers.
   Circles that touch nothing are authors who wrote alone at DATE.
   The papers and their authors come from dblp, the computer science bibliography, which gives every
-  author an id of their own, so two people with the same name stay two circles.
+  author an id of their own, so two people with the same name stay two circles. The sessions, their
+  chairs, the keynotes and the panels come from the DATE programmes.
 # e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: keynotes, panels and session chairs are not in yet (dblp lists the papers of the proceedings only).
+  Not complete yet: posters, booths, PhD forum, workshops and tutorials of the programmes are not in;
+  a few papers a year are shown without their session.
 talks_note: >-
-  Only papers are shown for now; keynotes, panels and session chairs will come later.
+  Keynotes, panels and talks of special sessions are shown; they do not change the paper numbers.
