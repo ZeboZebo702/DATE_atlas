@@ -512,3 +512,56 @@ Lattice Quantization | Clément Metz {Clément Metz Dblpdeixhddg}; Thibault Alle
 Mitigating Heterogeneities in Federated Edge Learning with Resource- independence Aggregation | Zhao Yang {Zhao Yang Dblpcbxcdcgyf}; Qingshuang Sun {Qingshuang Sun Dblpcacxejdb}
 Multispectral Feature Fusion for Deep Object Detection on Embedded NVIDIA Platforms | Thomas Kotrba {Thomas Kotrba Dblpdeixhejj}; Martin Lechner {Martin Lechner Dblpadxfjee}; Omair Sarwar {Omair Sarwar Dblpbijxibef}; Axel Jantsch {Axel Jantsch Dblpdixfhee}
 RankSearch: An Automatic Rank Search Towards Optimal Tensor Compression for Video LSTM Networks on Edge | Changhai Man {Changhai Man Dblpcjhxegcj}; Cheng Chang {Cheng Chang Dblpebxejbh}; Chenchen Ding {Chenchen Ding Dblpbedxgjdj}; Ao Shen {Ao Shen Dblpbeaxchdg}; Hongwei Ren {Hongwei Ren Dblpgjxhida}; Ziyi Guan {Ziyi Guan Dblpcjhxeddb}; Yuan Cheng {Yuan Cheng Dblpbfxfbdf}; Shaobo Luo {Shaobo Luo Dblpbcjxcahg}; Rumin Zhang {Rumin Zhang Dblpbfixbdge}; Ngai Wong {Ngai Wong Dblpiixdgfg}; Hao Yu {Hao Yu Dblpgexeidcyb}
+
+# --- posters of the programme that are not in the proceedings (tools/add_programme_posters.py) ---
+# GAP: names printed only with initials (or not a person's name), left out: Academy of Sciences, NUS Singapore
+
+# source: https://date23.date-conference.com/programme
+@session PhDF PhD Forum | 
+@poster Robust and Efficient Machine Learning for Emerging Resource-constrained Embedded Systems | Mikail Yayla {Mikail Yayla Dblpcccxdgcg}; Jian-Jia Chen {Jian-Jia Chen Dblphaxbjgb}
+@poster Formal and Practical Techniques for the Virtual Prototype Driven System Design Process | Pascal Pieper
+@poster On the Role of Reconfigurable Systems in Domain-specific Computing | Davide Conficconi {Davide Conficconi Dblpccexbfdd}
+@poster Phd Forum Abstract: Co-optimization of Neural Networks and Hardware Architectures for Their Efficient Execution | Cecilia Latotzke
+@poster {accelerating Memory Intensive Algorithms and Applications Using In-memory Computing | Ann Franchesca Laguna {Ann Franchesca Laguna Dblpbfaxjfff}
+@poster Logic Synthesis for Adiabatic Quantum-flux Parametron Circuits Considering Technology-specific Costs | Siang-Yun Lee {Siang-Yun Lee Dblpccjxedfh}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+@poster Modern High-level Synthesis: Improving Productivity with a Multi-level Approach | Serena Curzel {Serena Curzel Dblpcijxaagg}
+@poster Fast Bayesian Algorithms for Fpga Platforms | Raissa Likhonina
+@poster Virtual Prototype Centric Verification for Embedded System Development | Niklas Bruns {Niklas Bruns Dblpcebxbbac}
+@poster Olympus: Design Methods for Simplifying the Creation of Domain-specific Memory Architectures | Stephanie Soldavini {Stephanie Soldavini Dblpcidxabgc}
+@poster Efficient Neural Architectures for Edge Devices | Dolly Sapra {Dolly Sapra Dblpcbdxidbg}
+@poster Design and Implementation of Parallel and Approximate Microarchitectures for Tightly Coupled Processor Arrays | Marcel Brand
+@poster Oscillatory Neural Networks Implemented on Fpga for Edge Computing Applications | Madeleine Abernot; Aida Todri-Sanial {Aida Todri-Sanial Dblpadxfije}
+@poster Novel Circuit Architectures for Scalable and Adaptive Sensor Readout | Jonah Van Assche {Jonah Van Assche Dblpchhxahcf}
+@poster A Complete Assertion-based Verification Framework from the Edge to the Cloud | Samuele Germiniani {Samuele Germiniani Dblpcifxeaci}
+@poster A Resource Efficient Acceleration of Neural Networks on Low-end Fpgas Through Memory Sharing | Argyris Kokkinis {Argyris Kokkinis Dblpdagxehha}; Kostas Siozios {Kostas Siozios Dblpsxksiozios}
+@poster Phase-based Oscillatory Neural Network for Energy Efficient Neuromorphic Computing | Corentin Delacour {Corentin Delacour Dblpcjfxhjga}; Aida Todri-Sanial {Aida Todri-Sanial Dblpadxfije}
+@poster Co-design of Lightweight Ehealth Applications on a Iot Egde Processor | Mingyu Yang; Yuko Hara-Azumi {Yuko Hara-Azumi Dblpcbxbcdj}
+@poster Quality-of-service Aware Design and Management of Embedded Mixed-criticality Systems | Behnaz Ranjbar {Behnaz Ranjbar Dblpcfbxeded}
+@poster Functional Synthesis via Machine Learning and Automated Reasoning | Priyanka Golia {Priyanka Golia Dblpcgfxgbcf}; IIT Kanpur
+@poster Application Refinement and Memory Management Over Heterogeneous Dram/nvm Systems | Manolis Katsaragakis {Manolis Katsaragakis Dblpcebxajba}; Francky Catthoor {Francky Catthoor Dblpgbxddac}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
+@poster Maximizing the Potential of Risc-v Vector Extensions for Speeding Up Cryptography Algorithms | Huimin Li {Huimin Li Dblpfbxefbgye}
+@poster Optimizing Ai at the Edge: from Network Topology Design to Mcu Deployment | Alessio Burrello {Alessio Burrello Dblpcchxdeci}
+@poster Efficient and Reliable Edge Vision Accelerator with Compute-in-memory | Wantong Li {Wantong Li Dblpcfcxjgeayc}; Shimeng Yu {Shimeng Yu Dblpgaxbbdfi}
+@poster Unforgettable!: Designing a Non-volatile Processor for Intermittently Powered Embedded Devices | Satya Jaswanth Badri; Mukesh Saini; Neeraj Goel
+@poster Language Support and Optimization for Energy-efficient and Adaptable Execution of Multiple Dataflow Applications on Embedded Systems | Robert Khasanov {Robert Khasanov Dblpbjbxdcec}
+@poster An Integrated Environment for Modeling and Deploying Digital Twins | Charles Steinmetz {Charles Steinmetz Dblpbjdxjbba}
+@poster Hardware and Software Architectures for Energy-efficient Smart Healthcare Systems | Bharath Srinivas Prabakaran {Bharath Srinivas Prabakaran Dblpbjjxihhb}; Muhammad Shafique {Muhammad Shafique Dblpsxmuhammadshafique}
+@poster Power Side Channels in Remote Fpgas | Ognjen Glamocanin {Ognjen Glamocanin Dblpcfjxdjaj}
+@poster Novel Techniques for Timing Analysis of Vlsi Circuits | Dimitrios Garyfallou {Dimitrios Garyfallou Dblpcabxccjc}
+@poster Shared Resource Contention Aware Schedulability Analysis for Multiprocessor Real-time Systems | Jatin Arora; Eduardo Tovar {Eduardo Tovar Dblptxeduardotovar}; Claudio Maia
+@poster Scalable Hardware-aware Neuro-evolutionary Algorithms | Michal Pinos
+@poster Design and Code Optimization for Systems with Next-generation Racetrack Memories | Asif Ali Khan {Asif Ali Khan Dblpbcfxajcd}
+@poster Bitstream Processing Systems with New Perspectives Toward Simulation and Lightweight Neural Networks | Sercan Aygun {Sercan Aygun Dblpcacxhcjc}; Ece Gunes
+@poster A Cross-layer Framework for Adaptive Processor-based Systems Regarding Error Resilience and Power Efficiency | Mitko Veleski
+@poster Security and Interpretability in Automotive Systems | Shailja Thakur {Shailja Thakur Dblpbegxhied}
+@poster Resource-aware Optimization Techniques for Machine Learning Inference on Heterogeneous Embedded Systems | Ourania Spantidi {Ourania Spantidi Dblpccbxigda}
+@poster A Cad Framework for Automated Learnability Assessment of Physically Unclonable Functions | Durba Chatterjee {Durba Chatterjee Dblpccfxgjfh}; Debdeep Mukhopadhyay {Debdeep Mukhopadhyay Dblpifxdahj}; Aritra Hazra {Aritra Hazra Dblpijxfcdh}; IIT Kharagpur
+@poster Reliability Modeling and Mitigation in Advanced Memory Technologies and Paradigms | Mahta Mayahinia {Mahta Mayahinia Dblpchcxceac}
+@poster Machine Learning for Resource-constrained Computing Systems | Martin Rapp {Martin Rapp Dblpccdxjgae}
+@poster Countermeasures Against Fpga-based Non-invasive Attacks | Ali Asghar; Daniel Ziener {Daniel Ziener Dblpiixdaag}
+@poster Energy-efficient Localization on Autonomous Nano-uavs with Novel Multizone Depth Sensors and Parallel Risc-v Processors | Hanna Müller {Hanna Müller Dblpciixbhgg}; Hanna Mueller
+@poster Energy Efficient Domain-specific Hardware Design | Kailash Prasad {Kailash Prasad Dblpcicxjhef}; Joycee Mekie {Joycee Mekie Dblpiexejj}; IIT Gandhinagar
+@poster Towards Energy-efficient In-memory Computing | Muhammad Rashedul Haq Rashed {Muhammad Rashedul Haq Rashed Dblpdaexagcg}
+@poster Date Phd Forum: Memristor Based Artificial Intelligence Accelerators Using In/near Memory Paradigm | Damien Querlioz {Damien Querlioz Dblpidxbbcbd}
+@poster Hardware Security Assurance via Obfuscation and Authentication | Mohammad Rahman {Mohammad Rahman Dblpbcxfhcc}
+@poster Reliable Memristive Neuromorphic In-memory Computing: an Algorithm-hardware Co-design Approach | Soyed Tuhin Ahmed {Soyed Tuhin Ahmed Dblpcjgxbdac}; Mehdi Tahoori {Mehdi Baradaran Tahoori Dblpffxdfij}

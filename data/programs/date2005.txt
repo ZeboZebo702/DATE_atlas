@@ -507,3 +507,9 @@ Platform Based Design for Automotive Sensor Conditioning | Luca Fanucci {Luca Fa
 Realization of a Virtual Lambda Sensor on a Fixed Precision System | Paolo Amato {Paolo Amato Dblpafxcfga}; Nicola Cesario {Nicola Cesario Dblpeaxbac}; M. Di Meglio {M. Di Meglio Dblpccxdggg}; Francesco Pirozzi {Francesco Pirozzi Dblphdxbjgg}
 Hardware-Software Design of a Smart Sensor for Fully-Electronic DNA Hybridization Detection | Claudio Stagni {Claudio Stagni Dblpghxehgg}; Carlotta Guiducci {Carlotta Guiducci Dblpbbxfejc}; Massimo Lanzoni {Massimo Lanzoni Dblphgxbfdb}; Luca Benini {Luca Benini Dblpbxlucabenini}; Bruno Riccò {Bruno Riccò Dblphfxbha}
 A Tool and Methodology for AC-Stability Analysis of Continuous-Time Closed-Loop Systems | Momchil Milev {Momchil Milev Dblpajxbjea}; Rod Burt {Rod Burt Dblpbjxgebc}
+
+# --- posters of the programme that are not in the proceedings (tools/add_programme_posters.py) ---
+
+# source: https://past.date-conference.com/proceedings-archive/2005/DATE05/HTMFILES/FRAMES/DATETOC.HTM https://past.date-conference.com/proceedings-archive/2005/DATE05/HTMFILES/FRAMES/DFTOC.HTM
+@session Interactive Presentations | 
+@poster Design Refinement for Efficient Clustering of Objects in Embedded Systems | W. Ahmed {W. Ahmed Dblpjhxdgad}; D. Myers {Doug Myers Dblpgaxdbjg}

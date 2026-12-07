@@ -10,7 +10,102 @@
 #
 # confidence: high / medium / low.  evidence: what we checked, in one line.
 
-same: []
+same:
+  # Names printed in the programmes without a dblp id (chairs, speakers, PhD Forum posters) that
+  # fit exactly one dblp person of DATE: the same name with a middle name or an umlaut written
+  # differently ("Joerg Henkel" = "Jörg Henkel", "Mehdi Tahoori" = "Mehdi Baradaran Tahoori").
+  # Found by the link audit of 2026-12-07.
+  - {ids: [name:francisco-v-fernandez-dblpfxfvffernandez, name:francisco-fernandez], confidence: high, evidence: "'Francisco Fernandez' writes with E. Roca and R. Castro-Lopez (IMSE Seville), as does Francisco V. Fernández"}
+  - {ids: [name:hanna-muller-dblpciixbhgg, name:hanna-mueller], confidence: high, evidence: "printed 'Hanna Mueller' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:jorg-henkel-dblphxjorghenkel, name:joerg-henkel], confidence: high, evidence: "printed 'Joerg Henkel' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:michael-t-niemier-dblpgcxdhhi, name:michael-niemier], confidence: high, evidence: "printed 'Michael Niemier' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:mehdi-baradaran-tahoori-dblpffxdfij, name:mehdi-tahoori], confidence: high, evidence: "printed 'Mehdi Tahoori' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:geoff-v-merrett-dblphjxcihe, name:geoff-merrett], confidence: high, evidence: "printed 'Geoff Merrett' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:andy-d-pimentel-dblppxandydpimentel, name:andy-pimentel], confidence: high, evidence: "printed 'Andy Pimentel' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:frank-k-gurkaynak-dblpcixgchc, name:frank-gurkaynak], confidence: high, evidence: "printed 'Frank Gürkaynak' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:haralampos-g-d-stratigopoulos-dblpbbxeab, name:haralampos-stratigopoulos], confidence: high, evidence: "printed 'Haralampos Stratigopoulos' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:ibrahim-m-elfadel-dblpcjxcfgb, name:ibrahim-elfadel], confidence: high, evidence: "printed 'Ibrahim Elfadel' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:manuel-j-barragan-dblpidxdigf, name:manuel-barragan], confidence: high, evidence: "printed 'Manuel Barragan' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:amit-kumar-singh-dblpbaxhgehyc, name:amit-singh], confidence: high, evidence: "printed 'Amit Singh' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:ayse-k-coskun-dblphjxdjef, name:ayse-coskun], confidence: high, evidence: "printed 'Ayse Coskun' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:daniele-jahier-pagliari-dblpbhdxhbdd, name:daniele-j-pagliari], confidence: high, evidence: "printed 'Daniele Pagliari' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:michael-hubner-dblpfgxcjaa, name:michael-huebner], confidence: high, evidence: "printed 'Michael Huebner' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:andy-m-tyrrell-dblptxamtyrrell, name:andy-tyrrell], confidence: high, evidence: "printed 'Andy Tyrrell' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:dionisios-n-pnevmatikatos-dblpaexdgjg, name:dionisios-pnevmatikatos], confidence: high, evidence: "printed 'Dionisios Pnevmatikatos' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:francisco-j-cazorla-dblpfcxbgcj, name:francisco-cazorla], confidence: high, evidence: "printed 'Francisco Cazorla' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:william-andrew-simon-dblpcbixbcca, name:william-simon], confidence: high, evidence: "printed 'William Simon' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:andreas-burg-dblpgjxjfeh, name:andreas-p-burg], confidence: high, evidence: "printed 'Andreas P. Burg' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:apostolos-p-fournaris-dblpidxegcc, name:apostolos-fournaris], confidence: high, evidence: "printed 'Apostolos Fournaris' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:benjamin-carrion-schafer-dblpjcxdajb, name:benjamin-carrion-schaefer], confidence: high, evidence: "printed 'Benjamin Carrion Schaefer' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:fadi-j-kurdahi-dblpbjxfbbf, name:fadi-kurdahi], confidence: high, evidence: "printed 'Fadi Kurdahi' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:jose-manuel-moya-dblpajxfiig, name:jose-m-moya], confidence: high, evidence: "printed 'José M. Moya' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:kees-a-vissers-dblpdbxfdh, name:kees-vissers], confidence: high, evidence: "printed 'Kees Vissers' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:marc-stottinger-dblpggxhjbd, name:marc-stoettinger], confidence: high, evidence: "printed 'Marc Stoettinger' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:mario-r-casu-dblpedxdid, name:mario-casu], confidence: high, evidence: "printed 'Mario Casu' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:patrick-doll-dblpcehxfcga, name:patrick-doell], confidence: high, evidence: "printed 'Patrick Doell' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:robert-c-aitken-dblpifxfbjh, name:robert-aitken], confidence: high, evidence: "printed 'Robert Aitken' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:tim-guneysu-dblpfaxgdah, name:tim-gueneysu], confidence: high, evidence: "printed 'Tim Gueneysu' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:tony-f-wu-dblpbgbxaibh, name:tony-wu], confidence: high, evidence: "printed 'Tony Wu' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:vasilis-f-pavlidis-dblpedxdhbe, name:vasilis-pavlidis], confidence: high, evidence: "printed 'Vasilis Pavlidis' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:walter-m-weber-dblpbeexeibd, name:walter-weber], confidence: high, evidence: "printed 'Walter Weber' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:yukihiro-nakamura-dblpjfxgddd, name:yuichi-nakamura], confidence: high, evidence: "printed 'Yuichi Nakamura' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:a-adam-ding-dblpfaxdaca, name:aaron-ding], confidence: high, evidence: "printed 'Aaron Ding' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:alberto-a-del-barrio-dblpjjxgjf, name:alberto-del-barrio], confidence: high, evidence: "printed 'Alberto Del Barrio' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:andrzej-j-strojwas-dblpccxiga, name:andrzej-strojwas], confidence: high, evidence: "printed 'Andrzej Strojwas' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:antonio-carlos-schneider-beck-dblpacxhacb, name:antonio-beck], confidence: high, evidence: "printed 'Antonio Beck' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:antonio-miele-dblpegxeaaj, name:antonio-rosario-miele], confidence: high, evidence: "printed 'Antonio Rosario Miele' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:anup-das-dblpjfxjgdj, name:anup-kumar-das], confidence: high, evidence: "printed 'Anup Kumar Das' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:ben-h-h-juurlink-dblpicxccic, name:ben-juurlink], confidence: high, evidence: "printed 'Ben Juurlink' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:benjamin-carrion-schafer-dblpjcxdajb, name:benjamin-schafer], confidence: high, evidence: "printed 'Benjamin Schafer' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:carlo-s-regazzoni-dblpghxdig, name:carlo-regazzoni], confidence: high, evidence: "printed 'Carlo Regazzoni' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:carmen-g-almudever-dblpbbixhgia, name:carmen-almudever], confidence: high, evidence: "printed 'Carmen Almudever' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:christian-c-enz-dblpifxjfb, name:christian-enz], confidence: high, evidence: "printed 'Christian Enz' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:christopher-k-lennard-dblpfexdcc, name:christopher-lennard], confidence: high, evidence: "printed 'Christopher Lennard' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:christos-p-sotiriou-dblpjcxfagg, name:christos-sotiriou], confidence: high, evidence: "printed 'Christos Sotiriou' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:daniel-e-holcomb-dblpghxhfid, name:daniel-holcomb], confidence: high, evidence: "printed 'Daniel Holcomb' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:dirk-pfluger-dblpjgxfacj, name:dirk-pflueger], confidence: high, evidence: "printed 'Dirk Pflueger' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:elena-ioana-vatajelu-dblpjdxiddh, name:elena-vatajelu], confidence: high, evidence: "printed 'Elena Vatajelu' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:elif-bilge-kavun-dblpaaxifgj, name:elif-kavun], confidence: high, evidence: "printed 'Elif Kavun' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:francesco-regazzoni-dblpdbxbeijyb, name:fresco-regazzoni], confidence: high, evidence: "printed 'Fresco Regazzoni' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:george-a-constantinides-dblpdixbjgg, name:george-constantinides], confidence: high, evidence: "printed 'George Constantinides' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:gerhard-p-fettweis-dblpfxgfettweis, name:gerhard-fettweis], confidence: high, evidence: "printed 'Gerhard Fettweis' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:gorschwin-fey-dblpcaxehhg, name:goerschwin-fey], confidence: high, evidence: "printed 'Goerschwin Fey' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:ibrahim-m-elfadel-dblpcjxcfgb, name:ibhraim-elfadel], confidence: high, evidence: "printed 'Ibhraim Elfadel' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:ioannis-v-vondikakis-dblpdgjxahge, name:ioannis-vondikakis], confidence: high, evidence: "printed 'Ioannis Vondikakis' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:jan-m-rabaey-dblprxjmrabaey, name:jan-rabaey], confidence: high, evidence: "printed 'Jan Rabaey' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:joao-paulo-c-de-lima-dblpbfgxfcdj, name:joao-paulo-de-lima], confidence: high, evidence: "printed 'Joao Paulo De Lima' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:joseph-s-friedman-dblpcjxbbdab, name:joseph-friedman], confidence: high, evidence: "printed 'Joseph Friedman' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:jurgen-bortolazzi-dblpgdxggji, name:juergen-bortolazzi], confidence: high, evidence: "printed 'Juergen Bortolazzi' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:kim-gruttner-dblphgxbdcj, name:kim-gruettner], confidence: high, evidence: "printed 'Kim Gruettner' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:krishna-v-palem-dblpebxeeei, name:krishna-palem], confidence: high, evidence: "printed 'Krishna Palem' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:leandro-soares-indrusiak-dblpixlsindrusiak, name:leandro-indrusiak], confidence: high, evidence: "printed 'Leandro Indrusiak' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:marko-s-andjelkovic-dblpbgfxacfi, name:marko-andjelkovic], confidence: high, evidence: "printed 'Marko Andjelkovic' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:matthias-fugger-dblpeexhcbc, name:matthias-fuegger], confidence: high, evidence: "printed 'Matthias Fuegger' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:max-m-shulaker-dblpcjxbaggb, name:max-shulaker], confidence: high, evidence: "printed 'Max Shulaker' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:m-hassan-najafi-dblpbghxjich, name:mohammad-hassan-najafi], confidence: high, evidence: "printed 'Mohammad Hassan Najafi' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:muhannad-s-bakir-dblpfcxhdfh, name:muhannad-bakir], confidence: high, evidence: "printed 'Muhannad Bakir' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:nathan-debardeleben-dblpigxidd, name:nathan-a-debardeleben], confidence: high, evidence: "printed 'Nathan A. DeBardeleben' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:nektarios-georgios-tsoutsos-dblpbdexfaca, name:nektarios-tsoutsos], confidence: high, evidence: "printed 'Nektarios Tsoutsos' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:norbert-wehn-dblpeixgjia, name:nobert-wehn], confidence: high, evidence: "printed 'Nobert Wehn' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:pierre-g-paulin-dblpcfxgjdc, name:pierre-paulin], confidence: high, evidence: "printed 'Pierre Paulin' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:pieter-j-mosterman-dblphixbhdh, name:pieter-mosterman], confidence: high, evidence: "printed 'Pieter Mosterman' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:rainer-domer-dblpdfxcdfc, name:rainer-doemer], confidence: high, evidence: "printed 'Rainer Doemer' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:ramon-r-h-schiffelers-dblpecxcije, name:ramon-schiffelers], confidence: high, evidence: "printed 'Ramon Schiffelers' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:rasit-onur-topaloglu-dblphfxgegi, name:rasit-topaloglu], confidence: high, evidence: "printed 'Rasit Topaloglu' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:robert-g-dimond-dblpeexdcji, name:robert-dimond], confidence: high, evidence: "printed 'Robert Dimond' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:ronald-g-dreslinski-dblpidxbgbd, name:ronald-dreslinski], confidence: high, evidence: "printed 'Ronald Dreslinski Jr' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:sani-r-nassif-dblpehxciej, name:sani-nassif], confidence: high, evidence: "printed 'Sani Nassif' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:scott-temple-dblpcfixgdid, name:scott-robertson-temple], confidence: high, evidence: "printed 'Scott Robertson Temple' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:silvia-melitta-muller-dblpebxggic, name:silvia-mueller], confidence: high, evidence: "printed 'Silvia Mueller' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:steffen-krohnert-dblpbeexehif, name:steffen-kroehnert], confidence: high, evidence: "printed 'Steffen Kroehnert' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:sudhakar-m-reddy-dblprxsudhakarmreddy, name:sudhakar-reddy], confidence: high, evidence: "printed 'Sudhakar Reddy' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:suhaib-a-fahmy-dblpidxcgga, name:suhaib-fahmy], confidence: high, evidence: "printed 'Suhaib Fahmy' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:thomas-haner-dblpbhjxceje, name:thomas-haener], confidence: high, evidence: "printed 'Thomas Haener' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:umit-y-ogras-dblpgdxgci, name:umit-ogras], confidence: high, evidence: "printed 'Umit Ogras' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:wai-chung-tang-dblpifxgajg, name:wai-chung-matthew-tang], confidence: high, evidence: "printed 'Wai-Chung Matthew Tang' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:william-h-widen-dblpcacxeahg, name:william-widen], confidence: high, evidence: "printed 'William Widen' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:yaw-s-obeng-dblpbgaxhahc, name:yaw-obeng], confidence: high, evidence: "printed 'Yaw Obeng' without a dblp id; the only DATE author with this name"}
+  - {ids: [name:zephan-m-enciso-dblpchexehgi, name:zephan-enciso], confidence: high, evidence: "printed 'Zephan Enciso' without a dblp id; the only DATE author with this name"}
 different: []
 
 info:

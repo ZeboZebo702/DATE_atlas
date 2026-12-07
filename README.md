@@ -40,6 +40,11 @@ DATE proceedings archive (1998-2011, https://past.date-conference.com/proceeding
 Each paper is put into its session; a keynote or a panel that dblp lists as a paper is shown as a
 keynote or a panel.
 `tools/import_dblp.py` turns both into one text file per year in [`data/programs/`](data/programs/).
+
+**Posters** are a category of their own (labelled "poster", counted apart from papers): the papers of the
+interactive presentation, poster and late breaking results sessions, and the PhD Forum posters, which are
+not in the proceedings and come only from the programmes (`tools/add_programme_posters.py`; posters known
+from elsewhere are in [`data/extra-programme/`](data/extra-programme/)).
 Dates and places of the conferences are in [`data/workshops.yaml`](data/workshops.yaml).
 
 ## How a person is found
@@ -90,6 +95,7 @@ across conferences.
 pip install -r requirements.txt
 python3 tools/import_dblp.py dblp-date.tsv --programme prog --names person-names.tsv.gz 1998 ... 2026
                                        # programme files from a dblp export and the DATE programmes
+python3 tools/add_programme_posters.py --programme prog   # then the posters that are not in the proceedings
 python3 tools/check_atlas.py           # are the data files correct?
 python3 tools/build_atlas.py           # build docs/atlas.js, docs/exchange.json, data/*.csv, data/stats.json
 python3 tools/build_atlas.py --layout  # the same, with new positions for everyone

@@ -51,7 +51,7 @@ def check_programs(named):
         except ValueError as e:
             bad(str(e))
             continue
-        if not any(it["kind"] == "paper" for it in items):
+        if not any(it["kind"] in ("paper", "poster") for it in items):
             bad(f"{name}: no papers")
         head = path.read_text(encoding="utf-8").splitlines()[:3]
         if not any(line.startswith("# source:") for line in head):

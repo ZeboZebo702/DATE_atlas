@@ -532,3 +532,15 @@ ASIP design and synthesis for non linear filtering in image processing | Luca Fa
 A 124.8Msps, 15.6mW field-programmable variable-length codec for multimedia applications | Chingwei Yeh {Chingwei Yeh Dblpyxchingweiyeh}; Chao-Ching Wang {Chao-Ching Wang Dblpecxbbd}; Lin-Chi Lee {Lin-Chi Lee Dblpgaxbdid}; Jinn-Shyan Wang {Jinn-Shyan Wang Dblpjexcgja}
 The vector fixed point unit of the synergistic processor element of the cell architecture processor | Nicolas Mäding {Nicolas Mäding Dblphbxfchg}; Jens Leenstra {Jens Leenstra Dblpecxfbjd}; Jürgen Pille {Jürgen Pille Dblpcdxefcb}; Rolf Sautter {Rolf Sautter Dblpgfxgjee}; Stefan Büttner {Stefan Büttner Dblpdhxijc}; Sebastian Ehrenreich {Sebastian Ehrenreich Dblpdcxbacei}; W. Haller {W. Haller Dblpgbxdeb}
 Design and test of fixed-point multimedia co-processor for mobile applications | Ju-Ho Sohn {Ju-Ho Sohn Dblpaaxeeab}; Jeong-Ho Woo {Jeong-Ho Woo Dblpghxeaif}; Jerald Yoo {Jerald Yoo Dblphhxgih}; Hoi-Jun Yoo {Hoi-Jun Yoo Dblpdhxcghg}
+
+# --- posters of the programme that are not in the proceedings (tools/add_programme_posters.py) ---
+# GAP: names printed only with initials (or not a person's name), left out: M. Streubuehr, S. Shukla
+
+# source: https://past.date-conference.com/proceedings-archive/2006/DATE06/HTMFILES/FRAMES/DATETOC.HTM https://past.date-conference.com/proceedings-archive/2006/DATE06/HTMFILES/FRAMES/DFTOC.HTM
+@session Interactive Presentations | 
+@poster A Hybrid Framework for Design and Analysis of Fault-Tolerant Architectures for Nanoscale Molecular Crossbar Memories | D. Bhaduri {Debayan Bhaduri Dblpfixfjcb}; D. Coker {Deji Coker Dblpghxfdj}; V. Taylor {Valerie E. Taylor Dblpfaxbdia}; P. Graham {Paul S. Graham Dblpegxbjcb}; M. Gokhale {Maya B. Gokhale Dblphfxchd}
+@poster (774)Optical Routing for 3D System-on-Package | J. R. Minz {Jacob R. Minz Dblpabxdecj}; S. Thyagaraja {Somaskanda Thyagaraja Dblpghxcifc}; S.-K. Lim {Sung Kyu Lim Dblpfixccdf}
+
+# source: https://past.date-conference.com/proceedings-archive/2006/DATE06/HTMFILES/FRAMES/DATETOC.HTM https://past.date-conference.com/proceedings-archive/2006/DATE06/HTMFILES/FRAMES/DFTOC.HTM
+@session Interactive Presentation | 
+@poster (145)Task-Accurate Performance Modeling in SystemC for Real-Time Multi-Processor Architectures | J. Falk {Joachim Falk Dblpcgxbajc}; C. Haubelt {Christian Haubelt Dblpdhxgifj}; J. Teich {Jürgen Teich Dblptxjurgenteich}; R. Dorsch {Rainer Dorsch Dblpeixfjjh}; T. Schlipf {Thomas Schlipf Dblphixchbb}

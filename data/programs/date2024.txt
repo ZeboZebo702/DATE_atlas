@@ -550,3 +550,49 @@ A Data-Driven Analog Circuit Synthesizer with Automatic Topology Selection and S
 SAGERoute 2.0: Hierarchical Analog and Mixed Signal Routing Considering Versatile Routing Scenarios | Haoyi Zhang {Haoyi Zhang Dblpccgxfhgb}; Xiaohan Gao {Xiaohan Gao Dblpcabxbidf}; Zilong Shen {Zilong Shen Dblpbhjxaihh}; Jiahao Song {Jiahao Song Dblpcdjxfjii}; Xiaoxu Cheng {Xiaoxu Cheng Dblphaxhch}; Xiyuan Tang {Xiyuan Tang Dblpbhcxbjbc}; Yibo Lin {Yibo Lin Dblpjixiijc}; Runsheng Wang {Runsheng Wang Dblpabxebeb}; Ru Huang {Ru Huang Dblpehxfgbjyb}
 Trans-Net: Knowledge-Transferring Analog Circuit Optimizer with a Netlist-Based Circuit Representation | Ho-Jin Lee {Ho-Jin Lee Dblpghxeage}; Kyeong-Jun Lee {Kyeong-Jun Lee Dblpcacxfdbc}; Youngchang Choi {Youngchang Choi Dblpcifxaidb}; Kyongsu Lee {Kyongsu Lee Dblpbfcxahdf}; Seokhyeong Kang {Seokhyeong Kang Dblpbcxiaad}; Jae-Yoon Sim {Jae-Yoon Sim Dblpfixceaa}
 A Novel Multi-Objective Optimization Framework for Analog Circuit Customization | Mutian Zhu {Mutian Zhu Dblpdhixaihf}; Mohsen Hassanpourghadi {Mohsen Hassanpourghadi Dblpbdhxgadd}; Qiaochu Zhang {Qiaochu Zhang Dblpcdjxcacgyc}; Mike Shuo-Wei Chen {Mike Shuo-Wei Chen Dblpjexdhji}; Anthony F. J. Levi {Anthony F. J. Levi Dblpdajxeeih}; Sandeep Gupta {Sandeep K. Gupta Dblpgxsandeepkgupta}
+
+# --- posters of the programme that are not in the proceedings (tools/add_programme_posters.py) ---
+# GAP: names printed only with initials (or not a person's name), left out: Télécom Paris, UPC | BSC
+
+# source: https://date24.date-conference.com/programme
+@session PhDF PhD Forum feat. Student Teams Fair | 
+@poster Processing-in-memory Architectures for Graph Processing | Yu Huang
+@poster Revolutionizing Cryogenic Computing Through Ferroelectric-superconductor Interplay | Shamiul Alam {Shamiul Alam Dblpchixaaii}
+@poster Hardware Designs for Secure Microarchitectures | Jan Philipp Thoma {Jan Philipp Thoma Dblpchbxecge}; Tim Güneysu {Tim Güneysu Dblpfaxgdah}
+@poster Dynamo: a Framework to Optimize, Verify and Reconfigure Flexible Manufacturing Systems | Sebastiano Gaiardelli {Sebastiano Gaiardelli Dblpdaexjcij}; Franco Fummi {Franco Fummi Dblpfaxcaij}
+@poster Design Automation Tools and Software for Quantum Computing | Lukas Burgholzer {Lukas Burgholzer Dblpcebxedfc}
+@poster Hw-sw Co-exploration and Optimization for Next-generation Learning Machines | Chunyun Chen {Chunyun Chen Dblpdafxjdgj}; Mohamed M. Sabry Aly {Mohamed M. Sabry Dblphexfdaj}
+@poster Dynamic Memory Management Techniques for Optimization Over Heterogeneous Dram/nvm Systems | Manolis Katsaragakis {Manolis Katsaragakis Dblpcebxajba}; Francky Catthoor {Francky Catthoor Dblpgbxddac}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
+@poster Integrating Biological and Artificial Neural Networks Processing on Fpgas | Gianluca Leone {Gianluca Leone Dblpcibxecdi}; Paolo Meloni {Paolo Meloni Dblpfaxgcag}
+@poster Reinforcement Learning Frameworks for Protecting Integrated Circuits | Vasudev Gohil {Vasudev Gohil Dblpcbdxhdff}
+@poster Efficient Deployment of Early-exit Dnn Architectures on Fpga Platforms | Anastasios Dimitriou {Anastasios Dimitriou Dblpdiexibgg}; Geoff Merrett {Geoff V. Merrett Dblphjxcihe}; Jonathon Hare {Jonathon S. Hare Dblpbdxjaf}
+@poster Formally Proved Memory Controllers | Felipe Lisboa Malaquias
+@poster Efficient Hardware Accelerator for Convolutional Neural Network Based Inference Engines | Deepika S; Arunachalam V
+@poster Optimizing Neural Networks for Embedded Edge-processing Platforms | Paola Busia {Paola Busia Dblpcebxagdb}; Paolo Meloni {Paolo Meloni Dblpfaxgcag}
+@poster Security Validation of Systems Implementations | Aruna Jayasena {Aruna Jayasena Dblpddixeghh}
+@poster Architecting Fast and Energy-efficient Hardware Accelerators for Emerging Ml Workloads Using Hardware-software Co-design | Tom Glint {Tom Glint Dblpcicxejei}; IIT Gandhinagar
+@poster Optimized Floating-point Arithmetic Unit for Efficient Operations in Dnn Accelerators | Jing Gong {Jing Gong Dblpbexbhjd}; Sri Parameswaran {Sri Parameswaran Dblpdixgcc}
+@poster Investigation of Sensitivity of Different Logic and Memory Cells to Laser Fault Injections | Dmytro Petryk
+@poster Horizontal Address-bit Sca Attacks and Countermeasures | Ievgen Kabin
+@poster Power-supply Noise Monitoring to Evaluate Embedded Vrms and Si-backside Burried Decaps | Kazuki Monta; Makoto Nagata {Makoto Nagata Dblpjfxcacj}
+@poster Modeling Energy and Performance in Energy Harvesting Iot Systems | Fatemeh Ghasemi {Fatemeh Ghasemi Dblpdfxcbjf}; Magnus Jahre {Magnus Jahre Dblpiixcibi}
+@poster Thin-film Compute-in-memory Circuits and Systems for Large-area Sensing Applications | Jialong Liu; Huazhong Yang {Huazhong Yang Dblpjexbbci}; Xueqing Li {Xueqing Li Dblpabxgjjdyc}
+@poster Operational Data Analytics in Hpc: Towards Anomaly Prediction | Martin Molan {Martin Molan Dblpdaexbddb}; Andrea Bartolini {Andrea Bartolini Dblpefxbbjd}
+@poster Dynamic Dnns and Runtime Management for Efficient Inference on Mobile/embedded Devices | Lei Xun {Lei Xun Dblpcgixbgfa}; Jonathon Hare {Jonathon S. Hare Dblpbdxjaf}; Geoff Merrett {Geoff V. Merrett Dblphjxcihe}
+@poster Design Methodologies and Architectures for Application-specific Coarse-grain Reconfigurable Accelerators | Francesco Ratto {Francesco Ratto Dblpdcbxidff}
+@poster Efficient Synthesis Methods for High-quality Approximate Computing Circuits and Architectures | Chang Meng {Chang Meng Dblpbdhxfiaj}
+@poster Automatic Hardware-aware Design and Optimization of Deep Learning Models | Matteo Risso {Matteo Risso Dblpcjgxajhi}; Massimo Poncino {Massimo Poncino Dblpcaxgjb}; Daniele Jahier Pagliari {Daniele Jahier Pagliari Dblpbhdxhbdd}
+@poster Leverage Wifi Channel State Information and Wearable Sensors for Human Monitoring | Cristian Turetta {Cristian Turetta Dblpciexajdg}; Graziano Pravadelli {Graziano Pravadelli Dblpiexcaeh}
+@poster Versatile Hardware Analysis Techniques - from Waveform-based Analysis to Formal Verification | Lucas Klemmer {Lucas Klemmer Dblpcicxihci}; Daniel Grosse {Daniel Große Dblpgixhfi}
+@poster Efficient Security for Emerging Computing Platforms: Side-channel Attacks and Defenses | Mahya Morid Ahmadi; Muhammad Shafique {Muhammad Shafique Dblpsxmuhammadshafique}
+@poster Assessing the Reliability of the Skywater 130nm Pdk for Future Space Processors | Ivan Rodriguez-Ferrandez; Leonidas Kosmidis {Leonidas Kosmidis Dblpbbixaibi}
+@poster A Self-adaptive Resilient Method for Implementing and Managing the High-reliability Processing System | Junchao Chen {Junchao Chen Dblpdjxjifbyb}; Milos Krstic {Milos Krstic Dblpddxbjfe}
+@poster Synergistic Software-hardware Approximation and Co-design for Machine Learning Classification in Printed Electronics | Giorgos Armeniakos {Giorgos Armeniakos Dblpcjixdcdc}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}; Joerg Henkel
+@poster Securing Nano-circuits Against Optical Probing Attack | Sajjad Parvin {Sajjad Parvin Dblpcdcxejgg}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+@poster Fault-based Analysis Covering the Analog Side of a Smart or Cyber-physical System | Nicola Dall'Ora {Nicola Dall'Ora Dblpccixdjdg}
+@poster Exponent Sharing for Model Compression | Prachi Kashikar
+@poster Contributions to Improve the Energy Efficiency of Fpga-based Applications | Christoph Niemann; Dirk Timmermann
+@poster Scalable and Efficient Methods for Uncertainty Estimation and Reduction in Deep Learning | Soyed Tuhin Ahmed {Soyed Tuhin Ahmed Dblpcjgxbdac}; Mehdi Tahoori {Mehdi Baradaran Tahoori Dblpffxdfij}
+@poster Designing and Programming Massively Parallel Systems | Samuel Riedel {Samuel Riedel Dblpchgxbjfi}; Luca Benini {Luca Benini Dblpbxlucabenini}
+@poster Acceleration of Dna Alignment Tools Using Hardware-software Co-design | Kisaru Liyanage {Kisaru Liyanage Dblpcfixacge}; Hasindu Gamaarachchi {Hasindu Gamaarachchi Dblpbffxjiii}; Sri Parameswaran {Sri Parameswaran Dblpdixgcc}
+@poster An Ml-based System-level Framework for Back-annotating Low-level Effects | Katayoon Basharkhah; Zain Navabi {Zainalabedin Navabi Dblpcjxcfba}
