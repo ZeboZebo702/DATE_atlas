@@ -22,6 +22,8 @@ Input 2 (optional): --programme DIR with one file date<year>.json per year:
          "items": [{"title": "...", "people": [["author" | "speaker" | "moderator" ..., "Name"], ...]}]}]}
 Input 3 (optional): --names FILE, all dblp person names "Name<TAB>pid" (from the dblp person
 records), to find the dblp id of a chair or speaker who has no paper at DATE.
+Input 4: data/additions.tsv, papers of the proceedings that dblp does not list (found by comparing
+every year with Crossref): year, kind, title, names (";"), pages, doi, note; a name gets a dblp id as a chair does.
 
 Run:  python3 tools/import_dblp.py dblp-date.tsv --programme prog --names person-names.tsv.gz 1998 ... 2026
 It writes data/programs/date<year>.txt for the years named, and the dblp ids of all people
@@ -285,6 +287,27 @@ def main():
         art = int(re.sub(r"\D", "", doi.rsplit(".", 1)[-1]) or 0) if doi else 0
         rows[year].append({"art": art, "key": key, "title": clean_title(title), "people": authors_out})
 
+    # items of the proceedings that dblp does not list: data/additions.tsv (found by a Crossref check).
+    # A name gets a dblp id only as for a chair or speaker (exactly one DATE person fits it).
+    added = collections.defaultdict(list)
+    add_path = DATA / "additions.tsv"
+    for line in (add_path.read_text(encoding="utf-8").splitlines() if add_path.exists() else []):
+        if not line.strip() or line.startswith("#"):
+            continue
+        year, kind, title, names, pages, doi, note = line.split("\t")
+        year = int(year)
+        if year not in years:
+            continue
+        ppl = []
+        for n in names.split(";"):
+            got = people.resolve(n.strip(), year)
+            if got:
+                ppl.append((got[0], got[1] or ""))
+        art = int(re.sub(r"\D", "", doi.rsplit(".", 1)[-1]) or 0) if doi else 0
+        rows[year].append({"art": art, "key": doi, "title": clean_title(title), "people": ppl,
+                           "kind": "" if kind == "paper" else kind})
+        added[year].append(f"# added (not in dblp): {clean_title(title)} ({note})")
+
     progs = {}
     if args.programme:
         for y in sorted(years):
@@ -322,10 +345,12 @@ def main():
         head = [f"# DATE {year}",
                 f"# source: https://dblp.org/db/conf/date/date{year}.html (papers; dblp XML dump https://dblp.org/xml/, release of 2026-12-03)"]
         head += [f"# dblp lists this paper twice, kept once: {t}" for t in dup]
+        head += added[year]
 
         def paper_line(r, kind=""):
             ppl = "; ".join(fmt(n, pid) for n, pid in r["people"])
             title = r["title"]
+            kind = kind or r.get("kind", "")
             if not kind and re.match(r"^(panel|keynote)\b", title, re.I):
                 kind = title.split()[0].lower().rstrip(":")
             return (f"@{kind} " if kind else "") + f"{title} | {ppl}"

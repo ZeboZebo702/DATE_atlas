@@ -1,10 +1,12 @@
 # DATE 2019
 # source: https://dblp.org/db/conf/date/date2019.html (papers; dblp XML dump https://dblp.org/xml/, release of 2026-12-03)
+# added (not in dblp): Challenges and the status of superconducting single flux quantum technology (Crossref; also in the programme)
+# added (not in dblp): FLAME: Graph-based hardware representations for rapid and precise performance modeling (Crossref)
 # source: https://past.date-conference.com/date19/programme (sessions, chairs, keynotes, panels; fetched 2026-12-04)
 # Papers are placed in the sessions of the programme; a paper of the proceedings that the
 # programme does not name comes first, before the sessions.
 # Talks of the programme that are not in the proceedings are kept only when they are keynotes,
-# panels or talks of special sessions (left out: 71 other entries, e.g. posters, booths, workshops).
+# panels or talks of special sessions (left out: 69 other entries, e.g. posters, booths, workshops).
 # GAP: names printed only with initials (or not as a person's name) and not found in dblp, left out: G. Dan Hutcheson, Highly Automated Driving, PDF Solutions, Penn State, Po-Hung Lin Mark, UC Berkeley
 # papers of the proceedings not found in the programme
 Towards verified programming of embedded devices | Jean-Pierre Talpin {Jean-Pierre Talpin Dblpegxehji}; Jean-Joseph Marty {Jean-Joseph Marty Dblpcebxbbai}; Shravan Narayan {Shravan Narayan Dblpcabxjcda}; Deian Stefan {Deian Stefan Dblpjbxgbbi}; Rajesh Gupta {Rajesh K. Gupta Dblpcbdxjbdiyb}
@@ -553,6 +555,8 @@ RED: A ReRAM-based Deconvolution Accelerator | Zichen Fan {Zichen Fan Dblpcagxci
 Design of Reliable DNN Accelerator with Un-reliable ReRAM | Yun Long {Yun Long Dblpfgxfhci}; Xueyuan She {Xueyuan She Dblpcbixbbjf}; Saibal Mukhopadhyay {Saibal Mukhopadhyay Dblpggxbcba}
 
 @session X X | 
+Challenges and the status of superconducting single flux quantum technology | Naveen Kumar Katam {Naveen Kumar Katam Dblpbjfxebej}; Jamil Kawa {Jamil Kawa Dblpiexcidh}; Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}
+FLAME: Graph-based hardware representations for rapid and precise performance modeling | Mehmet E. Belviranli {Mehmet E. Belviranli Dblpjixjecd}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}
 @panel PANELIST | Michaela Blott {Michaela Blott Dblpeaxgeah}
 @panel PANELIST | Ken O'Brien
 @panel PANELIST | David Pellerin

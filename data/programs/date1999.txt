@@ -1,10 +1,11 @@
 # DATE 1999
 # source: https://dblp.org/db/conf/date/date1999.html (papers; dblp XML dump https://dblp.org/xml/, release of 2026-12-03)
+# added (not in dblp): A retargetable, ultra-fast instruction set simulator (Crossref (D.D. Gajski))
 # source: https://past.date-conference.com/proceedings-archive/1999/DATE99/HTMFILES/SUN_SGI/FRAMES/DATETOC.HTM (sessions, chairs, keynotes, panels; fetched 2026-12-04)
 # Papers are placed in the sessions of the programme; a paper of the proceedings that the
 # programme does not name comes first, before the sessions.
 # Talks of the programme that are not in the proceedings are kept only when they are keynotes,
-# panels or talks of special sessions (left out: 1 other entries, e.g. posters, booths, workshops).
+# panels or talks of special sessions (left out: 0 other entries, e.g. posters, booths, workshops).
 # GAP: names printed only with initials (or not as a person's name) and not found in dblp, left out: A Balboni, A. Sauer, A. Trullemans-Anckaert, C. Delgado-Kloos, C. Descleves, D. Bhatacharya, E. Aas, E. Daclin, F. Silveira, G. Guardini, G. Matthew, H. Fleurkens, H. Forster, K. Baker, L. Rosenberg, M. Berkelaar, M. Genoe, M. Koch, M. Lobetti Bodoni, M. Pfaff, T Akino, W. Daehn, Z. Peng
 # papers of the proceedings not found in the programme
 Reuse of IP and virtual components | Ralf Seepold {Ralf Seepold Dblpsxralfseepold}
@@ -89,6 +90,7 @@ Channel-Based Behavioral Test Synthesis for Improved Module Reachability | Yiorg
 Efficient BIST Hardware Insertion with Low Test Application Time for Synthesized Data Paths | Nicola Nicolici {Nicola Nicolici Dblpcaxfjfa}; Bashir M. Al-Hashimi {Bashir M. Al-Hashimi Dblpeixfbdj}
 
 @session 5A High-Level System Simulation | 
+A retargetable, ultra-fast instruction set simulator | Jianwen Zhu {Jianwen Zhu Dblpzxjianwenzhu}; Daniel D. Gajski {Daniel Gajski Dblpgxdanieldgajski}
 High-speed Software-based Platform for Embedded Software of a Single-chip MPEG-2 Video Encoder LSI with HDTV Scalabilit | Katsuyuki Ochiai {Katsuyuki Ochiai Dblpiexefga}; Hiroe Iwasaki {Hiroe Iwasaki Dblpaexdbaa}; Jiro Naganuma {Jiro Naganuma Dblpbfxbhai}; Makoto Endo {Makoto Endo Dblpfcxeidd}; Takeshi Ogura {Takeshi Ogura Dblpcjxbifc}
 Fast Hardware-Software Co-simulation Using VHDL Models | Bassam Tabbara {Bassam Tabbara Dblpgixbbdj}; Marco Sgroi {Marco Sgroi Dblpigxeajf}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}; Enrica Filippi {Enrica Filippi Dblpedxjia}; Luciano Lavagno {Luciano Lavagno Dblpdgxbbde}
 

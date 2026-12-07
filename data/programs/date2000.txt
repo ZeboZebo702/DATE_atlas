@@ -1,10 +1,11 @@
 # DATE 2000
 # source: https://dblp.org/db/conf/date/date2000.html (papers; dblp XML dump https://dblp.org/xml/, release of 2026-12-03)
+# added (not in dblp): Efficient method of failure detection in iterative array multiplier (Crossref)
 # source: https://past.date-conference.com/proceedings-archive/2000/DATE00/HTMFILES/SUN_SGI/FRAMES/DATETOC.HTM (sessions, chairs, keynotes, panels; fetched 2026-12-04)
 # Papers are placed in the sessions of the programme; a paper of the proceedings that the
 # programme does not name comes first, before the sessions.
 # Talks of the programme that are not in the proceedings are kept only when they are keynotes,
-# panels or talks of special sessions (left out: 3 other entries, e.g. posters, booths, workshops).
+# panels or talks of special sessions (left out: 2 other entries, e.g. posters, booths, workshops).
 # GAP: names printed only with initials (or not as a person's name) and not found in dblp, left out: A. Konczykowska, A.M. Trullemans-Anckaert, C. Guardini, G. Kosonocky, H. Fleurkens, J. Pineda, K. Kinoshita, L. Nachtergaele, M. Ohletz, M. Pfaff, N. Fristacky, P. Teixeira, U. Feldmann, W. Daehn
 # papers of the proceedings not found in the programme
 A Design Automation Roadmap for Europe Panel discussion | Joseph Borel {Joseph Borel Dblpiaxfbba}; Frank Ghenassia {Frank Ghenassia Dblphixbgbg}; Jean-Jacques Bronner {Jean-Jacques Bronner Dblpggxdgbc}; Irmtraud Rugen-Herzig {Irmtraud Rugen-Herzig Dblpcbxfhi}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}; Anton Sauer {Anton Sauer Dblpdaxfabe}
@@ -234,4 +235,5 @@ A Single Phase Latch for High Speed GaAs Domino Circuits | Saeid Nooshabadi {Sae
 An Incremental Specification Flow for Real Time Embedded Systems | Alex Niemegeers {Alex Niemegeers Dblpihxghci}; Gjalt G. de Jong {Gjalt G. de Jong Dblpgbxfbe}
 Improving the Error Detection Ability of Concurrent Checkers by Observation Point Insertion in the Circuit Under Check | Valery A. Vardanian {Valery A. Vardanian Dblpdfxbggj}; Liana B. Mirzoyan {Liana B. Mirzoyan Dblpaixjai}
 On-Line Testing and Diagnosis of Bus Lines with respect to Intermediate Voltage Values | Cecilia Metra {Cecilia Metra Dblpihxgdbh}; Michele Favalli {Michele Favalli Dblphexdfh}; Bruno Riccò {Bruno Riccò Dblphfxbha}
+Efficient method of failure detection in iterative array multiplier | A. Drozd {Alexander V. Drozd Dblpbcxdihd}
 Incorporation of Hard-Fault-Coverage in Model-Based Testing of Mixed-Signal ICs | Carsten Wegener {Carsten Wegener Dblpidxdhc}; Michael Peter Kennedy {Michael Peter Kennedy Dblpgexbbig}

@@ -1,0 +1,7 @@
+# Items of the DATE proceedings that dblp does not list, added by hand. Read by tools/import_dblp.py.
+# Found by comparing every DATE year with Crossref (2026-12-07); the rest of the differences are front matter.
+# Columns (TAB): year, kind (paper, keynote, talk, panel), title, people as printed (";"), pages, doi, note
+1999	paper	A retargetable, ultra-fast instruction set simulator	Jianwen Zhu;Daniel D. Gajski	298-302	10.1109/DATE.1999.761137	Crossref (D.D. Gajski)
+2000	paper	Efficient method of failure detection in iterative array multiplier	A. Drozd	764	10.1109/DATE.2000.840897	Crossref
+2019	paper	Challenges and the status of superconducting single flux quantum technology	Naveen Kumar Katam;Jamil Kawa;Massoud Pedram		10.23919/DATE.2019.8747356	Crossref; also in the programme
+2019	paper	FLAME: Graph-based hardware representations for rapid and precise performance modeling	Mehmet E. Belviranli;Jeffrey S. Vetter	1775-1780	10.23919/DATE.2019.8747521	Crossref
