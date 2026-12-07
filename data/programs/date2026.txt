@@ -645,3 +645,45 @@ AgenticTCAD: A LLM-based Multi-Agent Framework for Automated TCAD Code Generatio
 IncreMacro-3D: Incremental Macro Placement for Face-to-Face Stacked Memory-on-Logic 3D ICs | Lancheng Zou {Lancheng Zou Dblpdcbxcfhj}; Sing Sen Ye {Sing Sen Ye Dblpedixgdgc}; Shuo Yin {Shuo Yin Dblpjhxbbeeh}; Yuan Pu {Yuan Pu Dblpccbxfedjyb}; Jiaxi Jiang {Jiaxi Jiang Dblpcgaxgdgh}; Siting Liu {Siting Liu Dblpbjjxigbjyc}; Yuxuan Zhao {Yuxuan Zhao Dblpbhdxacegyb}; Bei Yu {Bei Yu Dblpcixeffgyb}
 SCARLET: A Scalable OPCM-Based Accelerator for Transformer Inference with Tiled Crossbars | Sina Karimi {Sina Karimi Dblpcjaxhdda}; Guowei Yang {Guowei Yang Dblpedxddggyf}; Carlos A. Ríos Ocampo {Carlos A. Ríos Ocampo Dblpdfhxddhe}; Ajay Joshi {Ajay Joshi Dblpcdxdcja}; Ayse K. Coskun {Ayse K. Coskun Dblphjxdjef}
 Braid-ZNS: Leveraging Zone Random Write Area for Efficient In-Storage Compression on ZNS SSDs | Minkyu Choi {Minkyu Choi Dblpcaxidee}; Joonseong Hwang {Joonseong Hwang Dblpecdxieah}; Minjin Park {Minjin Park Dblpecdxichg}; Seokin Hong {Seokin Hong Dblphixjdfa}
+
+# --- posters of the programme that are not in the proceedings (tools/add_programme_posters.py) ---
+
+# source: https://date26.date-conference.com/programme
+@session YPP04 PhD Forum | Christian Pilato {Christian Pilato Dblpcixcdaf}
+@poster Design of Energy-efficient, High-throughput Reconfigurable Systems Through Cross-layer Approximation and In-network Computing | Zahra Ebrahimi; Akash Kumar {Akash Kumar Dblpcjxebe}
+@poster Efficient Compilation for Coarse-grained Reconfigurable Arrays | Cristian Tirelli {Cristian Tirelli Dblpdeixhdcg}; Laura Pozzi {Laura Pozzi Dblppxlaurapozzi}
+@poster A Study of Performance Optimization Techniques of Digital Integrated Circuit Test Generation System | Zhiteng Chao {Zhiteng Chao Dblpcicxjdee}
+@poster Towards Performance-driven Analog Layout Design | Peng Xu; Bei Yu {Bei Yu Dblpcixeffgyb}
+@poster From Theory to Silicon: Mapping Nested Loops to Tightly Coupled Processor Arrays (tcpas) | Dominik Walter {Dominik Walter Dblpcidxfhgi}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+@poster Towards Ultra-reliable Automotive Systems-on-chip | Giusy Iaria {Giusy Iaria Dblpddcxahab}; Paolo Bernardi {Paolo Bernardi Dblpgbxhiyc}
+@poster Hardware Acceleration with Backdoor and Side-channel Analysis for Lattice-based Cryptography | Suraj Mandal; Debapriya Basu Roy {Debapriya Basu Roy Dblpbbgxegig}; IIT Kanpur
+@poster Multi-objective Full-process Design Space Exploration for Chiplet Heterogeneous Integration | Shixin Chen {Shixin Chen Dblpbdbxhihe}
+@poster Near-data Processing of Structured and Semi-structured Nosql Data on Fpga-based Socs | Tobias Hahn {Tobias Hahn Dblpdbxebjd}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+@poster Hw-sw Co-design Techniques for Dt-based Ensemble Models on Embedded Systems | Alessandro Verosimile {Alessandro Verosimile Dblpdgdxiibd}; Marco D. Santambrogio {Marco D. Santambrogio Dblpjexfeig}
+@poster Ai-driven Topology Synthesis and System-level Optimization of Analog/mixed-signal Circuits | Jiaqi Wang {Jiaqi Wang Dblpeexhea}; Georges Gielen {Georges G. E. Gielen Dblphbxdbij}
+@poster High-level Synthesis of Speculative Circuits | Dylan Leothaud {Dylan Leothaud Dblpdiixcjfe}
+@poster Real-time Emotion Recognition: Deep Physiological Feature Learning and Adaptive Edge Intelligence | Junjiao Sun {Junjiao Sun Dblpdbixihfb}
+@poster Co-design of Lightweight Intrusion Detection Systems for Iot Devices. | Qingyu Zeng; Yuko Hara
+@poster Towards Autonomous Analog Ic Design: Sample-efficient, Pvt-robust, and Explainable Sizing via Agentic Ai | Mohsen Ahmadzadeh; Georges Gielen {Georges G. E. Gielen Dblphbxdbij}
+@poster Multi-objective Quantitative Modeling for Design Space Exploration on Ai Processors | Jiacong Sun
+@poster Exploiting Neuromorphic Computing for Effective, Efficient, and Secure Edge-cloud Collaborative Computing System | Haomin Li {Haomin Li Dblpfgxejcfyc}; Li Jiang {Li Jiang Dblpefxejfeyc}; Fangxin Liu {Fangxin Liu Dblpbjixcbje}
+@poster Design Tools for Adiabatic Superconducting Logic Circuits Toward Energy-efficient Computing | Rongliang Fu {Rongliang Fu Dblpchexafee}
+@poster Agentic on Cybersecurity and Llm-aided Eda: Benchmarks and Automated Systems | Minghao Shao {Minghao Shao Dblpdahxjgdb}
+@poster Bridging the Gap Between Fine-grained Architectures and Large Systolic Arrays | Andrea Belano {Andrea Belano Dblpdjexjabj}; Francesco Conti {Francesco Conti Dblpfaxijdcyb}
+@poster Design Technology Co-optimization of Emerging Storage Class Memories | Bowen Wang {Bowen Wang Dblpgexehdc}; Wim Dehaene {Wim Dehaene Dblpfgxfefa}
+@poster Model and System Co-design for Distributed Dnn Inference on Edge Heterogeneous Devices | Mingyu Hu {Mingyu Hu Dblpbijxchic}; Amit Kumar Singh {Amit Kumar Singh Dblpbaxhgehyc}; Jonathon Hare {Jonathon S. Hare Dblpbdxjaf}; Geoff Merrett {Geoff V. Merrett Dblphjxcihe}
+@poster Ultra-low Latency and Extreme-throughput Neural Network Accelerators on Fpga | Atousa Jafari; Marco Platzner {Marco Platzner Dblpgixdhci}
+@poster Enabling Large-scale Rtl Simulation and Realistic System Integration | Guillem López Paradís {Guillem López-Paradís Dblpciaxcbae}; Jonathan Balkind {Jonathan Balkind Dblpbfhxcibc}; Adrià Armejach {Adrià Armejach Dblpgixhieg}; Miquel Moreto {Miquel Moretó Dblpiaxbjae}
+@poster Architectural Defenses Against Hardware Attacks on Rlsc-v Cores | Songqiao Cui {Songqiao Cui Dblpdeixhgae}; Ingrid Verbauwhede {Ingrid Verbauwhede Dblpjcxbg}; Josep Balasch {Josep Balasch Dblpdjxibij}
+@poster Deeply Understanding and Efficiently Mitigating Dram Read Disturbance via New Testing Infrastructure and Comprehensive Real-chip Experimental Studies | Ataberk Olgun; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@poster Application-specific Hardware Optimization Using Virtual Prototypes | Jan Zielasko {Jan Zielasko Dblpddcxbici}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+@poster A New Era of Eda: a Gen-ai-aided Framework for Hardware Development | Kaiyuan Yang {Kaiyuan Yang Dblpibxbbcec}; John Goodenough; Tiantai Deng
+@poster Side-channel Awareness in Neural Network Fpga Accelerators: Security Threats and Opportunities for Functional Safety | Vincent Meyers {Vincent Meyers Dblpcjexfaii}; Mehdi Tahoori {Mehdi Baradaran Tahoori Dblpffxdfij}
+@poster Towards Lightweight Authentication: Puf‑enabled Mutual Trust and Key-exchange for Iot | Chandranshu Gupta; Gaurav Varshney
+@poster Generative Ai in the Hardware Design Flow: from High-level Synthesis to Security | Luca Collini {Luca Collini Dblpbfgxddhj}; Ramesh Karri {Ramesh Karri Dblpcgxbfij}
+@poster Enhancing Ai Systems Safety and Reliability | Vittorio Turco; Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}; Annachiara Ruospo {Annachiara Ruospo Dblpcdgxdddh}
+@poster Leveraging Machine Learning in Physical Design Implementation and Verification | Pooja Beniwal; Sneh Saurabh
+@poster On Cutwidth: Polynomial-time Formal Verification, Debugging, and Correction for Circuits | Mohamed Nadeem {Mohamed A. Nadeem Dblpdcfxbfbj}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+@poster Design Techniques for Ai-enabled Embedded Systems | Giovanni Pollo {Giovanni Pollo Dblpdfhxdfci}; Enrico Macii {Enrico Macii Dblpjhxggei}; Daniele Jahier Pagliari {Daniele Jahier Pagliari Dblpbhdxhbdd}; Sara Vinco {Sara Vinco Dblpcfxhdff}; Alessio Burrello {Alessio Burrello Dblpcchxdeci}
+@poster Ai-powered Resilient Perception for Autonomous Systems: Lightweight Near-sensor Point Cloud Corruption Detection | Grafika Jati {Grafika Jati Dblpbfjxfffj}; Martin Molan {Martin Molan Dblpdaexbddb}; Francesco Barchi {Francesco Barchi Dblpbhdxbbde}; Andrea Acquaviva {Andrea Acquaviva Dblpifxfhae}
+@poster Efficient Spiking Neural Networks for Edge-based Auditory Perception | Shreya Kshirasagar; Christian Mayr {Christian Mayr Dblpeexghfe}

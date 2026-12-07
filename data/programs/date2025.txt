@@ -616,3 +616,60 @@ DHD: Double Hard Decision Decoding Scheme for NAND Flash Memory | Lanlan Cui {La
 Write-Optimized Persistent Hash Index for Non-Volatile Memory | Renzhi Xiao {Renzhi Xiao Dblpcdixafjf}; Dan Feng {Dan Feng Dblpeixfjdjyb}; Yuchong Hu {Yuchong Hu Dblpgcxgibg}; Yucheng Zhang {Yucheng Zhang Dblpihxfeef}; Lanlan Cui {Lanlan Cui Dblpcfixfhai}; Lin Wang {Lin Wang Dblpbhxghcj}
 DEAR-PIM: Processing-in-Memory Architecture with Disaggregated Execution of All-bank Requests | Jungi Hyun {Jungi Hyun Dblpeagxcfgd}; Minseok Seo {Minseok Seo Dblphgxbgfe}; Seongho Jeong {Seongho Jeong Dblpcaaxhddc}; Hyuk-Jae Lee {Hyuk-Jae Lee Dblpgfxbcfc}; Xuan Truong Nguyen {Xuan Truong Nguyen Dblpcbhxahbh}
 SynDCIM: A Performance-Aware Digital Computing-in-Memory Compiler with Multi-Spec-Oriented Subcircuit Synthesis | Kunming Shao {Kunming Shao Dblpdfhxchfd}; Fengshi Tian {Fengshi Tian Dblpcigxfeci}; Xiaomeng Wang {Xiaomeng Wang Dblpdfxgghh}; Jiakun Zheng {Jiakun Zheng Dblpdefxcdbd}; Jia Chen {Jia Chen Dblpjjxgihjydc}; Jingyu He {Jingyu He Dblpggxcgef}; Hui Wu {Hui Wu Dblpbhxjjfyba}; Jinbo Chen {Jinbo Chen Dblpjbxgdghyc}; Xihao Guan {Xihao Guan Dblpdcixdhij}; Yi Deng {Yi Deng Dblpbibxcicg}; Fengbin Tu {Fengbin Tu Dblpbgbxacei}; Jie Yang {Jie Yang Dblpbcxbbjiydd}; Mohamad Sawan {Mohamad Sawan Dblpbixgib}; Kwang-Ting (Tim) Cheng {Kwang-Ting Cheng Dblpcxkwangtingcheng}; Chi-Ying Tsui {Chi-Ying Tsui Dblpcgxbhdh}
+
+# --- posters of the programme that are not in the proceedings (tools/add_programme_posters.py) ---
+
+# source: https://date25.date-conference.com/programme
+@session PhDF PhD forum | Christian Pilato {Christian Pilato Dblpcixcdaf}; Dirk Stroobandt {Dirk Stroobandt Dblpbexcejj}
+@poster Adaptive Hardware for Energy-efficient Fpga-based Data Centers | Mattia Tibaldi {Mattia Tibaldi Dblpcjdxhigj}
+@poster Safety Concept of Highly Automated Driving for a Transverse Guidance System | Marzana Khatun
+@poster Low-power Time-domain Hardware Accelerator for Edge Computing | Jie Lou; Tobias Gemmeke {Tobias Gemmeke Dblpfcxbacb}
+@poster Simulation Techniques for Rapid Software Development and Validation | Mohammadreza Amel Solouki {Mohammadreza Amel Solouki Dblpdbjxahdg}; Massimo Violante {Massimo Violante Dblpefxdijb}
+@poster Software and Hardware Co-optimization for Graph Neural Networks on Fpga | Ruiqi Chen {Ruiqi Chen Dblpbiexhahhyb}; Kun Wang; Bruno da Silva {Bruno da Silva Dblpjfxbbbje}
+@poster Semi-tensor Product of Matrices and Its Application in Logic Synthesis | Hongyang Pan {Hongyang Pan Dblpcefxbfga}; Zhufei Chu {Zhufei Chu Dblpjaxihef}; Fan Yang
+@poster Exploring Layer-fused Mapping of Dnns on Heterogeneous Dataflow Accelerators | Arne Symons {Arne Symons Dblpcjfxghcd}; Marian Verhelst {Marian Verhelst Dblpjcxdcdd}
+@poster Investigating Security Issues in Programmable Logic Controllers and Related Protocols | Wael Alsabbagh
+@poster Secure and Scalable Hardware for Post-quantum Cryptography and Fully Homomorphic Encryption | Aikata Aikata
+@poster Learning-based Methods for Enabling On-edge, Accurate, Sustainable, and Human-centered Intelligent Manufacturing | Luigi Capogrosso {Luigi Capogrosso Dblpdaexjdfd}; Marco Cristani {Marco Cristani Dblpfixcibb}; Franco Fummi {Franco Fummi Dblpfaxcaij}
+@poster High-density and Reliable Compute-in-memory Circuits and Architectures for Big Data Processing | Hongtao Zhong {Hongtao Zhong Dblpgjxfahi}; Xueqing Li {Xueqing Li Dblpabxgjjdyc}
+@poster Hardware Reliability Assessment and Enhancement for Deep Neural Networks | Mohammad Hasan Ahmadilivani {Mohammad Hasan Ahmadilivani Dblpdcfxhfhb}
+@poster Toward Reliable Ai Accelerators | Eleonora Vacca {Eleonora Vacca Dblpdbjxghcg}; Luca Sterpone {Luca Sterpone Dblpggxdfai}
+@poster Design and Simulation of Atomic-scale Computing: Bridging Computer Science, Electrical Engineering, and Physics | Jan Drewniok {Jan Drewniok Dblpdggxiead}; Robert Wille {Robert Wille Dblpjixbhee}
+@poster Learning-based Analog Ics Layout Automation | Davide Basso {Davide Basso Dblpdhixbhec}
+@poster Physical Design for Field-coupled Nanocomputing | Simon Hofmann {Simon Toni Hofmann Dblpdggxieba}; Robert Wille {Robert Wille Dblpjixbhee}
+@poster Towards Sound and Complete Analysis of Integrated Circuits at Transistor-level | Oussama Oulkaid {Oussama Oulkaid Dblpdeixhgib}; Matthieu Moy {Matthieu Moy Dblpaaxfjdd}; Pascal Raymond {Pascal Raymond Dblphexbcgd}; Bruno Ferres {Bruno Ferres Dblpcgbxgccj}; Mehdi Khosravian {Mehdi Khosravian Dblpcbaxdfbc}
+@poster Dynamic Memory Management Optimizations Over Heterogeneous Memory Systems | Manolis Katsaragakis {Manolis Katsaragakis Dblpcebxajba}; Francky Catthoor {Francky Catthoor Dblpgbxddac}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
+@poster System-level Design in the Era of Brain-computer Interfaces | Guy Eichler {Guy Eichler Dblpcjgxdjeb}; Luca Carloni {Luca Carloni Dblpbibxcegjyb}
+@poster Ml-based Resource Management of Reconfigurable Systems in the Cloud-edge Continuum | Juan Encinas; Alfonso Rodríguez; Andres Otero {Andrés Otero Dblpicxhjbd}
+@poster Power, Performance, and Thermal Trade-offs in Manycore Architectures | Gaurav Narang {Gaurav Narang Dblpbgbxdbdd}
+@poster Solving Combinatorial Optimization Problems in Cad with Rram-based Universal Ising Machine | Wenshuo Yue {Wenshuo Yue Dblpdbgxdcja}; Bonan Yan {Bonan Yan Dblpbgbxaidj}
+@poster Systematic Design and Efficient Automated Implementation of Logic Locking | Akashdeep Saha {Akashdeep Saha Dblpcejxafhi}; Debdeep Mukhopadhyay {Debdeep Mukhopadhyay Dblpifxdahj}; Rajat Subhra Chakraborty {Rajat Subhra Chakraborty Dblpafxbfhj}
+@poster Aging Phenomena in Digital Circuits: Characterization, Mitigation and Exploitation. | Andres Santana Andreo; Rafael Castro Lopez {Rafael Castro-López Dblpbcxbghh}; Elisenda Roca {Elisenda Roca Dblpgfxbaa}; Francisco Fernandez
+@poster Digital Twins in Aircraft: Merging Cyber-physical System and Human Decision-making | Francesco Biondani {Francesco Biondani Dblpdicxagdi}; Franco Fummi {Franco Fummi Dblpfaxcaij}
+@poster Faulty Behaviors Simulation in Industrial Cyber-physical Systems for Safety Analysis | Francesco Tosoni {Francesco Tosoni Dblpdbhxfbcayc}
+@poster High-performance and Flexible Hardware Architectures for Fpga-based Smartnics | Klajd Zyla {Klajd Zyla Dblpdffxcdcj}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+@poster The Acceleration of Gaussian Belief Propagation Using Reconfigurable Hardware | Omar Sharif {Omar Sharif Dblpchaxaaac}
+@poster Domain-specific Benchmarks and Architectures for Applications Using Graph-based Data | Andrew McCrabb {Andrew McCrabb Dblpcebxedbc}; Valeria Bertacco {Valeria Bertacco Dblpfbxeifj}
+@poster Energy-efficient Mixed-signal In-sensor and In-memory Computing | Md Abdullah-Al Kaiser; Akhilesh jaiswal {Akhilesh Jaiswal Dblpbhgxfahf}
+@poster Printed Neuromorphic Computing for Ultra-resource-constrained Edge Intelligence | Priyanjana Pal {Priyanjana Pal Dblpdgcxgahj}; Mehdi Tahoori {Mehdi Baradaran Tahoori Dblpffxdfij}
+@poster Implementation and Evaluation of Different Strategies of Countermeasures to Protect a Risc-v Core Against Both Software and Physical Attacks | William Pensec; Vianney Lapotre; Guy Gogniat {Guy Gogniat Dblpjgxhacj}
+@poster Supporting End Users in Implementing Quantum Computing Applications | Nils Quetschlich {Nils Quetschlich Dblpbicxbagf}; Robert Wille {Robert Wille Dblpjixbhee}
+@poster Fault-tolerant Cnn Accelerator with Reconfigurable Capabilities | Rizwan Tariq Syed {Rizwan Syed Dblpgaxibcc}; Milos Krstic {Milos Krstic Dblpddxbjfe}
+@poster Conquering Timing Unpredictability in High-level Synthesis | Carmine Rizzi {Carmine Rizzi Dblpdaexiiic}; Lana Josipovic {Lana Josipovic Dblpcaaxcheg}
+@poster Deep Learning Models Optimizations for Real-time Intelligent Video Analytics | Michele Boldo; Nicola Bombieri {Nicola Bombieri Dblpfixbajd}
+@poster Collective Methodologies for Efficient High-level Synthesis | Aggelos Ferikoglou {Aggelos Ferikoglou Dblpcigxgjcf}; Sotirios Xydis {Sotirios Xydis Dblpbjxbdch}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
+@poster A Design Space Exploration Framework for Dnn Compression Using Low Rank Factorization | Milad Kokhazadeh {Milad Kokhazadeh Dblpdcgxhbbb}; Georgios Keramidas {Georgios Keramidas Dblpgfxbbad}; Vasilios Kelefouras {Vasilios I. Kelefouras Dblpfcxbaehb}
+@poster Hardware Cnn Accelerator Designs Configured with Statistically Error Variant Approximate Multipliers | Bindu G Gowda; Madhav Rao
+@poster Securing the Test Infrastructure of Socs | Anjum Riaz {Anjum Riaz Dblpdcbxfhhi}; Satyadev Ahlawat {Satyadev Ahlawat Dblpbhhxbbea}; IIT Jammu
+@poster Open-source Design of a Low-power Snn Hardware Accelerator for Edge Ai | Luca Martis {Luca Martis Dblpdfhxbahf}; Paolo Meloni {Paolo Meloni Dblpfaxgcag}
+@poster A Proposed Eda Flow for Iterative Hardware/resilience Co-design | Peer Adelt {Peer Adelt Dblpbjbxgigi}; Achim Rettberg {Achim Rettberg Dblpfgxgcjd}
+@poster Design and Applications of Simulated Bifurcation Ising Machines | Tingting Zhang; Jie Han {Jie Han Dblpajxcgcbyb}
+@poster Computation-in-memory Based Edge-ai for Healthcare: a Cross-layer Approach | Sumit Shaligram Diware {Sumit Diware Dblpcjfxghgf}; Rajendra Bishnoi {Rajendra Bishnoi Dblpbecxaced}
+@poster Optimizing Learning Through Co-design in Neuromorphic Computing | Lakshmi Varshika Mirtinti; Lakshmi Varshika M; Anup Das {Anup Das Dblpjfxjgdj}
+@poster Fault-tolerant Techniques for Emerging Non-volatile Memories and Neuromorphic Computing Systems | Surendra Hemaram {Surendra Hemaram Dblpcjgxahdi}
+@poster Improving the Efficiency and Security of Fully Homomorphic Machine Learning As a Service | Lars Folkerts {Lars Wolfgang Folkerts Dblpeagxbdde}
+@poster Optimizing Convolutional Weight Mapping for Energy-efficient In-memory Cnn Inference | Johnny Rhe {Johnny Rhe Dblpcjhxcdjd}; Jong Hwan Ko {Jong Hwan Ko Dblpbgixgdai}
+@poster Performance and Energy Efficient Secure Computing on Edge Devices | Ismet Dagli {Ismet Dagli Dblpdajxecij}; Mehmet Belviranli {Mehmet E. Belviranli Dblpjixjecd}
+@poster Enhancing Quantum Cloud Performance Through Advanced Techniques | Tingting Li {Tingting Li Dblpafxcafdye}; Jianwei Yin {Jianwei Yin Dblphexdhig}; Liqiang Lu {Liqiang Lu Dblpcacxfjci}
+@poster Efficient Refinement of Human Pose Estimation for Industry 5.0 | Enrico Martini; Nicola Bombieri {Nicola Bombieri Dblpfixbajd}
+@poster Lattice-based Cryptography: Beyond Nist Standardization | Suparna Kundu {Suparna Kundu Dblpcjixjdba}; Ingrid Verbauwhede {Ingrid Verbauwhede Dblpjcxbg}; Angshuman Karmakar

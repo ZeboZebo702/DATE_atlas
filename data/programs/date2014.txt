@@ -577,3 +577,9 @@ An analog non-volatile neural network platform for prototyping RF BIST solutions
 Built-in self-test and characterization of polar transmitter parameters in the loop-back mode | Jae Woong Jeong {Jae Woong Jeong Dblpbdbxhbia}; Sule Ozev {Sule Ozev Dblpafxif}; Shreyas Sen {Shreyas Sen Dblpddxejcb}; Vishwanath Natarajan {Vishwanath Natarajan Dblpggxggba}; Mustapha Slamani {Mustapha Slamani Dblpiexbfcj}
 A flexible BIST strategy for SDR transmitters | Emanuel Dogaru {Emanuel Dogaru Dblpdbxbbchb}; Filipe Vinci dos Santos {Filipe Vinci dos Santos Dblphexbbace}; William Rebernak {William Rebernak Dblpbdgxifdb}
 Sigma-delta testability for pipeline A/D converters | Antonio J. Ginés {Antonio J. Ginés Dblpbbxiad}; Gildas Léger {Gildas Léger Dblpbgxejef}
+
+# --- posters of the programme that are not in the proceedings (tools/add_programme_posters.py) ---
+
+# source: the author's own list of presentations (DATE 2014 PhD Forum, Dresden, 24-28 March 2014)
+@session PhD Forum | 
+@poster Mathematical Models and Synthesis Methods of Computing Devices in Modular Arithmetic | Danila Gorodecky {Danila A. Gorodecky Dblpbdbxggge}

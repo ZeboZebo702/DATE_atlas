@@ -535,3 +535,29 @@ PREFENDER: A Prefetching Defender against Cache Side Channel Attacks as A Preten
 Stealthy Inference Attack on DNN via Cache-based Side-Channel Attacks | Han Wang {Han Wang Dblpghxbhhbyca}; Syed Mahbub Hafiz {Syed Mahbub Hafiz Dblpcahxgfga}; Kartik Patwari {Kartik Patwari Dblpdcaxjihc}; Chen-Nee Chuah {Chen-Nee Chuah Dblpehxeegf}; Zubair Shafiq {Zubair Shafiq Dblpidxjfci}; Houman Homayoun {Houman Homayoun Dblpgdxdabc}
 Know Your Neighbor: Physically Locating Xeon Processor Cores on the Core Tile Grid | Hyungmin Cho {Hyungmin Cho Dblphaxdced}
 RevEAL: Single-Trace Side-Channel Leakage of the SEAL Homomorphic Encryption Library | Furkan Aydin {Furkan Aydin Dblpcdbxihhh}; Emre Karabulut {Emre Karabulut Dblpcgixbiii}; Seetal Potluri {Seetal Potluri Dblpjdxjjhi}; Erdem Alkim {Erdem Alkim Dblpbcixccia}; Aydin Aysu {Aydin Aysu Dblpdjxjaej}
+
+# --- posters of the programme that are not in the proceedings (tools/add_programme_posters.py) ---
+
+# source: https://date22.date-conference.com/programme
+@session 10.1 PhDForum | Gabriela Nicolescu {Gabriela Nicolescu Dblpdjxbfig}; Mahdi Nikdast {Mahdi Nikdast Dblpahxidbe}
+@poster Novel Attack and Defense Strategies for Enhanced Logic Locking Security | Lilas Alrahis {Lilas Alrahis Dblpcbexgjcj}; Hani Saleh {Hani Saleh Dblpbdjxjacd}
+@poster Proper Abstractions for Digital Electronic Circuits: a Physically Guided Approach | Jurgen Maier {Jürgen Maier Dblpjixbedgyc}
+@poster Retraining-free Weight-sharing for Cnn Compression | Etienne Dupuis {Etienne Dupuis Dblpcgfxifhf}; David Novo {David Novo Dblpihxedfa}; Alberto Bosio {Alberto Bosio Dblpgcxbead}; Ian O'Connor {Ian O'Connor Dblpaexbcji}
+@poster Intelligent Circuit Design and Implementation with Machine Learning in Eda | Zhiyao Xie {Zhiyao Xie Dblpccjxedgb}
+@poster Cross-layer Techniques for Energy-efficiency and Resiliency of Advanced Machine Learning Architectures | Alberto Marchisio {Alberto Marchisio Dblpccixbggd}; Muhammad Shafique {Muhammad Shafique Dblpsxmuhammadshafique}
+@poster Design & Analysis of an On-chip Processor for the Autism Spectrum Disorder (asd) Children Assistance Using Their Emotions | Abdul Rehman Aslam; Muhammad Awais Bin Altaf {Muhammad Awais Bin Altaf Dblpfixbbbhg}
+@poster Resilience and Energy-efficiency for Deep Learning and Spiking Neural Networks for Embedded Systems | Rachmad Vidya Wicaksana Putra {Rachmad Vidya Wicaksana Putra Dblpfexbabfh}; Muhammad Shafique {Muhammad Shafique Dblpsxmuhammadshafique}
+@poster Modeling and Optimization of Emerging Ai Accelerators Under Random Uncertainties | Sanmitra Banerjee {Sanmitra Banerjee Dblpccaxiggi}
+@poster Logic Synthesis in the Machine Learning Era: Improving Correlation and Heuristics | Walter Lau Neto {Walter Lau Neto Dblpbiixijji}; Pierre-Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}
+@poster Accelerating Cnn Inference Near to the Memory by Exploiting Parallelism, Sparsity, and Redundancy | Palash Das {Palash Das Dblpbfgxceiiyb}; Hemangee Kapoor {Hemangee K. Kapoor Dblphfxccic}
+@poster Design Automation for Advanced Microfluidic Biochips | Debraj Kundu {Debraj Kundu Dblpcddxibce}
+@poster Ultra-fast Temperature Estimation Methods for Architecture-level Thermal Modeling | Hameedah Sultan {Hameedah Sultan Dblpbegxifba}
+@poster Multi-objective Digital Vlsi Design Optimisation | Linan Cao
+@poster Tinydl: Efficient Design of Scalable Deep Neural Networks for Resource-constrained Edge Devices | Mohammad Loni {Mohammad Loni Dblpccfxghbc}
+@poster Decision Diagrams in Quantum Design Automation | Stefan Hillmich {Stefan Hillmich Dblpbhjxcjdi}
+@poster Dependable Reconfigurable Scan Networks | Natalia Lylina {Natalia Lylina Dblpcebxajdc}; Hans-Joachim Wunderlich {Hans-Joachim Wunderlich Dblpacxbcjh}
+@poster Resilient: Protecting Design Ip from Malicious Entities | Nimisha Limaye {Nimisha Limaye Dblpcedxciid}; Ozgur Sinanoglu {Ozgur Sinanoglu Dblpbdxdead}
+@poster Algorithm-architecture Co-design for Energy-efficient, Robust, and Privacy-preserving Machine Learning | Souvik Kundu {Souvik Kundu Dblpbcgxccbayc}
+@poster Performance-aware Design-space Optimization and Attack Mitigation for Emerging Heterogeneous Architectures | Mitali Sinha
+@poster Practical Side-channel and Fault Attacks on Lattice-based Cryptography | Prasanna Ravi {Prasanna Ravi Dblpbfdxcehf}; Anupam Chattopadhyay {Anupam Chattopadhyay Dblpjjxefdf}; Shivam Bhasin {Shivam Bhasin Dblpjexhidh}
+@poster Memory Interference and Mitigations in Reconfigurable Hesocs for Embedded Ai | Gialuca Brilli; Reggio Emilia; Gianluca Brilli {Gianluca Brilli Dblpccjxccga}; Alessandro Capotondi {Alessandro Capotondi Dblpbdcxgeih}; Paolo Burgio {Paolo Burgio Dblpaaxiheg}; Andrea Marongiu {Andrea Marongiu Dblpfixfgbb}; Marko Bertogna {Marko Bertogna Dblpdbxeeac}

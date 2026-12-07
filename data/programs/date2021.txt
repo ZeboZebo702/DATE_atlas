@@ -584,3 +584,30 @@ Efficient AUTOSAR-Compliant CAN-FD Frame Packing with Observed Optimality | Wenh
 
 @session W02.K.2 Keynote Speech 2 | Michaela Blott {Michaela Blott Dblpeaxgeah}
 @keynote Specialization in Hardware Architectures for Deep Learning | Michaela Blott {Michaela Blott Dblpeaxgeah}
+
+# --- posters of the programme that are not in the proceedings (tools/add_programme_posters.py) ---
+# GAP: names printed only with initials (or not a person's name), left out: G.A. Gillani, PhD. Candidate
+
+# source: https://date21.date-conference.com/programme
+@session FM01.1 PhD Forum | Robert Wille {Robert Wille Dblpjixbhee}
+@poster Improving Energy Efficiency of Neural Networks | Seongsik Park {Seongsik Park Dblpjdxbbbfg}
+@poster Design, Implementation and Analysis of Efficient Hardware-based Security Primitives | Nalla Anandakumar Nachimuthu
+@poster Formal Abstraction and Verification of Analog Circuits | Ahmad Tarraf {Ahmad Tarraf Dblpcebxajgj}
+@poster Optimization Tools for Convnets on the Edge | Valentino Peluso {Valentino Peluso Dblpbjbxgich}; Enrico Macii {Enrico Macii Dblpjhxggei}; Andrea Calimera {Andrea Calimera Dblpdgxcjb}
+@poster Design Space Exploration in High Level Synthesis | Lorenzo Ferretti {Lorenzo Ferretti Dblpbifxhcea}
+@poster Reliability Improvement of Stt-mram Cache Memories in Data Storage Systems | Elham Cheshmikhani {Elham Cheshmikhani Dblpbhdxhcgb}; Hamed Farbeh {Hamed Farbeh Dblpfhxbaggb}; Hossein Asadi {Hossein Asadi Dblpaxgasadi}
+@poster Enabling Logic-memory Synergy Using Integrated Non-volatile Transistor Technologies for Energy-efficient Computing | Sandeep Krishna Thirumala {Sandeep Krishna Thirumala Dblpcbixbbad}
+@poster Hardware Security in Drams and Processor Caches | Wenjie Xiong {Wenjie Xiong Dblpbhhxccfh}
+@poster Less Is More: Efficient Hardware Design Through Approximate Logic Synthesis | Ilaria Scarabottolo {Ilaria Scarabottolo Dblpcbixbbgi}
+@poster Longlivenoc: Wear Levelling, Write Reduction and Selective Vc Allocation for Long Lasting Dark Silicon Aware Noc Interconnects | Khushboo Rani
+@poster Energy Efficient and Runtime Based Approximate Computing Techniques for Image Compression Application: an Integrated Approach Covering Circuit to Algorithmic Level | Junqi Huang; Nandha kumar Thulasiraman; Haider Abbas Almurib {Haider A. F. Almurib Dblpfcxbagjg}
+@poster Thesis: Performance and Physical Attack Security of Lattice-based Cryptography | Felipe Valencia
+@poster Amoeba-inspired System Controller on Iot Edge | Anh Nguyen; Yuko Hara-Azumi {Yuko Hara-Azumi Dblpcbxbcdj}
+@poster Monitoring and Controlling Interconnect Contention in Critical Real-time Systems | Jordi Cardona {Jordi Cardona Dblpccixchaa}; Carles Hernandez {Carles Hernández Dblphhxhede}; Enrico Mezzetti {Enrico Mezzetti Dblphcxicdj}; Jaume Abella {Jaume Abella Dblpjhxffee}; Francisco J Cazorla {Francisco J. Cazorla Dblpfcxbgcj}
+@poster Reliability Considerations in the Use of High-performance Processors in Safety-critical Systems | Sergi Alcaide {Sergi Alcaide Dblpcacxjfbh}; Leonidas Kosmidis {Leonidas Kosmidis Dblpbbixaibi}; Carles Hernandez {Carles Hernández Dblphhxhede}; Jaume Abella {Jaume Abella Dblpjhxffee}
+@poster A Computer-aided Design Space Exploration for Dependable Circuits | Stefan Scharoba
+@poster Robust and Energy-efficient Deep Learning Systems | Muhammad Abdullah Hanif {Muhammad Abdullah Hanif Dblpbjbxcefb}
+@poster Automated Design of Approximate Accelerators | Jorge Castro-Godínez {Jorge Castro-Godínez Dblpcbixbcae}
+@poster Next Generation Design for Testability, Debug and Reliability Using Formal Techniques | Sebastian Huhn {Sebastian Huhn Dblpbidxfbjeyb}
+@poster Design Automation for Field-coupled Nanotechnologies | Marcel Walter {Marcel Walter Dblpbfxbaiae}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+@poster Hardware and Software Techniques for Securing Intelligent Cyber-physical Systems | Faiq Khalid {Faiq Khalid Dblpbefxfece}

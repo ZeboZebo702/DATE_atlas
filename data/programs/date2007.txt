@@ -524,3 +524,15 @@ Temperature aware task scheduling in MPSoCs | Ayse Kivilcim Coskun {Ayse K. Cosk
 Architectural leakage-aware management of partitioned scratchpad memories | Olga Golubeva {Olga Goloubeva Dblpadxfbc}; Mirko Loghi {Mirko Loghi Dblpabxcjc}; Massimo Poncino {Massimo Poncino Dblpcaxgjb}; Enrico Macii {Enrico Macii Dblpjhxggei}
 Memory bank aware dynamic loop scheduling | Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Taylan Yemliha {Taylan Yemliha Dblpbgxdcia}; Seung Woo Son {Seung Woo Son Dblpehxgbhbyb}; Ozcan Ozturk {Ozcan Ozturk Dblpijxbhjfyb}
 System level clock tree synthesis for power optimization | Saif Ali Butt {Saif Ali Butt Dblpefxeaa}; Stefan Schmermbeck {Stefan Schmermbeck Dblpeexfceb}; Jurij Rosenthal {Jurij Rosenthal Dblphcxcjjf}; Alexander Pratsch {Alexander Pratsch Dblpfaxccff}; Eike Schmidt {Eike Schmidt Dblpjdxfbfb}
+
+# --- posters of the programme that are not in the proceedings (tools/add_programme_posters.py) ---
+# GAP: names printed only with initials (or not a person's name), left out: Y. Qu, Z. Ye
+
+# source: https://past.date-conference.com/proceedings-archive/2007/DATE07/HTMFILES/FRAMES/DATETOC.HTM
+@session Interactive Presentation | 
+@poster An FPGA Based All-Digital Transmitter with Radio Frequency Output for Software Defined Radio | J. Grosspietsch {John Grosspietsch Dblpedxeaad}; G. Memik {Gokhan Memik Dblpbaxcdig}
+
+# source: https://past.date-conference.com/proceedings-archive/2007/DATE07/HTMFILES/FRAMES/DATETOC.HTM
+@session Interactive Presentations | 
+@poster Using Dynamic Voltage Scaling to Reduce the Configuration Energy of Run Time Reconfigurable Devices | J.-P. Soininen {Juha-Pekka Soininen Dblpbcxcdbi}; J. Nurmi {Jari Nurmi Dblpdgxgfcj}
+@poster A Shift Register Based Clause Evaluator for Reconfigurable SAT Solver | M. Safar {Mona Safar Dblpaexecg}; M. Shalan {Mohamed Shalan Dblpjjxbiag}; M. W. El-Kharashi {M. Watheq El-Kharashi Dblpbhxjbe}; A. Salem {Ashraf Salem Dblpehxicg}

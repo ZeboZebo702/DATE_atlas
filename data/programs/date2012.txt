@@ -543,3 +543,13 @@ Layout-Driven Robustness Analysis for misaligned Carbon Nanotubes in CNTFET-base
 
 @session 6.1.2 Lunchtime Keynote and Awards | Z Peng {Zebo Peng Dblppxzebopeng} [moderator]; W Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel} [moderator]
 @keynote Research and innovation on Advanced Computing - an EU perspective | Thierry Van der Pyl {Thierry Van der Pyl Dblphixjag}
+
+# --- posters of the programme that are not in the proceedings (tools/add_programme_posters.py) ---
+# GAP: names printed only with initials (or not a person's name), left out: M Brault
+
+# source: https://past.date-conference.com/date12/programme
+@session IP1 Interactive Presentations | 
+@poster Systems Engineering Modelling Guidelines | Dierk Steinbach {Dierk Steinbach Dblpijxbbbfh}
+@poster Noceve: Network on Chip Emulation and Verification Environment for Billion Cycles Applications | O Hammami {Omar Hammami Dblpjcxbidh}; Xinyu Li
+@poster Challenges in Integrating 3d Design Comprising a Fiber Glass Interposer and Two Silicon Dies | Chuan-Yung Hung {Chuan Yung Hung Dblpgfxbbbfg}; Venu Pattabhiramaiyengar; Tsunawai Gary Yip
+@poster Middleware Services for Sensor Network Interoperability in Smart Energy Efficient Buildings | Antonio Cucuccio; Edoardo Patti {Edoardo Patti Dblpfbxbbbfh}; Francesco Abata; Andrea Acquaviva {Andrea Acquaviva Dblpifxfhae}; Anna Osello {Anna Osello Dblphixbbbfg}; Enrico Macii {Enrico Macii Dblpjhxggei}; Marco Jahn {Marco Jahn Dblpefxhecd}; Marc Jentsch {Marc Jentsch Dblpifxdhfe}

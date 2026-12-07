@@ -564,3 +564,47 @@ Fast and efficient lagrangian relaxation-based discrete gate sizing | Vinicius S
 Enhanced metamodeling techniques for high-dimensional IC design estimation problems | Andrew B. Kahng {Andrew B. Kahng Dblpkxandrewbkahng}; Bill Lin {Bill Lin Dblplxbilllin}; Siddhartha Nath {Siddhartha Nath Dblpdcxjehh}
 Sub-quadratic objectives in quadratic placement | Markus Struzyna {Markus Struzyna Dblpafxgjee}
 CATALYST: planning layer directives for effective design closure | Yaoguang Wei {Yaoguang Wei Dblpaixbfec}; Zhuo Li {Zhuo Li Dblpfbxeabfyb}; Cliff C. N. Sze {Cliff C. N. Sze Dblpsxcliffnsze}; Shiyan Hu {Shiyan Hu Dblpjhxecc}; Charles J. Alpert {Charles J. Alpert Dblpebxedhj}; Sachin S. Sapatnekar {Sachin S. Sapatnekar Dblpsxsachinssapatnekar}
+
+# --- posters of the programme that are not in the proceedings (tools/add_programme_posters.py) ---
+# GAP: names printed only with initials (or not a person's name), left out: Telecom Bretagne, UC Irvine
+
+# source: https://past.date-conference.com/date13/programme
+@session FM2 ACM SIGDA / EDAA PhD Forum | Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}
+@poster Energy Consumption Information in High-level Models | Laurent Bousquet
+@poster Openmp Extensions to Exploit Hw Acceleration on Shared-memory Many-core Clusters | Paolo Burgio {Paolo Burgio Dblpaaxiheg}
+@poster Out-of-order Parallel Simulation for Electronic System-level Design | Weiwei Chen
+@poster On Efficient Management of Flash Memory for Long Lifetime and High Performance | Wang Chundong
+@poster A Resilient Framework for Post-silicon Delay Validation of High Performance Circuits | Prasanjeet Das
+@poster Self-adaptivity of Applications on Network on Chip Multiprocessors: the Case of Fault-tolerant Kahn Process Networks | Onur Derin
+@poster Modeling and Synthesis of the Network in Distributed Embedded Systems | Emad Ebeid {Emad Ebeid Dblpeexbbbfh}
+@poster Path-based Partitioning Methods for 3d Nocs with Minimal Adaptive Routing | Masoumeh Ebrahimi {Masoumeh Ebrahimi Dblphexhdff}
+@poster Architectural Exploration Methods and Tools for Heterogeneous 3d-ic | Felipe F. Ferreira
+@poster Working with Adaptive Noc Routers | John Jose {John Jose Dblpbcdxhaec}; IIT Madras
+@poster Energy-aware Multi-threaded Software Systems: an Overview | Steve Kerrison {Steve Kerrison Dblpbegxagji}
+@poster On Optimizing Dynamic Memory Allocators | Ioannis Koutras {Ioannis Koutras Dblpfgxibij}
+@poster Fpga-based Hardware Accelerators for Embedded Object Detection Systems | Christos Kyrkou {Christos Kyrkou Dblpjfxjggd}
+@poster Built in Self Test of Pipeline Analog-to-digital Converters | Asma Laraba
+@poster Automated Techniques for Verification-driven Design at the Electronic System Level | Hoang Le {Hoang M. Le Dblpbaxbgdeyb}
+@poster High-speed Interconnect Models with Stochastic Parameter Variability | Paolo Manfredi
+@poster Microarchitectures for Hybrid High and Ultra-low Voltage Operation | Bojan Maric {Bojan Maric Dblpjjxjjcg}
+@poster Design Entropy | Benjamin Menhorn {Benjamin Menhorn Dblpcfxbadaa}
+@poster Formal Methods for Aiding Verification of Local Design Changes in Digital Integrated Circuits | Srobona Mitra {Srobona Mitra Dblpbixced}
+@poster Assertions: from a Mixed-signal Perspective | Subhankar Mukherjee {Subhankar Mukherjee Dblphixhdfgyb}; IIT Kharagpur
+@poster Towards Optimized Flexible Multi-asip Architectures for Ldpc/turbo Decoding | Purushotham Murugappa {Purushotham Murugappa Dblpaixbaadg}
+@poster Performance Analysis of Complex Real-time Applications on Multi-core Systems with Shared Resources | Mircea Negrean {Mircea Negrean Dblpjbxbdff}
+@poster Composable Execution of Mixed-criticality Embedded Applications with Mixed-models-of-computation | Ashkan Beyranvand Nejad {Ashkan Beyranvand Nejad Dblpbgxhdfj}
+@poster Composable Application-level Power Management for Real-time Embedded Systems | Andrew Nelson {Andrew Nelson Dblpegxgjfhyb}
+@poster Rssi-based Localisation of Mobile Robots with Online Channel Estimation | Luis Olivera
+@poster Improving Performance of Fpgas Using Resistive Switching Memory (rram) Based Low Power Circuit Architectures | Santhosh Onkaraiah {Santhosh Onkaraiah Dblpbddxedhe}
+@poster Capacity Metric for Chip Heterogeneous Multiprocessors | Mwaffaq Otoom
+@poster System-level Approaches for Fixed-point Refinement of Signal Processing Algorithms | Karthik Parashar
+@poster Model Checking Memory-related Properties of Systemc Transaction Level Designs | Marcel Pockrandt
+@poster Soft Error Mitigation in Asynchronous Networks on Chip | Julian Pontes {Julian J. H. Pontes Dblpbjxcjif}
+@poster A Reconfigurable Low-latency Architecture for Real-time Image and Video Processing | Paulo Possa
+@poster Thread Assignment of Network Applications in Multithreaded Processors: a Statistical Approach | Petar Radojkovic
+@poster Reliable Software for Unreliable Hardware | Semeen Rehman {Semeen Rehman Dblpdjxbadaa}
+@poster Verification of Hybrid Devs Models | Hesham Saadawi
+@poster Mimapt: Adaptive Multi-resolution Thermal Analysis at Rt and Gate Level | Mohammadsadegh Sadri {MohammadSadegh Sadri Dblpchxbacgh}
+@poster Variability, Regularity and Dfm Metrics | Kasyab Parmesh Subramaniyan
+@poster Disparity Estimation Hardware Architectures and Design Techniques for Embedded Stereo Vision Applications | Christos Ttofis {Christos Ttofis Dblpjfxibij}
+@poster Low Power and High Performance Current Mode On-chip Interconnect System Design and Optimization | Xinsheng Wang
