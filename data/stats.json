@@ -1,8 +1,8 @@
 {
  "workshops_total": 29,
  "workshops_with_programme": 29,
- "papers": 7995,
- "posters": 973,
+ "papers": 7998,
+ "posters": 974,
  "talks": 754,
  "talks_by_kind": {
   "keynote": 146,
@@ -14,7 +14,7 @@
  "sessions_with_chairs": 2003,
  "authors": 18592,
  "people_without_paper": 686,
- "coauthor_links": 78059,
+ "coauthor_links": 78062,
  "groups": 812,
  "largest_group": 15452,
  "single_people": 150,

@@ -280,6 +280,7 @@ edition,year,kind,title,people,session,programme
 2,1999,paper,Channel-Based Behavioral Test Synthesis for Improved Module Reachability,Yiorgos Makris; Alex Orailoglu,4E High Level Test Synthesis,date1999.txt
 2,1999,paper,Efficient BIST Hardware Insertion with Low Test Application Time for Synthesized Data Paths,Nicola Nicolici; Bashir M. Al-Hashimi,4E High Level Test Synthesis,date1999.txt
 2,1999,session,5A High-Level System Simulation,,,date1999.txt
+2,1999,paper,"A retargetable, ultra-fast instruction set simulator",Jianwen Zhu; Daniel Gajski,5A High-Level System Simulation,date1999.txt
 2,1999,paper,High-speed Software-based Platform for Embedded Software of a Single-chip MPEG-2 Video Encoder LSI with HDTV Scalabilit,Katsuyuki Ochiai; Hiroe Iwasaki; Jiro Naganuma; Makoto Endo; Takeshi Ogura,5A High-Level System Simulation,date1999.txt
 2,1999,paper,Fast Hardware-Software Co-simulation Using VHDL Models,Bassam Tabbara; Marco Sgroi; Alberto L. Sangiovanni-Vincentelli; Enrica Filippi; Luciano Lavagno,5A High-Level System Simulation,date1999.txt
 2,1999,session,5B Analogue Circuit Sizing and Synthesis,Georges G. E. Gielen,,date1999.txt
@@ -593,6 +594,7 @@ edition,year,kind,title,people,session,programme
 3,2000,poster,An Incremental Specification Flow for Real Time Embedded Systems,Alex Niemegeers; Gjalt G. de Jong,Poster Papers,date2000.txt
 3,2000,poster,Improving the Error Detection Ability of Concurrent Checkers by Observation Point Insertion in the Circuit Under Check,Valery A. Vardanian; Liana B. Mirzoyan,Poster Papers,date2000.txt
 3,2000,poster,On-Line Testing and Diagnosis of Bus Lines with respect to Intermediate Voltage Values,Cecilia Metra; Michele Favalli; Bruno Riccò,Poster Papers,date2000.txt
+3,2000,poster,Efficient method of failure detection in iterative array multiplier,Alexander V. Drozd,Poster Papers,date2000.txt
 3,2000,poster,Incorporation of Hard-Fault-Coverage in Model-Based Testing of Mixed-Signal ICs,Carsten Wegener; Michael Peter Kennedy,Poster Papers,date2000.txt
 4,2001,paper,Embedded tutorial: TRP: integrating embedded test and ATE,Yervant Zorian; Paolo Prinetto; João Paulo Teixeira; Isabel C. Teixeira; Carlos Eduardo Pereira; Octávio Páscoa Dias; Jorge Semião; Peter Muhmenthaler; W. Radermacher,,date2001.txt
 4,2001,session,1A Complementary Approaches to Designing Correct Circuits,Thomas Kropf; Hans Eveking,,date2001.txt
@@ -8338,6 +8340,8 @@ edition,year,kind,title,people,session,programme
 22,2019,paper,RED: A ReRAM-based Deconvolution Accelerator,Zichen Fan; Ziru Li; Bing Li; Yiran Chen; Hai Li,12.7 Emerging Strategies for Deep Neural Network Hardware,date2019.txt
 22,2019,paper,Design of Reliable DNN Accelerator with Un-reliable ReRAM,Yun Long; Xueyuan She; Saibal Mukhopadhyay,12.7 Emerging Strategies for Deep Neural Network Hardware,date2019.txt
 22,2019,session,X X,,,date2019.txt
+22,2019,paper,Challenges and the status of superconducting single flux quantum technology,Naveen Kumar Katam; Jamil Kawa; Massoud Pedram,X X,date2019.txt
+22,2019,paper,FLAME: Graph-based hardware representations for rapid and precise performance modeling,Mehmet E. Belviranli; Jeffrey S. Vetter,X X,date2019.txt
 22,2019,panel,PANELIST,Michaela Blott,X X,date2019.txt
 22,2019,panel,PANELIST,Ken O'Brien,X X,date2019.txt
 22,2019,panel,PANELIST,David Pellerin,X X,date2019.txt

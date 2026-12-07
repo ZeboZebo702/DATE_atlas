@@ -41,6 +41,10 @@ Each paper is put into its session; a keynote or a panel that dblp lists as a pa
 keynote or a panel.
 `tools/import_dblp.py` turns both into one text file per year in [`data/programs/`](data/programs/).
 
+**Papers that dblp misses**: every year was compared with Crossref (the DOI registry of the IEEE
+proceedings), title by title. The few papers of the proceedings that dblp does not list are added from
+Crossref; they are listed in [`data/additions.tsv`](data/additions.tsv).
+
 **Posters** are a category of their own (labelled "poster", counted apart from papers): the papers of the
 interactive presentation, poster and late breaking results sessions, and the PhD Forum posters, which are
 not in the proceedings and come only from the programmes (`tools/add_programme_posters.py`; posters known
@@ -81,6 +85,7 @@ across conferences.
 | `data/atlas.yaml` | settings of this atlas: name, links, texts of the page |
 | `data/programs/date<year>.txt` | the sessions, papers and talks of one conference ([format](data/programs/README.md)) |
 | `data/workshops.yaml` | number, year, dates, place and dblp page of every DATE |
+| `data/additions.tsv` | papers of the proceedings that dblp misses, added from Crossref |
 | `data/people.yaml` | fixes to dblp, and the dblp id of every person |
 | `data/authors.csv` | one line per person: name, papers, co-authors, group |
 | `data/papers.csv` | one line per paper |
